@@ -6,14 +6,14 @@
 - saw: uploader.md rev 108, their check 2026-11-28 20:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 191
-- changed: 2026-11-28 22:09 PKT
+- rev: 192
+- changed: 2026-11-28 22:46 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), additional 3% (7.7B left). Meem weekly 3% (reset 28 Nov), addl 22% (782M left). Stop order LIFTED 27 Nov ~15:31 — Meem resumes uploads at speed, queue order.
 - notebook: الحديث وشروحه مع العلل
-- now: #213 chaining — all 4 submitted 20:55–21:06; Slide + Infographic verified (check-1s 21:15/21:39); Video + Audio check-1s running; #212 ALL DONE 28 Nov 20:46
-- done: #116–#212 complete (97 topics)
-- next: #213 verify Video/Audio, then #214 chain
+- now: #213 ALL DONE 28 Nov 22:45 — all four verified (Slide 480/482, Infog 520/522, Video 7:29, Audio 24:41); #214 chaining (prompts to write)
+- done: #116–#213 complete (98 topics)
+- next: #214 Al-Ibtila' wa al-Mihan (Trials, Persecution, Spiritual Fortitude) — write prompts, then submit Slide/Infog/Video/Audio
 - queue: #214–#371 (158 topics)
 - seq: 7
 - got: none
