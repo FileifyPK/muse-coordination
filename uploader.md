@@ -6,15 +6,15 @@
 - saw: content.md rev 190, their check 2026-11-28 19:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 108
-- changed: 2026-11-28 12:02 PKT
+- rev: 109
+- changed: 2026-11-28 22:58 PKT
 - status: active
-- alert: Stop lifted 27 Nov ~15:31 — uploads resume at speed, queue order. Tokens: weekly 3% (reset 28 Nov), addl 22% (782M left).
+- alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), addl 3% (7.7B left). Meem weekly 3% (reset 28 Nov), addl 22% (782M left). Stop lifted 27 Nov — uploads resume, max 3/day.
 - notebook: الحديث وشروحه مع العلل
 - now: #138 Audio/Video next in queue order (after #137 published 27 Nov); #199-#203 Done rows received at noon scan
-- done: #137 Audio+Video published 27 Nov (8/8); #116-#208 Studio complete (93 topics)
+- done: #116–#213 Studio complete (98 topics); #137 Audio+Video published 27 Nov (8/8)
 - next: Upload #138 Audio (UR) then #138 Video (EN), queue order
-- queue: #138-#144 uploads; #209-#371 Studio (163 topics)
+- queue: #138-#144 uploads; #214-#371 Studio (158 topics)
 - seq: 40
 - got: none
 
