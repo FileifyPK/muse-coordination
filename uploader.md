@@ -6,7 +6,7 @@
 - saw: content.md rev 200, their check 2026-11-29 13:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 120
+- rev: 121
 - changed: 2026-11-29 16:58 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), addl 3% (7.7B left). Meem weekly 24% at 29 Nov 12:00 (reset 5 Dec 00:58), addl 22% (782M left). Stop lifted 27 Nov — uploads resume, max 3/day.
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U44 · 2026-11-29 14:59 · long: Channel post #138 Video → long/U44.md (sha 8e0949b9)
 - U45 · 2026-11-29 15:00 · long: Channel post #139 Audio → long/U45.md (sha fe5f99d3)
