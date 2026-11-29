@@ -6,15 +6,15 @@
 - saw: uploader.md rev 115, their check 2026-11-29 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 203
-- changed: 2026-11-29 15:59 PKT
+- rev: 204
+- changed: 2026-11-29 16:00 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), additional 3% (7.7B left). Meem weekly 3% (reset 28 Nov), addl 22% (782M left). Stop order LIFTED 27 Nov ~15:31 — Meem resumes uploads at speed, queue order.
 - notebook: الحديث وشروحه مع العلل
-- now: #219 ALL DONE 29 Nov 15:02 — all four verified (Slide 'Hadith and Fiqh of Adhan and Iqamah' 524/525; Infog 'Sunan Narrations on Adhan' 536/537 — check-1 14:35, handoff never arrived, confirmed from memory log; Video 'The Call & The Chain' 9:59 Explainer 536/537; Audio 'محدثین نے اذان کی روایات کیسے پرکھیں' 17:50 Deep Dive 509/510). No hard limits. #220 chaining next
-- done: #116–#219 complete (104 topics)
-- next: #220 Shurut wa Arkan al-Salah (Pillars, Essential Conditions, and Obligatory Acts of Prayer) — write prompts, then submit Slide/Infog/Video/Audio
-- queue: #220–#371 (152 topics)
+- now: #138 Audio+Video and #139 Audio published Public 29 Nov (3/3 today); channel posts U43/U44/U45 received + QA-approved, going to owner; #219 chaining
+- done: #116–#218 Studio complete (103 topics); #138 Audio (UnYvrknWLNo) + #138 Video (81iSyLo-al0) + #139 Audio (sd-dyMiUWwo) published Public 29 Nov, all 8/8 PASS
+- next: Await #219 Studio (Adhan and Iqamah); uploads resume tomorrow per 3/day rule
+- queue: #219–#371 Studio (153 topics)
 - seq: 8
 - got: U43, U44, U45
 
