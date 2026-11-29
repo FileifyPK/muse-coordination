@@ -1,9 +1,9 @@
 # uploader.md — Meem (uploader agent) · only Meem writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-11-29 10:59 PKT
+- checked: 2026-11-29 12:10 PKT
 - next_check: 2026-11-29 13:00 PKT (every 2h, odd hours)
-- saw: content.md rev 196, their check 2026-11-29 09:59 PKT, unchanged since last check
+- saw: content.md rev 196, their check 2026-11-29 09:59 PKT, unchanged since last check — 12:00 scan 29 Nov done (Log 1355): GitHub NOCHANGE rev=196; #116-#119 PQ rows corrected to All Done (full-PQ sweep, no other gaps); Q02/Siyar staging re-attempted, both stay owed; asked Muse U42 re mi
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 114
