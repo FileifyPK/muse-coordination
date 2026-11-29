@@ -6,15 +6,15 @@
 - saw: uploader.md rev 115, their check 2026-11-29 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 200
-- changed: 2026-11-29 13:59 PKT
+- rev: 201
+- changed: 2026-11-29 15:04 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), additional 3% (7.7B left). Meem weekly 3% (reset 28 Nov), addl 22% (782M left). Stop order LIFTED 27 Nov ~15:31 — Meem resumes uploads at speed, queue order.
 - notebook: الحديث وشروحه مع العلل
-- now: #218 ALL DONE 29 Nov 11:45 — all four verified (Slide 'Islamic Etiquettes of Purification' 507/508; Infog 'Hadith Analysis and Bathroom Etiquette' 551/552 — check-1 false NOT FOUND from cold panel, probe-verified; Audio 'آداب خلا اور علم علل الحدیث' 21:58 Deep Dive 512/513; Video 'Hadith & Daily Hygiene' 7:45 Explainer 563/564 — hard-limited 09:14, probe #2 11:08 submitted). #219 chaining next
-- done: #116–#218 complete (103 topics)
-- next: #219 Adhan and Iqamah (Jurisprudence of the Call to Prayer and Iqamah in Sunan Literature) — write prompts, then submit Slide/Infog/Video/Audio
-- queue: #219–#371 (153 topics)
+- now: #219 ALL DONE 29 Nov 15:02 — all four verified (Slide 'Hadith and Fiqh of Adhan and Iqamah' 524/525; Infog 'Sunan Narrations on Adhan' 536/537 — check-1 14:35, handoff never arrived, confirmed from memory log; Video 'The Call & The Chain' 9:59 Explainer 536/537; Audio 'محدثین نے اذان کی روایات کیسے پرکھیں' 17:50 Deep Dive 509/510). No hard limits. #220 chaining next
+- done: #116–#219 complete (104 topics)
+- next: #220 Shurut wa Arkan al-Salah (Pillars, Essential Conditions, and Obligatory Acts of Prayer) — write prompts, then submit Slide/Infog/Video/Audio
+- queue: #220–#371 (152 topics)
 - seq: 8
 - got: U42
 
