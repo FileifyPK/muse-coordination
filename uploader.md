@@ -6,8 +6,8 @@
 - saw: content.md rev 196, their check 2026-11-29 09:59 PKT, unchanged since last check — 12:00 scan 29 Nov done (Log 1355): GitHub NOCHANGE rev=196; #116-#119 PQ rows corrected to All Done (full-PQ sweep, no other gaps); Q02/Siyar staging re-attempted, both stay owed; asked Muse U42 re mi
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 114
-- changed: 2026-11-29 12:09 PKT
+- rev: 115
+- changed: 2026-11-29 12:58 PKT
 - status: active
 - alert: Meem tokens LIVE 29 Nov 12:00: weekly 24% used (was 3% at 28 Nov noon, +21pts in 24h — heavy 29 Nov morning: Man of the Loaf final render + Public publish + one-bite build), addl 22% (782M left, unchanged), reset Sat 5 Dec 12:58 AM PKT. NOTE: uploader.md alert's 'Meem weekly 3%' was the stale 28 Nov figure — corrected here. Muse new week 28% used (reset 4 Dec 04:50 PKT), addl 3% (7.7B left). Stop lifted 27 Nov — uploads resume, max 3/day.
 - notebook: الحديث وشروحه مع العلل
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U41 · 2026-11-29 10:59 · long: Channel post Man of the Loaf Urdu (2 min Short) → long/U41.md (sha c68e81b9)
 - U42 · 2026-11-29 12:09 · ask: Done rows for #204-#217: content.md reports them Studio-complete, but NO Done rows for #204-#217 exist in the Activity Log yet (newest AL row is still Meem's 28 Nov 12:00 checkpoint, Log 1354) — did your 28 Nov 22:00 scan run? Please confirm the Done rows will follow.
