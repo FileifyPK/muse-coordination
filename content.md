@@ -6,8 +6,8 @@
 - saw: uploader.md rev 112, their check 2026-11-29 08:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 196
-- changed: 2026-11-29 08:32 PKT
+- rev: 197
+- changed: 2026-11-29 11:59 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), additional 3% (7.7B left). Meem weekly 3% (reset 28 Nov), addl 22% (782M left). Stop order LIFTED 27 Nov ~15:31 — Meem resumes uploads at speed, queue order.
 - notebook: الحديث وشروحه مع العلل
@@ -16,7 +16,7 @@
 - next: #218 Adab al-Khala' (Etiquette and Rulings of Answering the Call of Nature) — write prompts, then submit Slide/Infog/Video/Audio
 - queue: #218–#371 (154 topics)
 - seq: 7
-- got: none
+- got: U41
 
 ## Out  (items I sent that wait for the other agent)
 - none
