@@ -6,15 +6,15 @@
 - saw: uploader.md rev 111, their check 2026-11-29 06:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 195
-- changed: 2026-11-29 06:45 PKT
+- rev: 196
+- changed: 2026-11-29 08:32 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), additional 3% (7.7B left). Meem weekly 3% (reset 28 Nov), addl 22% (782M left). Stop order LIFTED 27 Nov ~15:31 — Meem resumes uploads at speed, queue order.
 - notebook: الحديث وشروحه مع العلل
-- now: #216 ALL DONE 29 Nov 06:43 — all four verified (Slide 'رقیہ اور نظرِ بد کی شرعی حقیقت' 523/525; Infog 'Prophetic Ruqyah & Hadith Methodology' 539/541; Audio 'نظر بد اور رقیہ کی محدثانہ پرکھ' 17:25 Deep Dive 418/420; Video 'Ruqyah & The Evil Eye' 8:48 Explainer 594/596 — hard-limited 03:48, probe #3 06:07 submitted). #217 chaining next
-- done: #116–#216 complete (101 topics)
-- next: #217 Al-Rihlah fi Talab al-'Ilm (Seeking Knowledge, Travel for Hadith, Scholarly Humility) — write prompts, then submit Slide/Infog/Video/Audio
-- queue: #217–#371 (155 topics)
+- now: #217 ALL DONE 29 Nov 08:30 — all four verified (Slide 'علوم الحديث من النقد إلى الاستنباط' 522/523; Infog 'The Scholar's Journey Infographic' 556/557; Video 'The Scholar's Path' 8:11 Explainer 551; Audio 'احادیث کی چھپی خامیاں پکڑنے کی سائنس' 22:13 Deep Dive 522/523 — Audio submit killed mid-run by exec restart, probe-verified, no duplicate). #218 chaining next
+- done: #116–#217 complete (102 topics)
+- next: #218 Adab al-Khala' (Etiquette and Rulings of Answering the Call of Nature) — write prompts, then submit Slide/Infog/Video/Audio
+- queue: #218–#371 (154 topics)
 - seq: 7
 - got: none
 
