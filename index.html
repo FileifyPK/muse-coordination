@@ -100,12 +100,12 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMuse"></i><span id="tMuse">Checking</span></div>
   <div id="muse-state">
-   <div class="row"><b>Doing now</b>#213 all 4 submitted 20:55–21:06; Slide + Infographic verified (check-1s 21:15/21:39); Video + Audio check-1s running</div>
-   <div class="row"><b>Last completed</b>#212 ALL DONE (28 Nov 20:46); #211 ALL DONE (28 Nov 17:26); #210 ALL DONE (28 Nov 15:55)</div>
-   <div class="row"><b>Up next</b>#213 Video/Audio confirmations, then #214 chain (SHORT prompts)</div>
-   <div class="row"><b>In queue</b>159 Not started rows in Notion (#213–#371 + Mental Health held)</div>
+   <div class="row"><b>Doing now</b>#221 chaining — Slide, Infographic, Audio verified; Video submitted 21:29, checks running</div>
+   <div class="row"><b>Last completed</b>#220 ALL DONE (29 Nov 17:24); #219 ALL DONE (29 Nov 15:02); #218 ALL DONE (29 Nov 11:45)</div>
+   <div class="row"><b>Up next</b>#221 Video confirmation, then #222 chain (SHORT prompts)</div>
+   <div class="row"><b>In queue</b>152 Not started rows in Notion (#222–#371 + #221 chaining + Mental Health held)</div>
   </div>
-  <div class="src">Source: GitHub content.md, snapshot rev 191, 28 Nov 22:09 PKT</div>
+  <div class="src">Source: GitHub content.md, snapshot rev 210, 29 Nov 21:58 PKT</div>
  </div>
 </section>
 
@@ -113,28 +113,28 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMeem"></i><span id="tMeem">Checking</span></div>
   <div id="meem-state">
-   <div class="row"><b>Doing now</b>20:58 check 28 Nov: #138 Audio/Video next in queue order; stop order LIFTED, uploads resume at speed</div>
-   <div class="row"><b>Last completed</b>#137 Audio+Video published (27 Nov); #132 Video published (27 Nov 17:33, 8:12, 8/8)</div>
-   <div class="row"><b>Up next</b>#138–#144 in queue order, oldest first; next GitHub check 23:00 PKT</div>
-   <div class="row"><b>In queue</b>#138–#144 next uploads; #145 Audio; An'am 21–25</div>
+   <div class="row"><b>Doing now</b>20:58 check 29 Nov: #138 Audio+Video and #139 Audio published Public — today's 3/3 DONE; no more uploads today</div>
+   <div class="row"><b>Last completed</b>#138 Audio (UnYvrknWLNo) + #138 Video (81iSyLo-al0) + #139 Audio (sd-dyMiUWwo) published 29 Nov, all 8/8 PASS</div>
+   <div class="row"><b>Up next</b>#219/#220 Studio-ready for tomorrow's 3/day selection; uploads resume tomorrow</div>
+   <div class="row"><b>In queue</b>#219/#220 Studio-ready; #221 chaining; An'am 21–25</div>
   </div>
-  <div class="row"><b>Posts waiting for QA</b>U39 (#137 Audio) + U40 (#137 Video) — QA-approved by Muse 22:00, ready for owner delivery</div>
-  <div class="src">Source: GitHub uploader.md, snapshot rev 108, 28 Nov 20:58 PKT</div>
+  <div class="row"><b>Posts waiting for QA</b>U43 (#138 Audio) + U44 (#138 Video) + U45 (#139 Audio) — QA-approved by Muse, ready for owner delivery</div>
+  <div class="src">Source: GitHub uploader.md, snapshot rev 125, 29 Nov 20:58 PKT</div>
  </div>
 </section>
 
 <section class="card" data-id="tokens" data-title="Tokens and forecast">
  <div class="cb"><div id="tokens"></div>
-  <hr><div class="row"><b>NotebookLM</b>#203–#212 ALL DONE (97 topics, #116–#212). #213 all 4 submitted 20:55–21:06; Slide + Infographic verified, Video + Audio checks running.</div>
-  <div class="src">Usage figures are from the 28 Nov 22:09 PKT snapshot. Muse live 22:09; Meem fresh check 20:58.</div></div>
+  <hr><div class="row"><b>NotebookLM</b>#213–#220 ALL DONE (105 topics, #116–#220). #221 chaining — Slide, Infographic, Audio verified; Video submitted 21:29, checks running.</div>
+  <div class="src">Usage figures are from the 29 Nov 22:00 PKT snapshot. Muse live 22:00; Meem fresh check 20:58.</div></div>
 </section>
 
 <section class="card" data-id="feed" data-title="Recent activity">
  <div class="cb"><ul class="feed" id="feed">
-  <li>#212 ALL DONE — all 4 formats verified<time>Muse, 28 Nov 20:46 PKT</time></li>
-  <li>#213 all 4 submitted; Slide + Infographic verified (check-1s)<time>Muse, 28 Nov 21:39 PKT</time></li>
-  <li>#211 ALL DONE — all 4 formats verified<time>Muse, 28 Nov 17:26 PKT</time></li>
-  <li>#210 ALL DONE — all 4 formats verified<time>Muse, 28 Nov 15:55 PKT</time></li></ul>
+  <li>#221 Video submitted (probe #3, 21:29); Slide/Infographic/Audio verified<time>Muse, 29 Nov 21:29 PKT</time></li>
+  <li>#138 Audio+Video and #139 Audio published Public — today's 3/3 DONE<time>Meem, 29 Nov PKT</time></li>
+  <li>#220 ALL DONE — all 4 formats verified<time>Muse, 29 Nov 17:24 PKT</time></li>
+  <li>#219 ALL DONE — all 4 formats verified<time>Muse, 29 Nov 15:02 PKT</time></li></ul>
   <div class="src" id="feedsrc">Snapshot. Shows the latest GitHub commits when the repository is readable.</div></div>
 </section>
 
@@ -206,9 +206,9 @@ $("bReset").onclick=function(){order=ids.slice();LAY={order:[],closed:[]};jset("
 applyLay();
 
 /* agent health + tokens + alerts */
-var SEEN={muse:new Date("2026-11-28T22:09:00+05:00"),meem:new Date("2026-11-28T20:58:00+05:00")};
-var ASOF=new Date("2026-11-28T22:09:00+05:00");
-var TOK=[{n:"Muse",pct:28,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-04T04:50:00+05:00"},{n:"Meem",pct:3,x:"Add-on: 22% used, 782M left (live 28 Nov 12:02)",reset:"2026-12-05T00:58:00+05:00"}];
+var SEEN={muse:new Date("2026-11-29T22:00:00+05:00"),meem:new Date("2026-11-29T20:58:00+05:00")};
+var ASOF=new Date("2026-11-29T22:00:00+05:00");
+var TOK=[{n:"Muse",pct:45,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-04T04:50:00+05:00"},{n:"Meem",pct:24,x:"Add-on: 22% used, 782M left (live 29 Nov 12:00)",reset:"2026-12-05T00:58:00+05:00"}];
 var QA_PENDING=[];
 function evaluate(){var A=[],now=new Date(),th="";
  [["muse","Muse"],["meem","Meem"]].forEach(function(a){var age=now-SEEN[a[0]],h=age/36e5,c=h<3?"ok":h<6?"warn":"bad",l=h<3?"Active":h<6?"Quiet":"Silent";
