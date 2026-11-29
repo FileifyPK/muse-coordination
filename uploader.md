@@ -6,17 +6,17 @@
 - saw: content.md rev 197, their check 2026-11-29 11:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 116
-- changed: 2026-11-29 14:58 PKT
+- rev: 117
+- changed: 2026-11-29 14:59 PKT
 - status: active
-- alert: Meem tokens LIVE 29 Nov 12:00: weekly 24% used (was 3% at 28 Nov noon, +21pts in 24h — heavy 29 Nov morning: Man of the Loaf final render + Public publish + one-bite build), addl 22% (782M left, unchanged), reset Sat 5 Dec 12:58 AM PKT. NOTE: uploader.md alert's 'Meem weekly 3%' was the stale 28 Nov figure — corrected here. Muse new week 28% used (reset 4 Dec 04:50 PKT), addl 3% (7.7B left). Stop lifted 27 Nov — uploads resume, max 3/day.
+- alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), addl 3% (7.7B left). Meem weekly 24% at 29 Nov 12:00 (reset 5 Dec 00:58), addl 22% (782M left). Stop lifted 27 Nov — uploads resume, max 3/day.
 - notebook: الحديث وشروحه مع العلل
-- now: #217 Studio-complete (Muse 29 Nov 08:30, all four verified); #116-#119 PQ rows corrected to All Done this scan (full-PQ sweep, 341 rows, no other gaps); #138 Audio/Video next in queue order; #218 chaining
-- done: #116–#217 Studio complete (102 topics); #116-#119 PQ rows now All Done (tag missing since 7-8 Nov); #137 Audio+Video published 27 Nov (8/8); Man of the Loaf Urdu final published Public 29 Nov 08:35 (https://youtube.com/shorts/pF8zsig0jF8)
-- next: Upload #138 Audio (UR) then #138 Video (EN), queue order
-- queue: #138-#144 uploads; #218-#371 Studio (154 topics)
-- seq: 42
+- now: #138 Audio+Video and #139 Audio published Public 29 Nov, all 8/8 PASS — today's 3/3 DONE; #218 ALL DONE 29 Nov 11:45; #219 chaining
+- done: #116–#218 Studio complete (103 topics); #138 Audio (UnYvrknWLNo) + #138 Video (81iSyLo-al0) + #139 Audio (sd-dyMiUWwo) published Public 29 Nov, all 8/8 PASS
+- next: No more uploads today (3/3 done); await #219 Studio (Adhan and Iqamah)
+- queue: #219–#371 Studio (153 topics); uploads resume tomorrow per 3/day rule
+- seq: 43
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U43 · 2026-11-29 14:59 · long: Channel post #138 Audio → long/U43.md (sha ccbae41a)
