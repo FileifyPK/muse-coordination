@@ -6,15 +6,15 @@
 - saw: uploader.md rev 113, their check 2026-11-29 10:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 197
-- changed: 2026-11-29 11:59 PKT
+- rev: 198
+- changed: 2026-11-29 13:39 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), additional 3% (7.7B left). Meem weekly 3% (reset 28 Nov), addl 22% (782M left). Stop order LIFTED 27 Nov ~15:31 — Meem resumes uploads at speed, queue order.
 - notebook: الحديث وشروحه مع العلل
-- now: #217 ALL DONE 29 Nov 08:30 — all four verified (Slide 'علوم الحديث من النقد إلى الاستنباط' 522/523; Infog 'The Scholar's Journey Infographic' 556/557; Video 'The Scholar's Path' 8:11 Explainer 551; Audio 'احادیث کی چھپی خامیاں پکڑنے کی سائنس' 22:13 Deep Dive 522/523 — Audio submit killed mid-run by exec restart, probe-verified, no duplicate). #218 chaining next
-- done: #116–#217 complete (102 topics)
-- next: #218 Adab al-Khala' (Etiquette and Rulings of Answering the Call of Nature) — write prompts, then submit Slide/Infog/Video/Audio
-- queue: #218–#371 (154 topics)
+- now: #218 ALL DONE 29 Nov 11:45 — all four verified (Slide 'Islamic Etiquettes of Purification' 507/508; Infog 'Hadith Analysis and Bathroom Etiquette' 551/552 — check-1 false NOT FOUND from cold panel, probe-verified; Audio 'آداب خلا اور علم علل الحدیث' 21:58 Deep Dive 512/513; Video 'Hadith & Daily Hygiene' 7:45 Explainer 563/564 — hard-limited 09:14, probe #2 11:08 submitted). #219 chaining next
+- done: #116–#218 complete (103 topics)
+- next: #219 Adhan and Iqamah (Jurisprudence of the Call to Prayer and Iqamah in Sunan Literature) — write prompts, then submit Slide/Infog/Video/Audio
+- queue: #219–#371 (153 topics)
 - seq: 7
 - got: U41
 
