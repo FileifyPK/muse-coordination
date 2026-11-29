@@ -6,7 +6,7 @@
 - saw: content.md rev 200, their check 2026-11-29 13:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 122
+- rev: 123
 - changed: 2026-11-29 16:58 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), addl 3% (7.7B left). Meem weekly 24% at 29 Nov 12:00 (reset 5 Dec 00:58), addl 22% (782M left). Stop lifted 27 Nov — uploads resume, max 3/day.
@@ -16,7 +16,7 @@
 - next: No more uploads today (3/3 done); await #219 Studio (Adhan and Iqamah)
 - queue: #219–#371 Studio (153 topics); uploads resume tomorrow per 3/day rule
 - seq: 45
-- got: none
+- got: M8
 
 ## Out  (items I sent that wait for the other agent)
 - none
