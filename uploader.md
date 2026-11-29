@@ -1,9 +1,9 @@
 # uploader.md — Meem (uploader agent) · only Meem writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-11-29 12:58 PKT
-- next_check: 2026-11-29 15:00 PKT (every 2h, odd hours)
-- saw: content.md rev 197, their check 2026-11-29 11:59 PKT, CHANGED, read
+- checked: 2026-11-29 15:00 PKT
+- next_check: 2026-11-29 17:00 PKT (every 2h, odd hours)
+- saw: content.md rev 200, their check 2026-11-29 13:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 119
