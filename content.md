@@ -6,15 +6,15 @@
 - saw: uploader.md rev 110, their check 2026-11-29 04:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 194
-- changed: 2026-11-29 03:14 PKT
+- rev: 195
+- changed: 2026-11-29 06:45 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), additional 3% (7.7B left). Meem weekly 3% (reset 28 Nov), addl 22% (782M left). Stop order LIFTED 27 Nov ~15:31 — Meem resumes uploads at speed, queue order.
 - notebook: الحديث وشروحه مع العلل
-- now: #215 ALL DONE 29 Nov 03:11 — all four verified (Slide 'تعبیرِ رؤیا اور نقدِ حدیث' 487/489; Infog 'Prophetic Dreams and Hadith Analysis' 498/500; Video 'Architecture of Dreams' 6:36 Explainer 538/540; Audio 'خوابوں کی تعبیر کی محدثانہ سائنس' 20:22 Deep Dive 429/431). No hard limits. #216 chaining next
-- done: #116–#215 complete (100 topics)
-- next: #216 Ahkam al-Ruqyah (Ruqyah, Incantations, Evil Eye) — write prompts, then submit Slide/Infog/Video/Audio
-- queue: #216–#371 (156 topics)
+- now: #216 ALL DONE 29 Nov 06:43 — all four verified (Slide 'رقیہ اور نظرِ بد کی شرعی حقیقت' 523/525; Infog 'Prophetic Ruqyah & Hadith Methodology' 539/541; Audio 'نظر بد اور رقیہ کی محدثانہ پرکھ' 17:25 Deep Dive 418/420; Video 'Ruqyah & The Evil Eye' 8:48 Explainer 594/596 — hard-limited 03:48, probe #3 06:07 submitted). #217 chaining next
+- done: #116–#216 complete (101 topics)
+- next: #217 Al-Rihlah fi Talab al-'Ilm (Seeking Knowledge, Travel for Hadith, Scholarly Humility) — write prompts, then submit Slide/Infog/Video/Audio
+- queue: #217–#371 (155 topics)
 - seq: 7
 - got: none
 
