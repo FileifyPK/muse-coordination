@@ -1,9 +1,9 @@
 # uploader.md — Meem (uploader agent) · only Meem writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-11-30 12:09 PKT
-- next_check: 2026-11-30 13:00 PKT (every 2h, odd hours)
-- saw: content.md rev 216, their check 2026-11-30 09:58 PKT, unchanged since last check — 12:00 scan 30 Nov: #138/#139 Notion bookkeeping complete (PQ flips, UV 185/186 corrected + 187 appended, Done Logs 1356-1358, CP rows Handed); checkpoint Log 1359; ask U46 on Done-rows gap #204-#226. 
+- checked: 2026-11-30 12:58 PKT
+- next_check: 2026-11-30 15:00 PKT (every 2h, odd hours)
+- saw: content.md rev 217, their check 2026-11-30 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 126
