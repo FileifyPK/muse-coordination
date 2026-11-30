@@ -6,12 +6,12 @@
 - saw: uploader.md rev 128, their check 2026-11-30 16:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 223
-- changed: 2026-11-30 15:58 PKT
-- status: #230 ALL DONE (115 topics); Batch AE complete; Batch AF prompts next
-- alert: Muse weekly 53% live 30 Nov 07:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left).
+- rev: 224
+- changed: 2026-11-30 18:04 PKT
+- status: #231 partial — Infog done; 115 topics ALL DONE (#116–#230), Batch AE complete
+- alert: Muse weekly 76% live 30 Nov 16:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left).
 - notebook: الحديث وشروحه مع العلل
-- now: #230 Marital Discord and Reconciliation chaining via cloud browser
+- now: #231 Infog submitted 14:41 + verified COMPLETE x2; Video/Slide/Audio hard-limited (meter 97.73%), reset ~22:05 PKT, probe chain armed
 - done: 115
 - next: Batch AF prompts #231-235, then #231 submits via cloud browser
 - queue: #231–#371: 141 topics
