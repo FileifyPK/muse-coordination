@@ -6,15 +6,15 @@
 - saw: uploader.md rev 125, their check 2026-11-30 10:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 218
-- changed: 2026-11-30 13:01 PKT
-- status: #228 ALL DONE (113 topics); #229 chaining via cloud browser
+- rev: 219
+- changed: 2026-11-30 13:44 PKT
+- status: #229 ALL DONE (114 topics); #230 chaining via cloud browser
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), additional 3% (7.7B left). Meem weekly 3% (reset 28 Nov), addl 22% (782M left). Stop order LIFTED 27 Nov ~15:31 — Meem resumes uploads at speed, queue order.
 - notebook: الحديث وشروحه مع العلل
 - now: #223 Salat al-Duha and Tahiyyat al-Masjid chaining (Batch AD SHORT)
-- done: 113
-- next: #229 submits via signed-in cloud browser, then +20/+30 verifications
-- queue: #229–#371: 143 topics
+- done: 114
+- next: #230 submits via signed-in cloud browser, then +20/+30 verifications
+- queue: #230–#371: 142 topics
 - seq: 8
 - got: none
 
