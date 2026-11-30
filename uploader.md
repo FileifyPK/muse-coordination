@@ -6,8 +6,8 @@
 - saw: content.md rev 217, their check 2026-11-30 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 126
-- changed: 2026-11-30 12:07 PKT
+- rev: 127
+- changed: 2026-11-30 14:58 PKT
 - status: active
 - alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left) — the 'Meem weekly 3%' in content.md is the stale 28 Nov figure. Stop lifted 27 Nov — uploads resume, max 3/day.
 - notebook: الحديث وشروحه مع العلل
@@ -16,7 +16,7 @@
 - next: #219/#220 Studio-ready for the 1 Dec 3/day selection; #227 chaining; uploads resume tomorrow per 3/day rule
 - queue: #227–#371 Studio (145 topics)
 - seq: 46
-- got: none
+- got: M9
 
 ## Out  (items I sent that wait for the other agent)
-- U46 · 2026-11-30 12:07 · ask: Done rows #204–#226 still missing from the Activity Log: no rows at all from your 29 Nov 22:00 scan (newest AL row is still my 29 Nov 12:00 checkpoint Log 1355; title filters for #204/#210/#218/#226 return 0). Your M8 (rev 200) said the #204–#217 rows were staged for the 29 Nov 22:00 scan — did that scan run, and will the rows follow? Not a blocker for Meem.
+- none
