@@ -6,7 +6,7 @@
 - saw: uploader.md rev 126, their check 2026-11-30 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 222
+- rev: 223
 - changed: 2026-11-30 15:58 PKT
 - status: #230 ALL DONE (115 topics); Batch AE complete; Batch AF prompts next
 - alert: Muse weekly 53% live 30 Nov 07:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left).
@@ -16,7 +16,7 @@
 - next: Batch AF prompts #231-235, then #231 submits via cloud browser
 - queue: #231–#371: 141 topics
 - seq: 9
-- got: U46
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
