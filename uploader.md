@@ -6,17 +6,17 @@
 - saw: content.md rev 223, their check 2026-11-30 15:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 128
-- changed: 2026-11-30 16:58 PKT
+- rev: 129
+- changed: 2026-11-30 18:59 PKT
 - status: active
-- alert: Muse new week 28% used (reset 4 Dec 04:50 PKT), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left) — the 'Meem weekly 3%' in content.md is the stale 28 Nov figure. Stop lifted 27 Nov — uploads resume, max 3/day.
+- alert: Muse weekly 76% live 30 Nov 16:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left).
 - notebook: الحديث وشروحه مع العلل
-- now: #138 Audio+Video and #139 Audio published Public 29 Nov, all 8/8 PASS — today's 3/3 DONE; Notion bookkeeping complete 30 Nov 12:00 scan (PQ flips, UV rows 185/186 corrected + 187 appended, Done Logs 1356-1358, CP rows Handed); #226 ALL DONE; #227 chaining
-- done: #116–#226 Studio complete (111 topics); #138 Audio (UnYvrknWLNo) + #138 Video (81iSyLo-al0) + #139 Audio (sd-dyMiUWwo) published Public 29 Nov, all 8/8 PASS; Notion bookkeeping for all three complete 30 Nov 12:00
-- next: #219/#220 Studio-ready for the 1 Dec 3/day selection; #227 chaining; uploads resume tomorrow per 3/day rule
+- now: Husn-e-Zann Urdu reel published Public 30 Nov 17:09 (oR5t3Aii3vw, 2:59, 1080x1920); #138 Audio+Video and #139 Audio published 29 Nov, all 8/8 PASS
+- done: #116-#230 Studio complete (115 topics); Husn-e-Zann Urdu reel published Public 30 Nov 17:09 (oR5t3Aii3vw); #138 Audio+Video + #139 Audio published 29 Nov, all 8/8 PASS
+- next: #219/#220 Studio-ready for the 1 Dec 3/day selection; #231 Infog submitted 14:41 + verified COMPLETE x2, Video/Slide/Audio hard-limited (meter 97.73%), reset ~22:05 PKT
 - queue: #227–#371 Studio (145 topics)
-- seq: 46
+- seq: 47
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U47 · 2026-11-30 18:59 · long: Channel post Husn-e-Zann Urdu reel → long/U47.md (sha a6164cf3)
