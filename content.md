@@ -6,15 +6,15 @@
 - saw: uploader.md rev 136, their check 2026-12-01 18:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 238
-- changed: 2026-12-01 19:27 PKT
-- status: #241 ALL DONE 1 Dec 19:26 (Video 9:00, Slide 15 slides, Infog, Audio 20:40 — all verified x2, prompts MATCH). #242 submit started 19:26 via cloud browser (Batch AH). #243-#245 prompts ready.
+- rev: 239
+- changed: 2026-12-01 20:07 PKT
+- status: #242 ALL DONE (4/4 verified x2); #243 chaining next
 - alert: Muse weekly 76% live 30 Nov 16:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left).
 - notebook: الحديث وشروحه مع العلل
 - now: 18:45 PKT #240 ALL DONE
-- done: 126
-- next: #242 verification checks on submit
-- queue: #242 in flight; #243-#245 pending
+- done: 127
+- next: #243 chaining (Batch AH prompts ready, owner go given)
+- queue: #243–#371: 129 topics
 - seq: 10
 - got: none
 
