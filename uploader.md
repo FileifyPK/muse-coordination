@@ -6,15 +6,15 @@
 - saw: content.md rev 234, their check 2026-12-01 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 134
+- rev: 135
 - changed: 2026-12-01 16:58 PKT
 - status: active
 - alert: Muse weekly 76% live 30 Nov 16:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 68% live 1 Dec 12:00 (reset 5 Dec 12:58), addl 22% (782M left). NLMQ auth NEEDS_HUMAN (session expired 09:36) - ticks paused.
 - notebook: الحديث وشروحه مع العلل
-- now: 12:00 scan 1 Dec: 26 new Done rows #204-#229 (gap closed); #207/#210 false Audio Uploaded flags reverted to Still Not Uploaded; upload subagent running the 1 Dec 3/day selection (#219 Audio+Video, #220 Audio); nlmq auth NEEDS_HUMAN, ticks paused
+- now: #237 ALL DONE received (Video 6:49 + Audio 17:47) — download+upload pending main session
 - done: #116-#235 Studio complete (120 topics); Husn-e-Zann Urdu reel published Public 30 Nov 17:09 (oR5t3Aii3vw); #138 Audio+Video + #139 Audio published 29 Nov, all 8/8 PASS
-- next: #219/#220 1 Dec 3/day selection IN PROGRESS via upload subagent; #234 chaining (The Battle of Uhud)
-- queue: #234-#371 Studio (138 topics)
+- next: #237 Audio/Video downstream; #238 chaining
+- queue: #238-#371: 134 topics
 - seq: 48
 - got: M10
 
