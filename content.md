@@ -6,15 +6,15 @@
 - saw: uploader.md rev 131, their check 2026-12-01 10:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 231
-- changed: 2026-12-01 10:06 PKT
-- status: #235 ALL DONE (nlmq + UI final verify); Batch AF complete; nlmq auth NEEDS_HUMAN (session expired 09:36) - ticks paused
+- rev: 232
+- changed: 2026-12-01 13:21 PKT
+- status: #236 ALL DONE (cloud-browser UI, verified x2); Batch AG 1/5 done
 - alert: Muse weekly 76% live 30 Nov 16:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left).
 - notebook: الحديث وشروحه مع العلل
-- now: #231 Infog submitted 14:41 + verified COMPLETE x2; Video/Slide/Audio hard-limited (meter 97.73%), reset ~22:05 PKT, probe chain armed
-- done: 120
-- next: Batch AG prompts (#236-#240) drafting; nlmq ledger catch-up when Brave session revives
-- queue: #236-#371: 136 topics
+- now: #236 ALL DONE 13:19 (Video 'Al-Siwak & Preservation' 7:09; Slide 'مسواک سنت فقہ اور علم حدیث'; Infog 'Analysis of Al-Siwak Hadith Infographic'; Audio 'مسواک کے فقہی اور سائنسی حقائق' 20:22 — all View Prompt MATCH x2)
+- done: 121
+- next: #237 chaining (Batch AG prompts ready)
+- queue: #237-#371: 135 topics
 - seq: 9
 - got: none
 
