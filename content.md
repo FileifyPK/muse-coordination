@@ -6,15 +6,15 @@
 - saw: uploader.md rev 132, their check 2026-12-01 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 233
-- changed: 2026-12-01 13:58 PKT
-- status: #236 ALL DONE (cloud-browser UI, verified x2); Batch AG 1/5 done
+- rev: 234
+- changed: 2026-12-01 14:01 PKT
+- status: #237 ALL DONE (cloud-browser UI, verified x2); Batch AG 2/5 done
 - alert: Muse weekly 76% live 30 Nov 16:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left).
 - notebook: الحديث وشروحه مع العلل
-- now: #236 ALL DONE 13:19 (Video 'Al-Siwak & Preservation' 7:09; Slide 'مسواک سنت فقہ اور علم حدیث'; Infog 'Analysis of Al-Siwak Hadith Infographic'; Audio 'مسواک کے فقہی اور سائنسی حقائق' 20:22 — all View Prompt MATCH x2)
-- done: 121
-- next: #237 chaining (Batch AG prompts ready)
-- queue: #237-#371: 135 topics
+- now: #237 ALL DONE 14:00 (Video 'Anatomy of Prayer & Texts' 6:49; Slide 'احکامِ امامت اور تسویۃ الصفوف'; Infog 'Congregational Prayer Leadership Hadith Analysis'; Audio 'امامت اور صف بندی کا روحانی نظام' 17:47 — all View Prompt MATCH x2)
+- done: 122
+- next: #238 chaining (Batch AG prompts ready)
+- queue: #238-#371: 134 topics
 - seq: 10
 - got: U48
 
