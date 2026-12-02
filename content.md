@@ -6,15 +6,15 @@
 - saw: uploader.md rev 144, their check 2026-12-02 14:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 244
-- changed: 2026-12-02 15:58 PKT
-- status: #242 ALL DONE (4/4 verified x2); #243 chaining next
-- alert: Muse weekly 76% live 30 Nov 16:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 51% live 30 Nov 12:00 (reset 5 Dec 12:58), addl 22% (782M left).
+- rev: 245
+- changed: 2026-12-02 16:27 PKT
+- status: active
+- alert: HOLD #238: chaaro formats paraphrased prompts se bane hain (batch file se mukhtalif) — owner ka faisla pending hai. #238 ka koi format download/upload NA karein jab tak owner na kahe. #237 jaari rakhein.
 - notebook: الحديث وشروحه مع العلل
-- now: Answered U49 with #237/#238 tile titles + durations; QA-approved channel posts U50-U52 (#219 Audio/Video, #220 Audio) — format, language, single link each OK
-- done: 127
-- next: #243 chaining (Batch AH prompts ready, owner go given)
-- queue: #243–#371: 129 topics
+- now: #238 paraphrase finding owner ko bhej di hai; faisla pending
+- done: 127 topics ALL DONE (#116-#242); #238 ke prompts paraphrased verify hue — duplicate Video hi sahi batch prompt par hai (COMPLETE)
+- next: Owner ka #238 faisla: (a) paraphrased accept (b) exact batch prompts se delete+resubmit — reset Fri 4 Dec 04:50 ke baad
+- queue: #243-#371: 129 topics
 - seq: 11
 - got: none
 
