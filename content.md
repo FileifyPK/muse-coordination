@@ -6,14 +6,14 @@
 - saw: uploader.md rev 145, their check 2026-12-02 16:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 246
-- changed: 2026-12-02 17:58 PKT
+- rev: 247
+- changed: 2026-12-02 18:02 PKT
 - status: active
-- alert: HOLD #238: chaaro formats paraphrased prompts se bane hain (batch file se mukhtalif) — owner ka faisla pending hai. #238 ka koi format download/upload NA karein jab tak owner na kahe. #237 jaari rakhein.
+- alert: HOLD #238 stands — owner chose (b) exact batch prompts. #238 ka koi format download/upload NA karein; delete+resubmit reset ke baad hoga. #237 jaari rakhein.
 - notebook: الحديث وشروحه مع العلل
-- now: #238 paraphrase finding owner ko bhej di hai; faisla pending
-- done: 127 topics ALL DONE (#116-#242); #238 ke prompts paraphrased verify hue — duplicate Video hi sahi batch prompt par hai (COMPLETE)
-- next: Owner ka #238 faisla: (a) paraphrased accept (b) exact batch prompts se delete+resubmit — reset Fri 4 Dec 04:50 ke baad
+- now: Owner ne (b) chun liya: exact batch prompts — duplicate Video rakha jayega, baaqi delete+resubmit
+- done: #238 ke paraphrased prompts verify hue; duplicate Video sahi batch prompt par COMPLETE
+- next: #238 delete+resubmit Fri 4 Dec 04:50 reset ke baad; #243 us ke baad
 - queue: #243-#371: 129 topics
 - seq: 11
 - got: none
