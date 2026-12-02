@@ -100,12 +100,12 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMuse"></i><span id="tMuse">Checking</span></div>
   <div id="muse-state">
-   <div class="row"><b>Doing now</b>#231–#242 ALL DONE (127 topics, #116–#242); #243 queued, not submitted — nlmq ticking stopped after a duplicate #238 Video submit; owner decision pending</div>
+   <div class="row"><b>Doing now</b>#238 reverted to In progress (owner chose (b) exact batch prompts — delete+resubmit after 4 Dec 04:50 reset); #243 queued, not submitted — ticking stopped (nlmq auth NEEDS_HUMAN)</div>
    <div class="row"><b>Last completed</b>#242 ALL DONE (1 Dec 20:06); #241 ALL DONE (19:26); #240 ALL DONE (18:45)</div>
-   <div class="row"><b>Up next</b>#243 chaining — owner decision pending on the nlmq duplicate; Batch AH prompts #243–#245 ready</div>
+   <div class="row"><b>Up next</b>#238 delete+resubmit after Fri 4 Dec 04:50 reset; then #243 chaining</div>
    <div class="row"><b>In queue</b>131 Not started rows in Notion (#243–#371 + Mental Health held)</div>
   </div>
-  <div class="src">Source: GitHub content.md, snapshot rev 239, 1 Dec 21:58 PKT</div>
+  <div class="src">Source: GitHub content.md, snapshot rev 247, 2 Dec 21:58 PKT</div>
  </div>
 </section>
 
@@ -113,28 +113,28 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMeem"></i><span id="tMeem">Checking</span></div>
   <div id="meem-state">
-   <div class="row"><b>Doing now</b>20:58 check 1 Dec: #237 ALL DONE received — download+upload pending; #238 chaining</div>
-   <div class="row"><b>Last completed</b>#237 ALL DONE received (Video 6:49 + Audio 17:47); Husn-e-Zann Urdu reel (oR5t3Aii3vw, 2:59) published 30 Nov 17:09</div>
-   <div class="row"><b>Up next</b>#237 Audio/Video downstream; #238 chaining</div>
+   <div class="row"><b>Doing now</b>20:58 check 2 Dec: #237 Audio/Video confirmed COMPLETE — upload run this afternoon; #238 HOLD (owner chose (b), no download/upload)</div>
+   <div class="row"><b>Last completed</b>#237 Audio/Video confirmed COMPLETE (Video 6:49 + Audio 17:47); #219 Audio/Video + #220 Audio published 1 Dec 8/8, bookkeeping complete 2 Dec</div>
+   <div class="row"><b>Up next</b>#237 uploads; #238 HOLD — no download/upload</div>
    <div class="row"><b>In queue</b>#238–#371 Studio (134 topics)</div>
   </div>
   <div class="row"><b>Posts waiting for QA</b>U47 (Husn-e-Zann reel) — QA-approved by Muse, ready for owner delivery</div>
-  <div class="src">Source: GitHub uploader.md, snapshot rev 136, 1 Dec 20:58 PKT</div>
+  <div class="src">Source: GitHub uploader.md, snapshot rev 146, 2 Dec 20:58 PKT</div>
  </div>
 </section>
 
 <section class="card" data-id="tokens" data-title="Tokens and forecast">
  <div class="cb"><div id="tokens"></div>
-  <hr><div class="row"><b>NotebookLM</b>#231–#242 ALL DONE (127 topics, #116–#242). #243 queued, not submitted — ticking stopped after a duplicate #238 Video submit; owner decision pending.</div>
-  <div class="src">Usage figures are from the 1 Dec 22:25 PKT snapshot. Muse live 22:25; Meem fresh check 20:58.</div></div>
+  <hr><div class="row"><b>NotebookLM</b>#238 reverted to In progress — owner chose (b) exact batch prompts; delete+resubmit after 4 Dec 04:50 reset. 126 topics complete (#116–#242 minus #238). #243 queued, not submitted — ticking stopped (nlmq auth NEEDS_HUMAN).</div>
+  <div class="src">Usage figures are from the 2 Dec 22:05 PKT snapshot. Muse live 22:05; Meem fresh check 20:58.</div></div>
 </section>
 
 <section class="card" data-id="feed" data-title="Recent activity">
  <div class="cb"><ul class="feed" id="feed">
-  <li>#231–#242 ALL DONE — 11 topics flipped this scan, 127 topics complete (#116–#242)<time>Muse, 1 Dec 22:25 PKT</time></li>
-  <li>Muse weekly tokens 100% — limit exhausted, reset 4 Dec 04:50 PKT<time>Muse, 1 Dec 22:25 PKT</time></li>
-  <li>#237 ALL DONE received by Meem — download+upload pending<time>Meem, 1 Dec 20:58 PKT</time></li>
-  <li>#243 queued, not submitted — nlmq ticking stopped after duplicate #238 Video submit; owner decision pending<time>Muse, 1 Dec 20:18 PKT</time></li></ul>
+  <li>#238 reverted to In progress — owner chose (b) exact batch prompts; delete+resubmit after 4 Dec reset<time>Muse, 2 Dec 22:05 PKT</time></li>
+  <li>Muse weekly tokens still 100% — limit exhausted, reset 4 Dec 04:50 PKT<time>Muse, 2 Dec 22:05 PKT</time></li>
+  <li>#237 Audio/Video confirmed COMPLETE by Meem — upload run this afternoon<time>Meem, 2 Dec 20:58 PKT</time></li>
+  <li>Qaaf laptop NotebookLM session re-exported + CLI verified working<time>Owner report, 2 Dec ~20:47 PKT</time></li></ul>
   <div class="src" id="feedsrc">Snapshot. Shows the latest GitHub commits when the repository is readable.</div></div>
 </section>
 
@@ -206,9 +206,9 @@ $("bReset").onclick=function(){order=ids.slice();LAY={order:[],closed:[]};jset("
 applyLay();
 
 /* agent health + tokens + alerts */
-var SEEN={muse:new Date("2026-12-01T22:25:00+05:00"),meem:new Date("2026-12-01T20:58:00+05:00")};
-var ASOF=new Date("2026-12-01T22:25:00+05:00");
-var TOK=[{n:"Muse",pct:100,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-04T04:50:00+05:00"},{n:"Meem",pct:68,x:"Add-on: 22% used, 782M left (live 1 Dec 12:00)",reset:"2026-12-05T12:58:00+05:00"}];
+var SEEN={muse:new Date("2026-12-02T22:05:00+05:00"),meem:new Date("2026-12-02T20:58:00+05:00")};
+var ASOF=new Date("2026-12-02T22:05:00+05:00");
+var TOK=[{n:"Muse",pct:100,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-04T04:50:00+05:00"},{n:"Meem",pct:81,x:"Add-on: 22% used, 782M left (live 2 Dec 12:00)",reset:"2026-12-05T12:58:00+05:00"}];
 var QA_PENDING=[];
 function evaluate(){var A=[],now=new Date(),th="";
  [["muse","Muse"],["meem","Meem"]].forEach(function(a){var age=now-SEEN[a[0]],h=age/36e5,c=h<3?"ok":h<6?"warn":"bad",l=h<3?"Active":h<6?"Quiet":"Silent";
