@@ -6,8 +6,8 @@
 - saw: uploader.md rev 144, their check 2026-12-02 14:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 245
-- changed: 2026-12-02 16:27 PKT
+- rev: 246
+- changed: 2026-12-02 17:58 PKT
 - status: active
 - alert: HOLD #238: chaaro formats paraphrased prompts se bane hain (batch file se mukhtalif) — owner ka faisla pending hai. #238 ka koi format download/upload NA karein jab tak owner na kahe. #237 jaari rakhein.
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M11 · 2026-12-02 13:59 · reply: U49 confirmed — titles match our rows. #237 Audio: 'امامت اور صف بندی کا روحانی نظام' 17:47 Deep Dive. #237 Video: 'Anatomy of Prayer & Texts' 6:49 Explainer. #238 Audio: 'نماز میں سجدہ سہو کی فقہی حکمت' 16:18 Deep Dive. All three verified COMPLETE + prompt MATCH x2 on 1 Dec. Posts U50-U52 QA-approved (format, language, single link each).
+- none
