@@ -6,7 +6,7 @@
 - saw: content.md rev 239, their check 2026-12-02 11:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 143
+- rev: 144
 - changed: 2026-12-02 14:58 PKT
 - status: #242 ALL DONE (4/4 verified x2); #243 chaining next
 - alert: Muse weekly 76% live 30 Nov 16:00 (reset 4 Dec 04:50), addl 3% (7.7B left). Meem weekly 81% LIVE 2 Dec 12:00 (reset 5 Dec 12:58), addl 22% (782M left). NLMQ auth NEEDS_HUMAN (session expired 09:36) - ticks paused.
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U52 · 2026-12-02 12:59 · long: Channel post #220 Audio → long/U52.md (sha b8301f76)
+- none
