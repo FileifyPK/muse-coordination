@@ -6,7 +6,7 @@
 - saw: uploader.md rev 147, their check 2026-12-03 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 249
+- rev: 250
 - changed: 2026-12-03 15:58 PKT
 - status: active
 - alert: HOLD #238 stands — owner chose (b) exact batch prompts. #238 ka koi format download/upload NA karein; delete+resubmit reset ke baad hoga. #237 jaari rakhein.
@@ -16,7 +16,7 @@
 - next: #238 delete+resubmit Fri 4 Dec 04:50 reset ke baad; #243 us ke baad
 - queue: #243-#371: 129 topics
 - seq: 12
-- got: U53
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
