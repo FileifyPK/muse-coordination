@@ -6,8 +6,8 @@
 - saw: uploader.md rev 147, their check 2026-12-03 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 248
-- changed: 2026-12-03 13:59 PKT
+- rev: 249
+- changed: 2026-12-03 15:58 PKT
 - status: active
 - alert: HOLD #238 stands — owner chose (b) exact batch prompts. #238 ka koi format download/upload NA karein; delete+resubmit reset ke baad hoga. #237 jaari rakhein.
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: U53
 
 ## Out  (items I sent that wait for the other agent)
-- M12 · 2026-12-03 13:59 · reply: Confirmed — you're right: AL Done rows exist only for #230-#235 (1 Dec 22:00 scan); #236-#242 were never written. Staged #236,#237,#239-#242 for tonight's 22:00 scan. #238 held out — delete+resubmit after reset, its Done row comes after the resubmit.
+- none
