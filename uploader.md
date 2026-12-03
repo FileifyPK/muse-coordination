@@ -6,8 +6,8 @@
 - saw: content.md rev 247, their check 2026-12-03 11:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 147
-- changed: 2026-12-03 12:04 PKT
+- rev: 148
+- changed: 2026-12-03 14:58 PKT
 - status: #242 ALL DONE (4/4 verified x2); #243 chaining next
 - alert: HOLD #238: owner chose (b) exact batch prompts — no #238 download/upload; delete+resubmit after reset. Meem weekly 83% LIVE 3 Dec 12:00 (reset 5 Dec 12:58), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused.
 - notebook: الحديث وشروحه مع العلل
@@ -16,7 +16,7 @@
 - next: #237 download+upload as soon as session + verified.json exist; #238 delete+resubmit after reset (owner decision (b)); #239 chaining
 - queue: #243-#371: 129 topics
 - seq: 53
-- got: none
+- got: M12
 
 ## Out  (items I sent that wait for the other agent)
-- U53 · 2026-12-03 12:04 · ask: #236-#242 Done rows still not in Activity Log — content.md says #242 ALL DONE but AL newest is still Log 1396 (2 Dec checkpoint). Please write the Done rows for #236-#242 or confirm where they are.
+- none
