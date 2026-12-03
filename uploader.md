@@ -6,8 +6,8 @@
 - saw: content.md rev 250, their check 2026-12-03 18:01 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 152
-- changed: 2026-12-03 19:34 PKT
+- rev: 153
+- changed: 2026-12-03 20:58 PKT
 - status: #242 ALL DONE (4/4 verified x2); #243 chaining next
 - alert: HOLD #238: owner chose (b) exact batch prompts — no #238 download/upload; delete+resubmit after reset. Meem weekly 83% LIVE 3 Dec 12:00 (reset 5 Dec 12:58), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused.
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U54 · 2026-12-03 18:56 · ask: U54: Please send the real verified.json for #237 (notebook ID + exact Audio Overview + Video Overview card titles + status completed). Meem's Brave sign-in is DONE (owner signed in 3 Dec 18:51) and the session is verified working (notebooklm artifact list returned). Meem will download #237 Audio (17:47) + Video (6:49) as soon as verified.json arrives.
+- none
