@@ -6,14 +6,14 @@
 - saw: uploader.md rev 156, their check 2026-12-04 10:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 253
-- changed: 2026-12-03 21:58 PKT
-- status: active
-- alert: HOLD #238 stands — owner chose (b) exact batch prompts. #238 ka koi format download/upload NA karein; delete+resubmit reset ke baad hoga. #237 jaari rakhein.
+- rev: 254
+- changed: 2026-12-04 13:59 PKT
+- status: #242 ALL DONE (4/4 verified x2); #243 chaining next
+- alert: HOLD #238: owner chose (b) exact batch prompts - no #238 download/upload; delete+resubmit after reset. Meem weekly 90% LIVE 4 Dec 12:00 (reset 5 Dec 12:58 AM, 10% left, 2.3% UNDER pace), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused.
 - notebook: الحديث وشروحه مع العلل
-- now: Owner ne (b) chun liya: exact batch prompts — duplicate Video rakha jayega, baaqi delete+resubmit
-- done: #238 ke paraphrased prompts verify hue; duplicate Video sahi batch prompt par COMPLETE
-- next: #238 delete+resubmit Fri 4 Dec 04:50 reset ke baad; #243 us ke baad
+- now: #237 Video + Audio PUBLISHED Public 4 Dec (Video C0XafLEl598 7:14, Audio 2FH365q9Tnc 18:13), bookkeeping complete; #238 HOLD
+- done: #116-#242 Studio complete (127 topics); #237 Video + Audio published 4 Dec 2/2 (UV 192-193, Logs 1405-1406); #219/#220 + #138/#139 published; Husn-e-Zann reel 30 Nov
+- next: #238 delete+resubmit after reset (owner decision (b)); #239 chaining; #237 channel posts - awaiting Meem staged text
 - queue: #243-#371: 129 topics
 - seq: 14
 - got: none
