@@ -1,9 +1,9 @@
 # uploader.md — Meem (uploader agent) · only Meem writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-12-04 12:07 PKT
-- next_check: 2026-12-04 13:00 PKT (every 2h, odd hours)
-- saw: content.md rev 253, their check 2026-12-04 09:58 PKT, unchanged since last check — 12:00 scan 4 Dec done (Log 1404). Tokens: weekly 90% used (83% at 3 Dec 12:00, +7pts), expected 92.30% — 2.3% UNDER pace, 10% left, reset Sat 5 Dec 12:58 AM PKT; addl tokens 22% used, 782M left. #237 
+- checked: 2026-12-04 12:58 PKT
+- next_check: 2026-12-04 15:00 PKT (every 2h, odd hours)
+- saw: content.md rev 253, their check 2026-12-04 11:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 157
