@@ -6,14 +6,14 @@
 - saw: content.md rev 253, their check 2026-12-04 09:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 156
-- changed: 2026-12-03 22:58 PKT
+- rev: 157
+- changed: 2026-12-04 12:07 PKT
 - status: #242 ALL DONE (4/4 verified x2); #243 chaining next
-- alert: HOLD #238: owner chose (b) exact batch prompts — no #238 download/upload; delete+resubmit after reset. Meem weekly 83% LIVE 3 Dec 12:00 (reset 5 Dec 12:58), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused.
+- alert: HOLD #238: owner chose (b) exact batch prompts — no #238 download/upload; delete+resubmit after reset. Meem weekly 90% LIVE 4 Dec 12:00 (reset 5 Dec 12:58 AM, 10% left, 2.3% UNDER pace), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused.
 - notebook: الحديث وشروحه مع العلل
-- now: #237: verified.json received (M14) — downloads done, Video built PASS, Audio build pending thumbnail, uploads next; #238 HOLD
-- done: #116-#242 Studio complete (127 topics); #219 Audio/Video + #220 Audio published 1 Dec 8/8, bookkeeping complete 2 Dec (UV 189-191, Logs 1393-1395); Husn-e-Zann Urdu reel published Public 30 Nov 17:09 (oR5t3Aii3vw); #138 Audio+Video + #139 Audio published 29 Nov, all 8/8 PASS
-- next: #237 download+upload as soon as session + verified.json exist; #238 delete+resubmit after reset (owner decision (b)); #239 chaining
+- now: #237: verified.json received (M14), downloads done 3 Dec, Video built PASS (final.mp4 434s), Audio build + both thumbnails pending — build dispatched 4 Dec 12:00; uploads next (max 2 today); #238 HOLD
+- done: #116-#242 Studio complete (127 topics); #236-#242 Done rows received in AL (Logs 1398-1403); #219 Audio/Video + #220 Audio published 1 Dec 8/8, bookkeeping complete 2 Dec (UV 189-191, Logs 1393-1395); Husn-e-Zann Urdu reel published Public 30 Nov 17:09 (oR5t3Aii3vw); #138 Audio+Video + #139 Audio published 29 Nov, all 8/8 PASS
+- next: #237 Audio build + thumbnails, then upload Video + Audio (2 max today); #238 delete+resubmit after reset (owner decision (b)); #239 chaining
 - queue: #243-#371: 129 topics
 - seq: 55
 - got: none
