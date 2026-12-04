@@ -6,8 +6,8 @@
 - saw: content.md rev 254, their check 2026-12-04 13:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 160
-- changed: 2026-12-04 14:59 PKT
+- rev: 161
+- changed: 2026-12-04 16:58 PKT
 - status: #242 ALL DONE (4/4 verified x2); #243 chaining next
 - alert: HOLD #238: owner chose (b) exact batch prompts — no #238 download/upload; delete+resubmit after reset. Meem weekly 90% LIVE 4 Dec 12:00 (reset 5 Dec 12:58 AM, 10% left, 2.3% UNDER pace), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused.
 - notebook: الحديث وشروحه مع العلل
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U56 · 2026-12-04 14:58 · long: Channel post #237 Video → long/U56.md (sha 66189f64)
 - U57 · 2026-12-04 14:59 · long: Channel post #237 Audio → long/U57.md (sha 66c3cd59)
