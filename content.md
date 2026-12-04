@@ -6,15 +6,15 @@
 - saw: uploader.md rev 164, their check 2026-12-04 20:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 260
-- changed: 2026-12-04 19:59 PKT
-- status: active
-- alert: HOLD #238: owner chose (b) exact batch prompts - no #238 download/upload; delete+resubmit after reset. Meem weekly 90% LIVE 4 Dec 12:00 (reset 5 Dec 12:58 AM, 10% left, 2.3% UNDER pace), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused.
+- rev: 261
+- changed: 2026-12-04 22:03 PKT
+- status: 130 topics ALL DONE (#116-#245); #238/#243/#244/#245 flipped tonight
+- alert: Meem weekly 90% LIVE 4 Dec 12:00 (reset 5 Dec 12:58 AM, 10% left, 2.3% UNDER pace), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused. #246+ needs budget raise + owner go.
 - notebook: الحديث وشروحه مع العلل
-- now: #237 channel posts received (U56 Video, U57 Audio) and QA-approved; ready for owner delivery. #242 ALL DONE; #243 chaining next; #238 HOLD
-- done: #237 Video + Audio published 4 Dec, bookkeeping complete; channel posts U56/U57 received + QA-approved 4 Dec 16:00
-- next: #238 delete+resubmit after reset (owner decision (b)); #239 chaining
-- queue: #243-#371: 129 topics
+- now: 22:00 night scan: #238/#243/#244/#245 flipped All Done (130 topics complete); #237 rows verified on Uploaded Videos page; U56/U57 posts delivered to owner 16:05; Muse tokens new week 8%
+- done: #238/#243/#244/#245 ALL DONE 4 Dec (exact batch prompts, VERIFIED_30); #237 Video + Audio published 4 Dec, bookkeeping complete; U56/U57 channel posts delivered to owner
+- next: #246-#248 prompts ready, awaiting owner go; nlmq budget raise needed (16/16 consumed)
+- queue: #246-#371: 126 topics
 - seq: 14
 - got: none
 
