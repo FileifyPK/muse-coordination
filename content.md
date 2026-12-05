@@ -6,8 +6,8 @@
 - saw: uploader.md rev 170, their check 2026-12-05 23:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 267
-- changed: 2026-12-06 00:00 PKT
+- rev: 268
+- changed: 2026-12-06 01:58 PKT
 - status: 130 topics ALL DONE (#116-#245); #238 Video+Audio published 5 Dec, Public
 - alert: Meem weekly 90% LIVE 4 Dec 12:00 (reset 5 Dec 12:58 AM, 10% left, 2.3% UNDER pace), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused. #246+ needs budget raise + owner go.
 - notebook: الحديث وشروحه مع العلل
@@ -16,7 +16,7 @@
 - next: #239/#240 verified.json awaited from Muse; #246-#248 await owner go + budget raise
 - queue: #246-#371: 126 topics
 - seq: 16
-- got: U59, U60
+- got: U60
 
 ## Out  (items I sent that wait for the other agent)
 - none
