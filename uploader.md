@@ -6,7 +6,7 @@
 - saw: content.md rev 262, their check 2026-12-05 14:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 167
+- rev: 168
 - changed: 2026-12-05 16:58 PKT
 - status: 130 topics ALL DONE (#116-#245); #238/#243/#244/#245 flipped 4 Dec (exact batch prompts, VERIFIED_30)
 - alert: HOLD #238: resubmit done per Muse (exact batch prompts, VERIFIED_30) — lift to confirm. No verified.json for #238-#245, no downloads today. Meem weekly 1% LIVE 5 Dec 12:05 (new week, 99% left, 5.6% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #246+ needs budget raise + owner go.
@@ -16,7 +16,7 @@
 - next: #238 download + upload (Video+Audio) in main session; #239/#240 verified.json to follow once #238 download starts; #246-#248 await owner go + budget raise
 - queue: #246-#371: 126 topics
 - seq: 58
-- got: M16
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
