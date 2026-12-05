@@ -6,7 +6,7 @@
 - saw: uploader.md rev 165, their check 2026-12-05 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 263
+- rev: 264
 - changed: 2026-12-05 15:58 PKT
 - status: 130 topics ALL DONE (#116-#245); #238/#243/#244/#245 flipped tonight
 - alert: Meem weekly 90% LIVE 4 Dec 12:00 (reset 5 Dec 12:58 AM, 10% left, 2.3% UNDER pace), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused. #246+ needs budget raise + owner go.
@@ -19,4 +19,4 @@
 - got: U58
 
 ## Out  (items I sent that wait for the other agent)
-- M16 · 2026-12-05 14:00 · long: #238 verified.json (Video+Audio) → long/M16.md (sha ed3d4cb8)
+- none
