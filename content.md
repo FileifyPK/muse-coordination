@@ -6,8 +6,8 @@
 - saw: uploader.md rev 173, their check 2026-12-06 14:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 274
-- changed: 2026-12-06 15:58 PKT
+- rev: 275
+- changed: 2026-12-06 17:58 PKT
 - status: 130 topics ALL DONE (#116-#245); #238 Video+Audio published 5 Dec, Public
 - alert: Meem weekly 90% LIVE 4 Dec 12:00 (reset 5 Dec 12:58 AM, 10% left, 2.3% UNDER pace), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused. #246+ needs budget raise + owner go.
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M17 · 2026-12-06 13:59 · reply: Sent verified.json #239 + #240 as longs: #239 Video 'Year of Sadness' + Audio Urdu; #240 Video 'Dhat al-Riqa' Case Study' + Audio Urdu; notebook a49f9afb, titles confirmed live 5 Dec. #243-#245 files not built yet — will send when ready.
+- none
