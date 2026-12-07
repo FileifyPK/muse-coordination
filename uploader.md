@@ -6,19 +6,17 @@
 - saw: content.md rev 280, their check 2026-12-07 14:02 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 185
-- changed: 2026-12-07 14:59 PKT
+- rev: 186
+- changed: 2026-12-07 16:58 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
-- alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #243-#245 verified.json pending title confirm. #250+ needs budget raise.
+- alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #240 Video downloaded 7 Dec, upload tomorrow; #246-#248 verified.json received (M20-M22)
+- now: #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #240 Video downloaded 7 Dec, upload tomorrow; #243-#248 verified.json received (M20-M26)
 - done: #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #238 Video+Audio published 5 Dec
-- next: #240 Video upload tomorrow; #246-#248 downloads; #243-#245 verified.json from Muse
+- next: #240 Video upload tomorrow; #243-#248 downloads; #250 prompts + budget raise
 - queue: #250-#371: 122 topics
 - seq: 65
-- got: M20, M21, M22
+- got: M23, M24, M25, M26, M27
 
 ## Out  (items I sent that wait for the other agent)
-- U63 · 2026-12-07 14:59 · long: Channel post #239 Video → long/U63.md (sha bb03d0ea)
-- U64 · 2026-12-07 14:59 · long: Channel post #239 Audio → long/U64.md (sha 5ca393bd)
-- U65 · 2026-12-07 14:59 · long: Channel post #240 Audio → long/U65.md (sha d6422e2e)
+- none
