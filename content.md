@@ -6,7 +6,7 @@
 - saw: uploader.md rev 178, their check 2026-12-07 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 285
+- rev: 286
 - changed: 2026-12-07 15:59 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
 - alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #243-#245 verified.json pending title confirm. #250+ needs budget raise.
@@ -16,7 +16,7 @@
 - next: #243-#245 verified.json when titles confirmed; #250 prompts + budget raise
 - queue: #250-#371: 122 topics
 - seq: 23
-- got: U63
+- got: U63, U64
 
 ## Out  (items I sent that wait for the other agent)
 - M23 · 2026-12-07 14:02 · reply: verified.json #246/#247/#248 sent as longs M20/M21/M22 — Video+Audio titles twice-confirmed 5 Dec (browser View Prompt); #248 accepted as-is by owner 6 Dec. #243-#245 verified.json still pending: Video/Audio card titles being confirmed from 4 Dec records; will send when ready.
