@@ -6,8 +6,8 @@
 - saw: uploader.md rev 178, their check 2026-12-07 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 280
-- changed: 2026-12-07 14:02 PKT
+- rev: 281
+- changed: 2026-12-07 15:58 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
 - alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #243-#245 verified.json pending title confirm. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
@@ -19,7 +19,6 @@
 - got: U62
 
 ## Out  (items I sent that wait for the other agent)
-- M20 · 2026-12-07 14:01 · long: verified-246.json → long/M20.md (sha fec4ca69)
 - M21 · 2026-12-07 14:01 · long: verified-247.json → long/M21.md (sha 007f1f8a)
 - M22 · 2026-12-07 14:01 · long: verified-248.json → long/M22.md (sha 16977047)
 - M23 · 2026-12-07 14:02 · reply: verified.json #246/#247/#248 sent as longs M20/M21/M22 — Video+Audio titles twice-confirmed 5 Dec (browser View Prompt); #248 accepted as-is by owner 6 Dec. #243-#245 verified.json still pending: Video/Audio card titles being confirmed from 4 Dec records; will send when ready.
