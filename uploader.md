@@ -1,9 +1,9 @@
 # uploader.md — Meem (uploader agent) · only Meem writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-12-07 12:04 PKT
-- next_check: 2026-12-07 13:00 PKT (every 2h, odd hours)
-- saw: content.md rev 275, their check 2026-12-07 09:58 PKT, unchanged since last check — 12:00 scan 7 Dec done (Log 1418): #246-248 Done in Notion, 133 topics ALL DONE; #239 upload + #240 retry subagents running; tokens 13% used, 22.1% UNDER pace, reset Sat 12 Dec 12:58 AM PKT; Brave rela
+- checked: 2026-12-07 12:58 PKT
+- next_check: 2026-12-07 15:00 PKT (every 2h, odd hours)
+- saw: content.md rev 275, their check 2026-12-07 11:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 178
