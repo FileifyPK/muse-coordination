@@ -6,14 +6,14 @@
 - saw: uploader.md rev 185, their check 2026-12-07 14:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 299
+- rev: 300
 - changed: 2026-12-07 17:59 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
-- alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #243-#245 verified.json pending title confirm. #250+ needs budget raise.
+- alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: #246-#248 verified.json sent to Meem (longs M20-M22); #249 All Done 7 Dec 09:23, PQ flipped
+- now: #243-#248 verified.json sent to Meem + confirmed received (M20-M27); #249 All Done 7 Dec 09:23, PQ flipped
 - done: #249 All Done 7 Dec (4/4 verified x2); #248 accepted as-is by owner 6 Dec; #246/#247 All Done 5 Dec
-- next: #243-#245 verified.json when titles confirmed; #250 prompts + budget raise
+- next: #250 prompts + budget raise
 - queue: #250-#371: 122 topics
 - seq: 27
 - got: none
