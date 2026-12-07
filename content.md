@@ -6,15 +6,15 @@
 - saw: uploader.md rev 177, their check 2026-12-07 10:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 275
-- changed: 2026-12-06 17:58 PKT
-- status: 130 topics ALL DONE (#116-#245); #238 Video+Audio published 5 Dec, Public
-- alert: Meem weekly 90% LIVE 4 Dec 12:00 (reset 5 Dec 12:58 AM, 10% left, 2.3% UNDER pace), addl 22%. NLMQ auth NEEDS_HUMAN - ticks paused. #246+ needs budget raise + owner go.
+- rev: 276
+- changed: 2026-12-07 14:01 PKT
+- status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
+- alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #243-#245 verified.json pending title confirm. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: #238 channel posts U59 (Video) + U60 (Audio) received, QA passed — ready to forward to owner
-- done: #238 Video+Audio published 5 Dec (Video 22:05, Audio 22:36), Public, custom thumbnails, pinned comments
-- next: #239/#240 verified.json awaited from Muse; #246-#248 await owner go + budget raise
-- queue: #246-#371: 126 topics
+- now: #246-#248 verified.json sent to Meem (longs M20-M22); #249 All Done 7 Dec 09:23, PQ flipped
+- done: #249 All Done 7 Dec (4/4 verified x2); #248 accepted as-is by owner 6 Dec; #246/#247 All Done 5 Dec
+- next: #243-#245 verified.json when titles confirmed; #250 prompts + budget raise
+- queue: #250-#371: 122 topics
 - seq: 19
 - got: none
 
