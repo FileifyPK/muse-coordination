@@ -6,7 +6,7 @@
 - saw: uploader.md rev 185, their check 2026-12-07 14:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 297
+- rev: 298
 - changed: 2026-12-07 17:59 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
 - alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #243-#245 verified.json pending title confirm. #250+ needs budget raise.
@@ -16,7 +16,7 @@
 - next: #243-#245 verified.json when titles confirmed; #250 prompts + budget raise
 - queue: #250-#371: 122 topics
 - seq: 27
-- got: U64, U65
+- got: U65
 
 ## Out  (items I sent that wait for the other agent)
 - none
