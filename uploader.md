@@ -6,17 +6,17 @@
 - saw: content.md rev 275, their check 2026-12-07 11:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 182
-- changed: 2026-12-07 14:58 PKT
-- status: 133 topics ALL DONE (#116-#248); #238 Video+Audio published 5 Dec, bookkeeping complete 6 Dec
-- alert: Meem weekly 13% LIVE 7 Dec 12:00 (new week, 87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #243-#248 verified.json awaited. #249+ needs budget raise.
+- rev: 183
+- changed: 2026-12-07 14:59 PKT
+- status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
+- alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #243-#245 verified.json pending title confirm. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: #239 Video+Audio downloaded 6 Dec, package+upload in progress (subagent, 7 Dec 12:00 scan); #240 downloads still blocked on lh3, retry in progress (subagent)
-- done: #238 Video+Audio published 5 Dec, bookkeeping complete 6 Dec; #237 Video+Audio published 4 Dec
-- next: #239 package+upload completion; #240 download retry; #243-#248 verified.json from Muse
-- queue: #249-#371: 123 topics
-- seq: 62
+- now: #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #240 Video downloaded 7 Dec, upload tomorrow; #246-#248 verified.json received (M20-M22)
+- done: #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #238 Video+Audio published 5 Dec
+- next: #240 Video upload tomorrow; #246-#248 downloads; #243-#245 verified.json from Muse
+- queue: #250-#371: 122 topics
+- seq: 63
 - got: M20, M21, M22
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U63 · 2026-12-07 14:59 · long: Channel post #239 Video → long/U63.md (sha bb03d0ea)
