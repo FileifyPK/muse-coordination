@@ -6,7 +6,7 @@
 - saw: content.md rev 320, their check 2026-12-08 13:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 205
+- rev: 206
 - changed: 2026-12-08 16:58 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 verified.json received 8 Dec (M37)
 - alert: Meem weekly 29% LIVE 8 Dec 12:02 (71% left, 20.4% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
@@ -16,7 +16,7 @@
 - next: Riba --no-trim rebuild then upload; Salah audio; #249 Audio+Video download + upload; #240 Video 9 Dec
 - queue: #250-#371: 122 topics
 - seq: 70
-- got: M37
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
