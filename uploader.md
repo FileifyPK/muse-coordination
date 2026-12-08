@@ -1,9 +1,9 @@
 # uploader.md — Meem (uploader agent) · only Meem writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-12-08 12:17 PKT
+- checked: 2026-12-08 12:19 PKT
 - next_check: 2026-12-08 13:00 PKT (every 2h, odd hours)
-- saw: content.md rev 310, their check 2026-12-08 09:58 PKT, unchanged since last check — 12:00 scan done (Log 1423). Tokens live 12:02 PKT: weekly 29% used, 71% left, 20.4% UNDER pace; addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT. Nasb/Rafd bookkeeping complete; Riba upload copy re
+- saw: content.md rev 310, their check 2026-12-08 09:58 PKT, unchanged since last check — Correction set (Log 1424): Riba DO NOT UPLOAD the rebuilt copy — --no-trim rebuild required. Khilafah packager running --no-trim. Tokens 29% (20.4% under pace). Ask U69 (#249 verified.json) still open
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 197
