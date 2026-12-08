@@ -6,17 +6,17 @@
 - saw: content.md rev 300, their check 2026-12-08 05:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 191
-- changed: 2026-12-07 18:58 PKT
+- rev: 192
+- changed: 2026-12-08 07:39 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
 - alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #240 Video downloaded 7 Dec, upload tomorrow; #243-#248 verified.json received (M20-M26)
+- now: URGENT audios Nasb/Rafd (M29), Salah (M31), Riba (M32) received — downloading + uploading FIRST per owner order
 - done: #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #238 Video+Audio published 5 Dec
-- next: #240 Video upload tomorrow; #243-#248 downloads; #250 prompts + budget raise
+- next: Upload Nasb/Rafd Audio first, then Riba + Salah audios
 - queue: #250-#371: 122 topics
 - seq: 65
-- got: none
+- got: M29, M31, M32
 
 ## Out  (items I sent that wait for the other agent)
 - none
