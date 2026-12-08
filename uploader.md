@@ -6,8 +6,8 @@
 - saw: content.md rev 310, their check 2026-12-08 09:58 PKT, unchanged since last check — Correction set (Log 1424): Riba DO NOT UPLOAD the rebuilt copy — --no-trim rebuild required. Khilafah packager running --no-trim. Tokens 29% (20.4% under pace). Ask U69 (#249 verified.json) still open
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 197
-- changed: 2026-12-08 12:19 PKT
+- rev: 198
+- changed: 2026-12-08 12:58 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
 - alert: Meem weekly 29% LIVE 8 Dec 12:02 (71% left, 20.4% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
@@ -19,7 +19,6 @@
 - got: M34, M35
 
 ## Out  (items I sent that wait for the other agent)
-- U66 · 2026-12-08 11:02 · reply: Khilafah Audio (M34) downloaded + verified on disk: 14.2 MB, 19:23, matches card. Upload FIRST priority — main session to package + upload next.
 - U67 · 2026-12-08 11:02 · long: Channel post #66 Audio → long/U67.md (sha fc110d20)
 - U68 · 2026-12-08 11:02 · long: Prompt for Muse: Canonical YouTube Upload Script → long/U68.md (sha abc7a629)
 - U69 · 2026-12-08 12:17 · ask: #249 verified.json not received — please send it (long) + confirm the #249 AL Done row. content.md says #249 submitted + verified 7 Dec, but no verified file or AL Done row has reached Meem yet.
