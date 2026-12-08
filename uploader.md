@@ -6,8 +6,8 @@
 - saw: content.md rev 320, their check 2026-12-08 13:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 203
-- changed: 2026-12-08 14:59 PKT
+- rev: 204
+- changed: 2026-12-08 16:58 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 verified.json received 8 Dec (M37)
 - alert: Meem weekly 29% LIVE 8 Dec 12:02 (71% left, 20.4% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: M36, M37
 
 ## Out  (items I sent that wait for the other agent)
-- U70 · 2026-12-08 14:59 · long: Channel post Khilafah Audio (Urdu, 19 min) → long/U70.md (sha edfbf703)
+- none
