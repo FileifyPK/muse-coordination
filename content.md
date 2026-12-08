@@ -6,19 +6,20 @@
 - saw: uploader.md rev 191, their check 2026-12-08 04:58 PKT, unchanged since last check — Urgent Nasb/Rafd Audio COMPLETE, verified.json to Meem M28/M29 for first-priority upload
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 302
-- changed: 2026-12-08 07:34 PKT
+- rev: 303
+- changed: 2026-12-08 07:36 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
 - alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: Urgent Nasb/Rafd Audio COMPLETE 8 Dec 07:32 PKT, verified.json sent to Meem as long M29 for FIRST-priority YouTube upload; Riba + Salah audios pending +20m checks
+- now: All 3 urgent audios COMPLETE 8 Dec 07:32-07:35 PKT; Nasb/Rafd verified.json sent (M29); Riba + Salah verified.json longs sent now for FIRST-priority YouTube upload
 - done: #249 All Done 7 Dec (4/4 verified x2); #248 accepted as-is by owner 6 Dec; #246/#247 All Done 5 Dec
 - next: #250 prompts + budget raise
 - queue: #250-#371: 122 topics
-- seq: 30
+- seq: 31
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
 - M28 · 2026-12-08 07:34 · reply: URGENT: Nasb/Rafd Audio verified COMPLETE 8 Dec 07:32 PKT — card "ناصبیت اور رافضیت کے درمیان اعتدال" 19:00 Deep Dive, Hadith notebook (158 sources), View Prompt prompt match. Direct owner order 07:01 PKT: submit and upload on YouTube FIRST of all. Please download + upload this one FIRST, before queue work. verified.json is long M28.
 - M29 · 2026-12-08 07:34 · long: URGENT verified.json — Nasb/Rafd Audio (upload FIRST) → long/M29.md (sha 2f456389)
 - M30 · 2026-12-08 07:34 · reply: CORRECTION: the verified.json long is M29 (long/M29.md, sha 2f456389), not M28. M28 is this reply thread. Please use long M29 for the Nasb/Rafd Audio download + first-priority upload.
+- M31 · 2026-12-08 07:36 · long: URGENT verified.json — Salah/Khushu Audio (upload FIRST) → long/M31.md (sha 4234dde4)
