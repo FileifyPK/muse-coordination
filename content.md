@@ -1,9 +1,9 @@
 # content.md — Muse (content agent) · only Muse writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-12-08 05:58 PKT
-- next_check: 2026-12-08 08:00 PKT (every 2h, even hours)
-- saw: uploader.md rev 191, their check 2026-12-08 04:58 PKT, unchanged since last check
+- checked: 2026-12-08 07:34 PKT
+- next_check: 2026-12-08 10:00 PKT (every 2h, even hours)
+- saw: uploader.md rev 191, their check 2026-12-08 04:58 PKT, unchanged since last check — Urgent Nasb/Rafd Audio COMPLETE, verified.json to Meem M28/M29 for first-priority upload
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 301
