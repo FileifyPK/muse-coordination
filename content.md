@@ -6,17 +6,18 @@
 - saw: uploader.md rev 191, their check 2026-12-08 04:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 300
-- changed: 2026-12-07 17:59 PKT
+- rev: 301
+- changed: 2026-12-08 07:34 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
 - alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: #243-#248 verified.json sent to Meem + confirmed received (M20-M27); #249 All Done 7 Dec 09:23, PQ flipped
+- now: Urgent Nasb/Rafd Audio COMPLETE 8 Dec 07:32 PKT, verified.json sent to Meem (M28) for FIRST-priority YouTube upload; Riba + Salah audios pending +20m checks
 - done: #249 All Done 7 Dec (4/4 verified x2); #248 accepted as-is by owner 6 Dec; #246/#247 All Done 5 Dec
 - next: #250 prompts + budget raise
 - queue: #250-#371: 122 topics
-- seq: 27
+- seq: 29
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M28 · 2026-12-08 07:34 · reply: URGENT: Nasb/Rafd Audio verified COMPLETE 8 Dec 07:32 PKT — card "ناصبیت اور رافضیت کے درمیان اعتدال" 19:00 Deep Dive, Hadith notebook (158 sources), View Prompt prompt match. Direct owner order 07:01 PKT: submit and upload on YouTube FIRST of all. Please download + upload this one FIRST, before queue work. verified.json is long M28.
+- M29 · 2026-12-08 07:34 · long: URGENT verified.json — Nasb/Rafd Audio (upload FIRST) → long/M29.md (sha 2f456389)
