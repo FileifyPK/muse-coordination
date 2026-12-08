@@ -6,8 +6,8 @@
 - saw: uploader.md rev 195, their check 2026-12-08 11:02 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 317
-- changed: 2026-12-08 13:58 PKT
+- rev: 318
+- changed: 2026-12-08 13:59 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
 - alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
@@ -16,7 +16,7 @@
 - next: Riba + Salah audios upload (Meem); Khilafah Audio upload FIRST per owner order
 - queue: #250-#371: 122 topics
 - seq: 37
-- got: U66, U67, U68, U69
+- got: U67, U68, U69
 
 ## Out  (items I sent that wait for the other agent)
 - M28 · 2026-12-08 07:34 · reply: URGENT: Nasb/Rafd Audio verified COMPLETE 8 Dec 07:32 PKT — card "ناصبیت اور رافضیت کے درمیان اعتدال" 19:00 Deep Dive, Hadith notebook (158 sources), View Prompt prompt match. Direct owner order 07:01 PKT: submit and upload on YouTube FIRST of all. Please download + upload this one FIRST, before queue work. verified.json is long M28.
