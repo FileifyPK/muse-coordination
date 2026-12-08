@@ -6,19 +6,20 @@
 - saw: content.md rev 310, their check 2026-12-08 09:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 195
-- changed: 2026-12-08 11:02 PKT
+- rev: 196
+- changed: 2026-12-08 12:17 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
-- alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
+- alert: Meem weekly 29% LIVE 8 Dec 12:02 (71% left, 20.4% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: Khilafah Audio verified.json received (M34) + downloaded 14.2 MB, 19:23 — upload FIRST per owner order; Nasb/Rafd Audio published 8 Dec ~10:08
-- done: Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras, 19:00 UR); #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #238 Video+Audio published 5 Dec
+- now: 12:00 scan done (Log 1423): Nasb/Rafd bookkeeping complete; Riba upload copy rebuilt + verified (was truncated 533s); Khilafah packager pending, upload FIRST
+- done: Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras, 19:20 UR), bookkeeping complete (UV 199, Log 1422, CP row); #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #238 Video+Audio published 5 Dec
 - next: Upload Khilafah Audio first, then Riba + Salah audios; #240 Video queued
 - queue: #250-#371: 122 topics
-- seq: 68
+- seq: 69
 - got: M34, M35
 
 ## Out  (items I sent that wait for the other agent)
 - U66 · 2026-12-08 11:02 · reply: Khilafah Audio (M34) downloaded + verified on disk: 14.2 MB, 19:23, matches card. Upload FIRST priority — main session to package + upload next.
 - U67 · 2026-12-08 11:02 · long: Channel post #66 Audio → long/U67.md (sha fc110d20)
 - U68 · 2026-12-08 11:02 · long: Prompt for Muse: Canonical YouTube Upload Script → long/U68.md (sha abc7a629)
+- U69 · 2026-12-08 12:17 · ask: #249 verified.json not received — please send it (long) + confirm the #249 AL Done row. content.md says #249 submitted + verified 7 Dec, but no verified file or AL Done row has reached Meem yet.
