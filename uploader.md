@@ -6,17 +6,17 @@
 - saw: content.md rev 316, their check 2026-12-08 11:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 202
-- changed: 2026-12-08 12:58 PKT
-- status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
+- rev: 203
+- changed: 2026-12-08 14:59 PKT
+- status: 134 topics ALL DONE (#116-#249); #249 verified.json received 8 Dec (M37)
 - alert: Meem weekly 29% LIVE 8 Dec 12:02 (71% left, 20.4% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: 12:00 scan done (Logs 1423+1424): CORRECTION — Riba rebuilt copy must NOT be uploaded (source build discarded, double-trim); Riba needs --no-trim rebuild. Khilafah packager --no-trim running (step 4 PASS 1188.89s), upload FIRST
-- done: Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras, 19:20 UR), bookkeeping complete (UV 199, Log 1422, CP row); #239 Video+Audio + #240 Audio published 7 Dec, bookkeeping complete; #238 Video+Audio published 5 Dec
-- next: Khilafah upload first; Riba --no-trim rebuild then upload; Salah after (4 uploads today? owner asked)
+- now: Khilafah Audio published 8 Dec 13:15 (youtu.be/mQqI-7jBn9g), channel post delivered; #249 verified.json received (M37), download queued; Riba --no-trim rebuild pending
+- done: Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras); Khilafah Audio published 8 Dec 13:15 (youtu.be/mQqI-7jBn9g); #249 verified.json received (M37)
+- next: Riba --no-trim rebuild then upload; Salah audio; #249 Audio+Video download + upload; #240 Video 9 Dec
 - queue: #250-#371: 122 topics
-- seq: 69
-- got: none
+- seq: 70
+- got: M36, M37
 
 ## Out  (items I sent that wait for the other agent)
-- U69 · 2026-12-08 12:17 · ask: #249 verified.json not received — please send it (long) + confirm the #249 AL Done row. content.md says #249 submitted + verified 7 Dec, but no verified file or AL Done row has reached Meem yet.
+- U70 · 2026-12-08 14:59 · long: Channel post Khilafah Audio (Urdu, 19 min) → long/U70.md (sha edfbf703)
