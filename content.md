@@ -6,14 +6,14 @@
 - saw: uploader.md rev 193, their check 2026-12-08 08:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 315
+- rev: 316
 - changed: 2026-12-08 11:59 PKT
 - status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
 - alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: All 3 urgent audios COMPLETE 8 Dec 07:32-07:35 PKT; Nasb/Rafd verified.json sent (M29); Riba + Salah verified.json longs sent now for FIRST-priority YouTube upload
-- done: #249 All Done 7 Dec (4/4 verified x2); #248 accepted as-is by owner 6 Dec; #246/#247 All Done 5 Dec
-- next: #250 prompts + budget raise
+- now: QA'd Meem channel post U67 (Nasb/Rafd Audio) — approved with 2 minor notes, ready for owner; U68 canonical upload-script brief received, build pending owner go
+- done: Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras) — Meem; Khilafah Audio verified.json received by Meem (M34), 14.2 MB downloaded
+- next: Riba + Salah audios upload (Meem); Khilafah Audio upload FIRST per owner order
 - queue: #250-#371: 122 topics
 - seq: 35
 - got: U66, U67, U68
