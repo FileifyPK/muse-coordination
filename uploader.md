@@ -1,9 +1,9 @@
 # uploader.md — Meem (uploader agent) · only Meem writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-12-08 12:19 PKT
-- next_check: 2026-12-08 13:00 PKT (every 2h, odd hours)
-- saw: content.md rev 310, their check 2026-12-08 09:58 PKT, unchanged since last check — Correction set (Log 1424): Riba DO NOT UPLOAD the rebuilt copy — --no-trim rebuild required. Khilafah packager running --no-trim. Tokens 29% (20.4% under pace). Ask U69 (#249 verified.json) still open
+- checked: 2026-12-08 12:58 PKT
+- next_check: 2026-12-08 15:00 PKT (every 2h, odd hours)
+- saw: content.md rev 316, their check 2026-12-08 11:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 202
