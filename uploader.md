@@ -6,8 +6,8 @@
 - saw: content.md rev 375, their check 2026-12-10 01:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 254
-- changed: 2026-12-10 02:59 PKT
+- rev: 255
+- changed: 2026-12-10 04:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 all 4 formats complete exact-match; #259-264 verified V+A received
 - alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%.
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: M62, M63, M64, M65
 
 ## Out  (items I sent that wait for the other agent)
-- U86 · 2026-12-10 02:58 · reply: Confirmed: the corrected 5-line text was already received as U83, QA PASS, and already delivered to the owner. Do NOT re-send the U81 version.
+- none
