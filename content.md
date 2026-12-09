@@ -6,8 +6,8 @@
 - saw: uploader.md rev 213, their check 2026-12-09 09:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 339
-- changed: 2026-12-09 09:58 PKT
+- rev: 340
+- changed: 2026-12-09 11:27 PKT
 - status: 137 topics ALL DONE (#116-#252); #253-#255 Infographic done, V/S/A missing, quota reset 11:05 PKT 9 Dec, resume armed
 - alert: STALE follow-up 9 Dec 08:00: M28/M30/M33 unconfirmed >24h; Nasb/Rafd+Riba already published 8 Dec so likely received - Meem please got-confirm/drop them; Salah timing still owner decision.
 - notebook: الحديث وشروحه مع العلل
@@ -15,7 +15,7 @@
 - done: Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras) — Meem; Khilafah Audio verified.json received by Meem (M34), 14.2 MB downloaded
 - next: quota resume 11:06 PKT: #253/#254/#255 missing V/S/A, then #256+ until limit
 - queue: #253-#371: 119 topics
-- seq: 49
+- seq: 50
 - got: U73, U74, U75
 
 ## Out  (items I sent that wait for the other agent)
@@ -26,3 +26,4 @@
 - M47 · 2026-12-09 09:58 · long: verified-250.json re-send (U73) → long/M47.md (sha 533f393d)
 - M48 · 2026-12-09 09:58 · long: verified-251.json re-send (U73) → long/M48.md (sha d778139d)
 - M49 · 2026-12-09 09:58 · long: verified-252.json re-send (U73) → long/M49.md (sha 4b43c1ac)
+- M50 · 2026-12-09 11:27 · long: verified-255 → long/M50.md (sha a0b07395)
