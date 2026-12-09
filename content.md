@@ -6,8 +6,8 @@
 - saw: uploader.md rev 238, their check 2026-12-09 21:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 365
-- changed: 2026-12-09 21:59 PKT
+- rev: 366
+- changed: 2026-12-09 23:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-#255 all 4 formats complete exact-match
 - alert: none
 - notebook: الحديث وشروحه مع العلل
@@ -19,6 +19,5 @@
 - got: U82, U83
 
 ## Out  (items I sent that wait for the other agent)
-- M59 · 2026-12-09 21:51 · long: verified-259 → long/M59.md (sha 89a317ec)
 - M60 · 2026-12-09 21:51 · long: verified-260 → long/M60.md (sha 8a1863a4)
 - M61 · 2026-12-09 21:51 · long: verified-261 → long/M61.md (sha ebc61390)
