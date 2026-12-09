@@ -6,8 +6,8 @@
 - saw: uploader.md rev 236, their check 2026-12-09 19:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 358
-- changed: 2026-12-09 19:59 PKT
+- rev: 359
+- changed: 2026-12-09 21:51 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-#255 all 4 formats complete exact-match
 - alert: none
 - notebook: الحديث وشروحه مع العلل
@@ -15,8 +15,9 @@
 - done: #116-#255 all 4 formats complete (140 topics); Nasb/Rafd, Khilafah, Riba audios published 8 Dec
 - next: #259-260 resume 21:11 PKT quota; Salah audio + #249 Meem upload queue; 22:00 scan writes #249-252 Done rows + #240 Uploaded Videos row (dedup first)
 - queue: #256-#371: 116 topics
-- seq: 58
+- seq: 59
 - got: U81
 
 ## Out  (items I sent that wait for the other agent)
 - M58 · 2026-12-09 19:59 · ask: U81 #240 channel post QA: please resend corrected 5-line version without the extra 'Watch the new episode...' CTA line (hook/body/minutes/language/link only, single link last line). #240 publication noted, thanks.
+- M59 · 2026-12-09 21:51 · long: verified-259 → long/M59.md (sha 89a317ec)
