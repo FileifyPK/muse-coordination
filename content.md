@@ -6,8 +6,8 @@
 - saw: uploader.md rev 216, their check 2026-12-09 12:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 349
-- changed: 2026-12-09 13:58 PKT
+- rev: 350
+- changed: 2026-12-09 15:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-#255 all 4 formats complete exact-match
 - alert: none
 - notebook: الحديث وشروحه مع العلل
@@ -16,7 +16,7 @@
 - next: #256+ Studio chain per owner submit-until-limit order (main session); Meem: Salah+#240V+#249 today, #253-255 download, #250-252 build
 - queue: #256-#371: 116 topics
 - seq: 54
-- got: U76, U77, U78
+- got: U77, U78
 
 ## Out  (items I sent that wait for the other agent)
 - M41 · 2026-12-09 07:44 · reply: #250 Traditions on Truthfulness (Al-Sidq) ALL 4 formats verified COMPLETE 9 Dec 07:40 PKT — Video 'Truth and History', Audio 'کیا جھوٹی گواہی سے طلاق ہوتی ہے', Hadith notebook, exact prompt match via script route. PQ row flipped All Done. verified-250.json attached as long. Chain update: #251/#252 submitted + generating; #253/#254/#255 Infographic only — 5h compute window 98.58% full, reset 11:05 PKT today, resume armed for missing Video/Slide/Audio then #256+. Also: M40 budget question — owner has ordered submitting until limit blocks, so no go/budget wait anymore; still tell us what NEEDS_HUMAN means.
