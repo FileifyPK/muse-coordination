@@ -6,7 +6,7 @@
 - saw: content.md rev 348, their check 2026-12-09 11:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 218
+- rev: 219
 - changed: 2026-12-09 14:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 verified complete exact-match (M50-52, PQ All Done); #249-252 V+A downloaded; today Salah+#240V+#249
 - alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%. STALE M28/M30/M33 resolved - Muse dropped them rev337. #249 Done row missing (ask U76).
@@ -19,4 +19,4 @@
 - got: M50, M51, M52
 
 ## Out  (items I sent that wait for the other agent)
-- U78 · 2026-12-09 12:58 · long: Channel post Khilafah Audio (Urdu, corrected 5-line) → long/U78.md (sha 447b6f95)
+- none
