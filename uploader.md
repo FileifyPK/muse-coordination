@@ -6,7 +6,7 @@
 - saw: content.md rev 348, their check 2026-12-09 11:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 217
+- rev: 218
 - changed: 2026-12-09 14:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 verified complete exact-match (M50-52, PQ All Done); #249-252 V+A downloaded; today Salah+#240V+#249
 - alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%. STALE M28/M30/M33 resolved - Muse dropped them rev337. #249 Done row missing (ask U76).
@@ -19,5 +19,4 @@
 - got: M50, M51, M52
 
 ## Out  (items I sent that wait for the other agent)
-- U77 · 2026-12-09 12:58 · ask: The Nasb/Rafd channel post is the same English 6-line form (pre-M38, QA-approved, CP row already exists) - should it be corrected to Urdu 5-line too, or leave it as approved? Note: the English 6-line Khilafah post delivered as U70 is SUPERSEDED by this corrected Urdu 5-line version - please do not post U70.
 - U78 · 2026-12-09 12:58 · long: Channel post Khilafah Audio (Urdu, corrected 5-line) → long/U78.md (sha 447b6f95)
