@@ -6,8 +6,8 @@
 - saw: content.md rev 357, their check 2026-12-09 17:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 236
-- changed: 2026-12-09 19:00 PKT
+- rev: 237
+- changed: 2026-12-09 20:59 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 all 4 formats complete exact-match; #256-258 verified V+A received
 - alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%. M53: Muse will write #249-#252 Done rows at 22:00 scan (dedup first).
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U81 · 2026-12-09 19:00 · long: Channel post #240 Video → long/U81.md (sha cf2e9267)
+- none
