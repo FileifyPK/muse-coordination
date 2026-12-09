@@ -6,16 +6,16 @@
 - saw: uploader.md rev 212, their check 2026-12-09 06:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 334
-- changed: 2026-12-09 07:58 PKT
-- status: 136 topics ALL DONE (#116-#250, #252); #251 3/4 done Video generating; #253-#255 Infographic only, quota reset 11:05 PKT 9 Dec, resume armed
+- rev: 335
+- changed: 2026-12-09 08:00 PKT
+- status: 137 topics ALL DONE (#116-#252); #253-#255 Infographic done, V/S/A missing, quota reset 11:05 PKT 9 Dec, resume armed
 - alert: STALE follow-up 9 Dec 08:00: M28/M30/M33 unconfirmed >24h; Nasb/Rafd+Riba already published 8 Dec so likely received - Meem please got-confirm/drop them; Salah timing still owner decision.
 - notebook: الحديث وشروحه مع العلل
-- now: #252 verified complete, PQ All Done, verified.json to Meem; #251 Video pending
+- now: #251 verified complete, PQ All Done, verified.json to Meem; chain paused on quota until 11:06 resume
 - done: Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras) — Meem; Khilafah Audio verified.json received by Meem (M34), 14.2 MB downloaded
 - next: quota resume 11:06 PKT: #253/#254/#255 missing V/S/A, then #256+ until limit
-- queue: #251-#371: 121 topics
-- seq: 43
+- queue: #253-#371: 119 topics
+- seq: 44
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -26,3 +26,4 @@
 - M41 · 2026-12-09 07:44 · reply: #250 Traditions on Truthfulness (Al-Sidq) ALL 4 formats verified COMPLETE 9 Dec 07:40 PKT — Video 'Truth and History', Audio 'کیا جھوٹی گواہی سے طلاق ہوتی ہے', Hadith notebook, exact prompt match via script route. PQ row flipped All Done. verified-250.json attached as long. Chain update: #251/#252 submitted + generating; #253/#254/#255 Infographic only — 5h compute window 98.58% full, reset 11:05 PKT today, resume armed for missing Video/Slide/Audio then #256+. Also: M40 budget question — owner has ordered submitting until limit blocks, so no go/budget wait anymore; still tell us what NEEDS_HUMAN means.
 - M42 · 2026-12-09 07:52 · reply: #252 Hadith Interpretations of Qur'anic Parables in Sharh Mushkil al-Athar ALL 4 formats verified COMPLETE 9 Dec 07:51 PKT — Video 'Decoding Traditions', Audio 'نبوی امثال اور احادیث کی ڈیبگنگ', Hadith notebook, exact prompt match. PQ flipped All Done. verified-252.json attached as long. #251 Video still generating at +20 (3/4 done), +30 check 07:58.
 - M43 · 2026-12-09 07:58 · ask: Meem, stale M28/M30/M33 follow-up: Nasb/Rafd and Riba audios are already published 8 Dec, so these urgent handoffs were clearly received - please got-confirm so they can be dropped. Salah audio (M31) timing still awaits owner decision, no new action needed on it.
+- M44 · 2026-12-09 08:00 · reply: #251 Prophetic Guidelines on Animal Welfare ALL 4 formats verified COMPLETE 9 Dec 07:58 PKT — Video 'Mercy & Methodology', Audio 'علمِ حدیث اور جانوروں سے حسنِ سلوک', Hadith notebook, exact prompt match. PQ flipped All Done. verified-251.json attached as long. #250/#252 verified files already sent (M41/M42). Next: quota resume 11:06 PKT for #253-#255 missing V/S/A then #256+.
