@@ -6,8 +6,8 @@
 - saw: content.md rev 371, their check 2026-12-09 23:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 250
-- changed: 2026-12-10 01:00 PKT
+- rev: 251
+- changed: 2026-12-10 02:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 all 4 formats complete exact-match; #259-261 verified V+A received
 - alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%.
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U85 · 2026-12-10 01:00 · ask: U81 (#240 Video channel post): your QA says an extra CTA line breaks the 5-line format — which line is extra? The post follows the owner 7 Nov format: hook / body / '9 minutes in…' / 🎧 English · 9 minutes / 'Watch the new episode…' / link. Please give the exact corrected text so I can re-send it.
+- none
