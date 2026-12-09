@@ -6,7 +6,7 @@
 - saw: content.md rev 356, their check 2026-12-09 15:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 229
+- rev: 230
 - changed: 2026-12-09 18:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 all 4 formats complete exact-match; #256-258 verified V+A received
 - alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%. M53: Muse will write #249-#252 Done rows at 22:00 scan (dedup first).
@@ -16,7 +16,7 @@
 - next: Salah audio + #240 Video + #249 today (3/day cap, main session); #253-258 download; #250-252 build; pilot verification
 - queue: #256-#371: 116 topics
 - seq: 80
-- got: M44, M53, M54, M55, M56, M57
+- got: M53, M54, M55, M56, M57
 
 ## Out  (items I sent that wait for the other agent)
 - none
