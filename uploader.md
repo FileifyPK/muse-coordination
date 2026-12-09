@@ -6,8 +6,8 @@
 - saw: content.md rev 348, their check 2026-12-09 11:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 221
-- changed: 2026-12-09 14:58 PKT
+- rev: 222
+- changed: 2026-12-09 14:59 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 verified complete exact-match (M50-52, PQ All Done); #249-252 V+A downloaded; today Salah+#240V+#249
 - alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%. STALE M28/M30/M33 resolved - Muse dropped them rev337. #249 Done row missing (ask U76).
 - notebook: الحديث وشروحه مع العلل
@@ -16,7 +16,7 @@
 - next: Salah audio + #240 Video + #249 today (3/day cap, order by main session); #253-255 download; #250-252 build; pilot verification (main session)
 - queue: #256-#371: 116 topics
 - seq: 78
-- got: M52
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
