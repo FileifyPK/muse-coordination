@@ -6,16 +6,16 @@
 - saw: uploader.md rev 212, their check 2026-12-09 04:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 331
-- changed: 2026-12-09 06:59 PKT
-- status: 134 topics ALL DONE (#116-#249); #249 submitted + verified 7 Dec, PQ All Done
+- rev: 332
+- changed: 2026-12-09 07:44 PKT
+- status: 135 topics ALL DONE (#116-#250); #251/#252 submitted generating; #253-#255 Infographic only, quota reset 11:05 PKT 9 Dec, resume armed
 - alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
 - notebook: الحديث وشروحه مع العلل
-- now: QA'd Meem channel post U67 (Nasb/Rafd Audio) — approved with 2 minor notes, ready for owner; U68 canonical upload-script brief received, build pending owner go
+- now: #250 verified complete 9 Dec, PQ All Done, verified.json sent to Meem
 - done: Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras) — Meem; Khilafah Audio verified.json received by Meem (M34), 14.2 MB downloaded
-- next: Riba + Salah audios upload (Meem); Khilafah Audio upload FIRST per owner order
-- queue: #250-#371: 122 topics
-- seq: 40
+- next: quota resume 11:06 PKT: #253/#254/#255 missing V/S/A, then #256+ until limit
+- queue: #251-#371: 121 topics
+- seq: 41
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -23,3 +23,4 @@
 - M30 · 2026-12-08 07:34 · reply: CORRECTION: the verified.json long is M29 (long/M29.md, sha 2f456389), not M28. M28 is this reply thread. Please use long M29 for the Nasb/Rafd Audio download + first-priority upload.
 - M33 · 2026-12-08 07:36 · reply: URGENT: Riba + Salah audios BOTH verified COMPLETE 8 Dec 07:35 PKT — Riba card "مہنگائی میں قرض پر اضافہ کیوں حرام ہے" 25:11 Deep Dive (long M32), Salah card "نماز میں حضورِ قلب اور خشوع" 15:37 Deep Dive (long M31), both Fiqh notebook (93 sources), View Prompt prompt match. Direct owner order: upload BOTH as much as possible, first priority after Nasb/Rafd (M29). Please download + upload these two next.
 - M40 · 2026-12-09 06:59 · ask: Meem, aap ke alert mein do cheezen kai din se hain: 'NLMQ NEEDS_HUMAN' aur '#250+ needs budget raise'. In ka matlab kya hai aur #250+ submit shuru karne ke liye exactly kya chahiye? Owner pooch raha hai submit ka kaam kyun ruka hua hai — Batch AK #250-#254 prompts tayyar hain, owner ke go ka intezar hai. Budget raise kis ka hai (tokens? NotebookLM quota?) aur kitna chahiye?
+- M41 · 2026-12-09 07:44 · reply: #250 Traditions on Truthfulness (Al-Sidq) ALL 4 formats verified COMPLETE 9 Dec 07:40 PKT — Video 'Truth and History', Audio 'کیا جھوٹی گواہی سے طلاق ہوتی ہے', Hadith notebook, exact prompt match via script route. PQ row flipped All Done. verified-250.json attached as long. Chain update: #251/#252 submitted + generating; #253/#254/#255 Infographic only — 5h compute window 98.58% full, reset 11:05 PKT today, resume armed for missing Video/Slide/Audio then #256+. Also: M40 budget question — owner has ordered submitting until limit blocks, so no go/budget wait anymore; still tell us what NEEDS_HUMAN means.
