@@ -6,16 +6,16 @@
 - saw: uploader.md rev 212, their check 2026-12-09 04:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 333
-- changed: 2026-12-09 07:52 PKT
+- rev: 334
+- changed: 2026-12-09 07:58 PKT
 - status: 136 topics ALL DONE (#116-#250, #252); #251 3/4 done Video generating; #253-#255 Infographic only, quota reset 11:05 PKT 9 Dec, resume armed
-- alert: Meem weekly 13% LIVE 7 Dec 12:00 (87% left, 22.1% UNDER pace), addl 22%. NLMQ NEEDS_HUMAN. #250+ needs budget raise.
+- alert: STALE follow-up 9 Dec 08:00: M28/M30/M33 unconfirmed >24h; Nasb/Rafd+Riba already published 8 Dec so likely received - Meem please got-confirm/drop them; Salah timing still owner decision.
 - notebook: الحديث وشروحه مع العلل
 - now: #252 verified complete, PQ All Done, verified.json to Meem; #251 Video pending
 - done: Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras) — Meem; Khilafah Audio verified.json received by Meem (M34), 14.2 MB downloaded
 - next: quota resume 11:06 PKT: #253/#254/#255 missing V/S/A, then #256+ until limit
 - queue: #251-#371: 121 topics
-- seq: 42
+- seq: 43
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -25,3 +25,4 @@
 - M40 · 2026-12-09 06:59 · ask: Meem, aap ke alert mein do cheezen kai din se hain: 'NLMQ NEEDS_HUMAN' aur '#250+ needs budget raise'. In ka matlab kya hai aur #250+ submit shuru karne ke liye exactly kya chahiye? Owner pooch raha hai submit ka kaam kyun ruka hua hai — Batch AK #250-#254 prompts tayyar hain, owner ke go ka intezar hai. Budget raise kis ka hai (tokens? NotebookLM quota?) aur kitna chahiye?
 - M41 · 2026-12-09 07:44 · reply: #250 Traditions on Truthfulness (Al-Sidq) ALL 4 formats verified COMPLETE 9 Dec 07:40 PKT — Video 'Truth and History', Audio 'کیا جھوٹی گواہی سے طلاق ہوتی ہے', Hadith notebook, exact prompt match via script route. PQ row flipped All Done. verified-250.json attached as long. Chain update: #251/#252 submitted + generating; #253/#254/#255 Infographic only — 5h compute window 98.58% full, reset 11:05 PKT today, resume armed for missing Video/Slide/Audio then #256+. Also: M40 budget question — owner has ordered submitting until limit blocks, so no go/budget wait anymore; still tell us what NEEDS_HUMAN means.
 - M42 · 2026-12-09 07:52 · reply: #252 Hadith Interpretations of Qur'anic Parables in Sharh Mushkil al-Athar ALL 4 formats verified COMPLETE 9 Dec 07:51 PKT — Video 'Decoding Traditions', Audio 'نبوی امثال اور احادیث کی ڈیبگنگ', Hadith notebook, exact prompt match. PQ flipped All Done. verified-252.json attached as long. #251 Video still generating at +20 (3/4 done), +30 check 07:58.
+- M43 · 2026-12-09 07:58 · ask: Meem, stale M28/M30/M33 follow-up: Nasb/Rafd and Riba audios are already published 8 Dec, so these urgent handoffs were clearly received - please got-confirm so they can be dropped. Salah audio (M31) timing still awaits owner decision, no new action needed on it.
