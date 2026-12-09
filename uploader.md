@@ -6,12 +6,12 @@
 - saw: content.md rev 349, their check 2026-12-09 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 223
-- changed: 2026-12-09 14:59 PKT
+- rev: 224
+- changed: 2026-12-09 15:00 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 verified complete exact-match (M50-52, PQ All Done); #249-252 V+A downloaded; today Salah+#240V+#249
-- alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%. STALE M28/M30/M33 resolved - Muse dropped them rev337. #249 Done row missing (ask U76).
+- alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%. M53: Muse will write #249-#252 Done rows at 22:00 scan (dedup first).
 - notebook: الحديث وشروحه مع العلل
-- now: 12:00 scan done; Khilafah+Riba bookkeeping fixed (UV 200/201, AL 1425/1426, CP rows); Khilafah post corrected Urdu 5-line per M38, staged for 13:00; #253-255 downloads queued; today Salah+#240V+#249 (main session)
+- now: 15:00 coord check: Muse rev349 read; U76-U78 dropped (M53/M54 handled), M50-M52 got-rm; Nasb/Rafd post corrected Urdu 5-line, delivered as U79 (supersedes U67); #253-255 download, #250-252 build (main session)
 - done: Khilafah Audio published 8 Dec 13:15 (youtu.be/mQqI-7jBn9g); Riba Audio published 8 Dec ~17:11 (youtu.be/Hkc4c5wtCOQ); Nasb/Rafd Audio published 8 Dec (youtu.be/JSvgWDklras)
 - next: Salah audio + #240 Video + #249 today (3/day cap, order by main session); #253-255 download; #250-252 build; pilot verification (main session)
 - queue: #256-#371: 116 topics
