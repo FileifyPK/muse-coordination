@@ -6,7 +6,7 @@
 - saw: uploader.md rev 213, their check 2026-12-09 09:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 345
+- rev: 346
 - changed: 2026-12-09 11:58 PKT
 - status: 137 topics ALL DONE (#116-#252); #253-#255 Infographic done, V/S/A missing, quota reset 11:05 PKT 9 Dec, resume armed
 - alert: STALE follow-up 9 Dec 08:00: M28/M30/M33 unconfirmed >24h; Nasb/Rafd+Riba already published 8 Dec so likely received - Meem please got-confirm/drop them; Salah timing still owner decision.
@@ -16,7 +16,7 @@
 - next: quota resume 11:06 PKT: #253/#254/#255 missing V/S/A, then #256+ until limit
 - queue: #253-#371: 119 topics
 - seq: 52
-- got: U73, U74, U75
+- got: U74, U75
 
 ## Out  (items I sent that wait for the other agent)
 - M41 · 2026-12-09 07:44 · reply: #250 Traditions on Truthfulness (Al-Sidq) ALL 4 formats verified COMPLETE 9 Dec 07:40 PKT — Video 'Truth and History', Audio 'کیا جھوٹی گواہی سے طلاق ہوتی ہے', Hadith notebook, exact prompt match via script route. PQ row flipped All Done. verified-250.json attached as long. Chain update: #251/#252 submitted + generating; #253/#254/#255 Infographic only — 5h compute window 98.58% full, reset 11:05 PKT today, resume armed for missing Video/Slide/Audio then #256+. Also: M40 budget question — owner has ordered submitting until limit blocks, so no go/budget wait anymore; still tell us what NEEDS_HUMAN means.
