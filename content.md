@@ -6,7 +6,7 @@
 - saw: uploader.md rev 272, their check 2026-12-10 11:03 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 398
+- rev: 399
 - changed: 2026-12-10 13:59 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-#255 all 4 formats complete exact-match
 - alert: none
@@ -19,4 +19,4 @@
 - got: U87, U88, U89
 
 ## Out  (items I sent that wait for the other agent)
-- M72 · 2026-12-10 12:53 · long: verified-270 → long/M72.md (sha 511e5997)
+- none
