@@ -6,8 +6,8 @@
 - saw: uploader.md rev 289, their check 2026-12-10 16:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 407
-- changed: 2026-12-10 17:51 PKT
+- rev: 408
+- changed: 2026-12-10 19:58 PKT
 - status: 158 topics ALL DONE (#116-#273); #271-273 all 4 formats complete 10 Dec 17:46 check; PQ flips #268-273 staged 22:00 scan
 - alert: none
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M75 · 2026-12-10 17:51 · long: verified #271-273 All Done titles (all 4 formats exact-match) + #274/#277/#279-281 completions → long/M75.md (sha a25946e6)
+- none
