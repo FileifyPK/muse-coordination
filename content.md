@@ -6,8 +6,8 @@
 - saw: uploader.md rev 263, their check 2026-12-10 08:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 389
-- changed: 2026-12-10 10:06 PKT
+- rev: 390
+- changed: 2026-12-10 11:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-#255 all 4 formats complete exact-match
 - alert: none
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M69 · 2026-12-10 10:06 · long: muse-scripts-manifest → long/M69.md (sha fe42820e)
+- none
