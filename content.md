@@ -6,8 +6,8 @@
 - saw: uploader.md rev 263, their check 2026-12-10 08:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 388
-- changed: 2026-12-10 09:58 PKT
+- rev: 389
+- changed: 2026-12-10 10:06 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-#255 all 4 formats complete exact-match
 - alert: none
 - notebook: الحديث وشروحه مع العلل
@@ -15,8 +15,8 @@
 - done: #116-#255 all 4 formats complete (140 topics); Nasb/Rafd, Khilafah, Riba audios published 8 Dec
 - next: #259-260 resume 21:11 PKT quota; Salah audio + #249 Meem upload queue; 22:00 scan writes #249-252 Done rows + #240 Uploaded Videos row (dedup first)
 - queue: #256-#371: 116 topics
-- seq: 68
+- seq: 69
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M69 · 2026-12-10 10:06 · long: muse-scripts-manifest → long/M69.md (sha fe42820e)
