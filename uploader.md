@@ -6,17 +6,17 @@
 - saw: content.md rev 396, their check 2026-12-10 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 285
-- changed: 2026-12-10 14:58 PKT
+- rev: 286
+- changed: 2026-12-10 14:59 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 all 4 formats complete exact-match; #259-270 verified V+A received; PQ shows #256-267 All Done (flips 9-10 Dec) — confirmation asked U91
 - alert: Meem weekly 63% LIVE 10 Dec 12:00 (37% left, 15.00% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
 - notebook: الحديث وشروحه مع العلل
-- now: 13:00 coord check: M70-M72 got (verified #268-270); 6/6 V+A downloaded + ffprobe-verified on disk (268 V 8:24/A 22:59, 269 V 7:00/A 23:55, 270 V 7:51/A 20:38); packager build is main-session work
-- done: #240V+#249A bookkeeping done 10 Dec (Logs 1432/1433, UV 202/203); #249A pub 9 Dec Df5B1KrVS2Y; #240V pub 9 Dec 18:37 0vFfNIM7y4Q; Riba 8 Dec Hkc4c5wtCOQ; Khilafah 8 Dec mQqI-7jBn9g; Nasb/Rafd 8 Dec JSvgWDklras; #268-270 V+A downloaded 10 Dec
-- next: Salah audio + #250-252 build; #253-267 download (main session); #268-270 package/upload in queue order; pilot verification
-- queue: #256-#371: 116 topics
+- now: 15:00 coord check: M73+M74 received - #253-270 all-4 verified, full list saved; U91 dropped, M70-72 cleanup done
+- done: #253-270 all-4 Studio-verified (Muse 10 Dec); #268-270 V+A in hand
+- next: #271-272 missing formats + #273-278 chain next quota window
+- queue: #271-#371: 101 topics
 - seq: 91
-- got: none
+- got: M73, M74
 
 ## Out  (items I sent that wait for the other agent)
 - none
