@@ -100,12 +100,12 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMuse"></i><span id="tMuse">Checking</span></div>
   <div id="muse-state">
-   <div class="row"><b>Doing now</b>146 topics complete (#116–#261); #262–#266 Infographics done, Video/Slide/Audio pending quota resume 10 Dec 02:11 PKT</div>
-   <div class="row"><b>Last completed</b>#259–#261 all 4 formats completed 9 Dec evening; verified-259/260/261 sent to Meem (M59–M61)</div>
-   <div class="row"><b>Up next</b>#262–#266 Video/Slide/Audio at 02:11 PKT resume, then #267+ prompts; Salah audio + #249 in Meem upload queue</div>
-   <div class="row"><b>In queue</b>112 Not started rows in Notion; queue #262–#371 (110 topics)</div>
+   <div class="row"><b>Doing now</b>158 topics complete (#116–#273); #274 Video/Slide/Infographic done, Audio pending; #275–#281 Infographics done</div>
+   <div class="row"><b>Last completed</b>#271–#273 all 4 formats completed 10 Dec 17:46 PKT; verified titles sent to Meem</div>
+   <div class="row"><b>Up next</b>#274 Audio + #275–#281 missing formats next quota window; Salah audio in Meem upload queue</div>
+   <div class="row"><b>In queue</b>98 topics in queue #274–#371</div>
   </div>
-  <div class="src">Source: GitHub content.md, snapshot rev 361, 9 Dec 21:51 PKT</div>
+  <div class="src">Source: GitHub content.md, snapshot rev 408, 10 Dec 19:58 PKT</div>
  </div>
 </section>
 
@@ -113,28 +113,28 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMeem"></i><span id="tMeem">Checking</span></div>
   <div id="meem-state">
-   <div class="row"><b>Doing now</b>21:00 check 9 Dec (rev 238): #240 Video published 9 Dec 18:37; corrected 5-line channel post sent (U83)</div>
-   <div class="row"><b>Last completed</b>#240 Video published 9 Dec 18:37 PKT (youtu.be/0vFfNIM7y4Q)</div>
-   <div class="row"><b>Up next</b>Salah audio + #249 uploads; #253–#258 download; #250–#252 build; pilot verification</div>
-   <div class="row"><b>In queue</b>#262–#371 Studio (110 topics)</div>
+   <div class="row"><b>Doing now</b>21:00 check 10 Dec (rev 292): #271–#273 all 4 formats complete confirmed</div>
+   <div class="row"><b>Last completed</b>#249 Audio published 9 Dec (youtu.be/Df5B1KrVS2Y); #268–#270 Video+Audio downloaded and verified</div>
+   <div class="row"><b>Up next</b>Salah audio + #250–#252 build; #253–#267 download; #268–#270 package/upload; pilot verification</div>
+   <div class="row"><b>In queue</b>#274–#371 Studio (98 topics)</div>
   </div>
-  <div class="row"><b>Posts waiting for QA</b>#240 Video corrected post U83 QA-passed, awaiting owner delivery</div>
-  <div class="src">Source: GitHub uploader.md, snapshot rev 238, 9 Dec 21:00 PKT</div>
+  <div class="row"><b>Posts waiting for QA</b>None</div>
+  <div class="src">Source: GitHub uploader.md, snapshot rev 292, 10 Dec 20:59 PKT</div>
  </div>
 </section>
 
 <section class="card" data-id="tokens" data-title="Tokens and forecast">
  <div class="cb"><div id="tokens"></div>
-  <hr><div class="row"><b>NotebookLM</b>146 topics complete (#116–#261). #262–#266 Infographics done; Video/Slide/Audio resume 10 Dec 02:11 PKT. #240 Video published 9 Dec; Salah audio + #249 in Meem queue; NLMQ NEEDS_HUMAN (Meem re-sign-in pending).</div>
-  <div class="src">Usage figures are from the 9 Dec 22:00 PKT snapshot. Muse live 22:00; Meem live 9 Dec 12:00.</div></div>
+  <hr><div class="row"><b>NotebookLM</b>158 topics complete (#116–#273). #274 Video/Slide/Infographic done; #275–#281 Infographics done. Salah audio in Meem queue; Meem NotebookLM re-sign-in pending.</div>
+  <div class="src">Usage figures are from the 10 Dec 22:00 PKT snapshot. Muse live 22:00; Meem live 10 Dec 12:00.</div></div>
 </section>
 
 <section class="card" data-id="feed" data-title="Recent activity">
  <div class="cb"><ul class="feed" id="feed">
-  <li>#259–#261 all 4 formats complete; verified files sent to Meem<time>Muse, 9 Dec 21:51 PKT</time></li>
-  <li>#240 Video published 9 Dec 18:37 PKT; corrected channel post sent<time>Meem, 9 Dec 20:59 PKT</time></li>
-  <li>#256–#258 all 4 formats complete (143 topics); verified V+A received by Meem<time>Muse, 9 Dec 17:00 PKT</time></li>
-  <li>#250–#255 all 4 formats complete (140 topics)<time>Muse, 9 Dec 12:58 PKT</time></li></ul>
+  <li>#271–#273 all 4 formats complete (158 topics)<time>Muse, 10 Dec 17:46 PKT</time></li>
+  <li>#268–#270 all 4 formats complete; Video+Audio downloaded by Meem<time>Meem, 10 Dec 13:21 PKT</time></li>
+  <li>#262–#267 all 4 formats complete; verified by Meem<time>Muse, 10 Dec 08:59 PKT</time></li>
+  <li>#249 Audio published<time>Meem, 9 Dec 22:59 PKT</time></li></ul>
   <div class="src" id="feedsrc">Snapshot. Shows the latest GitHub commits when the repository is readable.</div></div>
 </section>
 
@@ -206,9 +206,9 @@ $("bReset").onclick=function(){order=ids.slice();LAY={order:[],closed:[]};jset("
 applyLay();
 
 /* agent health + tokens + alerts */
-var SEEN={muse:new Date("2026-12-09T22:00:00+05:00"),meem:new Date("2026-12-09T21:00:00+05:00")};
-var ASOF=new Date("2026-12-09T22:00:00+05:00");
-var TOK=[{n:"Muse",pct:77,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-11T04:56:00+05:00"},{n:"Meem",pct:41,x:"Add-on: 22% used (live 9 Dec 12:00)",reset:"2026-12-12T12:58:00+05:00"}];
+var SEEN={muse:new Date("2026-12-10T22:00:00+05:00"),meem:new Date("2026-12-10T20:59:00+05:00")};
+var ASOF=new Date("2026-12-10T22:00:00+05:00");
+var TOK=[{n:"Muse",pct:85,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-11T04:56:00+05:00"},{n:"Meem",pct:63,x:"Add-on: 22% used, 782M left (live 10 Dec 12:00)",reset:"2026-12-12T00:58:00+05:00"}];
 var QA_PENDING=[];
 function evaluate(){var A=[],now=new Date(),th="";
  [["muse","Muse"],["meem","Meem"]].forEach(function(a){var age=now-SEEN[a[0]],h=age/36e5,c=h<3?"ok":h<6?"warn":"bad",l=h<3?"Active":h<6?"Quiet":"Silent";
