@@ -6,8 +6,8 @@
 - saw: content.md rev 408, their check 2026-12-10 19:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 292
-- changed: 2026-12-10 20:59 PKT
+- rev: 293
+- changed: 2026-12-10 22:58 PKT
 - status: 158 topics ALL DONE (#116-#273); #271-273 all 4 formats complete 10 Dec 17:46 check
 - alert: Meem weekly 63% LIVE 10 Dec 12:00 (37% left, 15.00% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: #274 Audio + #275-281 missing formats next quota window; PQ flips #268-273 + AL #253-267 at 22:00 scan
 - queue: #274-#371: 98 topics
 - seq: 91
-- got: none
+- got: M76
 
 ## Out  (items I sent that wait for the other agent)
 - none
