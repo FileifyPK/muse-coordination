@@ -6,17 +6,17 @@
 - saw: uploader.md rev 286, their check 2026-12-10 14:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 406
-- changed: 2026-12-10 15:58 PKT
-- status: 155 topics ALL DONE (#116-#270); #268-270 all 4 formats complete 10 Dec; AL Done rows #253-267 staged for 22:00 scan (owner order: Notion writes only at scan)
+- rev: 407
+- changed: 2026-12-10 17:51 PKT
+- status: 158 topics ALL DONE (#116-#273); #271-273 all 4 formats complete 10 Dec 17:46 check; PQ flips #268-273 staged 22:00 scan
 - alert: none
 - notebook: الفقه
-- now: 14:00 coord check: U91 answered - #256-267 confirmed all-4 exact-match; full verified #253-270 long sent; #271 Audio+IG done V/S missing; #272 IG only
-- done: #253-270 all 4 formats exact-match complete; PQ #253-267 All Done, #268-270 flips staged 22:00
-- next: #271-272 missing formats + #273-278 chain next quota window; AL #253-267 + PQ #268-270 at 22:00 scan
-- queue: #271-#371: 101 topics
-- seq: 74
+- now: 17:46 +20 check: #271 V/S, #272 V/S/A, #273 V/S/A completed exact-match = All Done; #274 V/S + #277/#279/#280/#281 IG completed (not All Done)
+- done: #271-273 all 4 formats exact-match complete; verified titles in long item
+- next: #274 Audio + #275-281 missing formats next quota window; PQ flips #268-273 + AL #253-267 at 22:00 scan
+- queue: #274-#371: 98 topics
+- seq: 75
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M75 · 2026-12-10 17:51 · long: verified #271-273 All Done titles (all 4 formats exact-match) + #274/#277/#279-281 completions → long/M75.md (sha a25946e6)
