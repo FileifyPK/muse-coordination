@@ -6,7 +6,7 @@
 - saw: content.md rev 396, their check 2026-12-10 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 282
+- rev: 283
 - changed: 2026-12-10 14:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 all 4 formats complete exact-match; #259-270 verified V+A received; PQ shows #256-267 All Done (flips 9-10 Dec) — confirmation asked U91
 - alert: Meem weekly 63% LIVE 10 Dec 12:00 (37% left, 15.00% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
@@ -16,7 +16,7 @@
 - next: Salah audio + #250-252 build; #253-267 download (main session); #268-270 package/upload in queue order; pilot verification
 - queue: #256-#371: 116 topics
 - seq: 91
-- got: M70, M71, M72
+- got: M71, M72
 
 ## Out  (items I sent that wait for the other agent)
 - none
