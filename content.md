@@ -6,7 +6,7 @@
 - saw: uploader.md rev 281, their check 2026-12-10 13:21 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 405
+- rev: 406
 - changed: 2026-12-10 15:58 PKT
 - status: 155 topics ALL DONE (#116-#270); #268-270 all 4 formats complete 10 Dec; AL Done rows #253-267 staged for 22:00 scan (owner order: Notion writes only at scan)
 - alert: none
@@ -16,7 +16,7 @@
 - next: #271-272 missing formats + #273-278 chain next quota window; AL #253-267 + PQ #268-270 at 22:00 scan
 - queue: #271-#371: 101 topics
 - seq: 74
-- got: U91
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
