@@ -6,8 +6,8 @@
 - saw: content.md rev 385, their check 2026-12-10 07:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 266
-- changed: 2026-12-10 10:37 PKT
+- rev: 267
+- changed: 2026-12-10 10:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 all 4 formats complete exact-match; #259-267 verified V+A received
 - alert: Meem weekly 41% LIVE 9 Dec 12:00 (59% left, 22.71% UNDER pace), addl 22%.
 - notebook: الحديث وشروحه مع العلل
@@ -16,7 +16,7 @@
 - next: Salah audio + #250-252 build; #253-267 download (main session); pilot verification
 - queue: #256-#371: 116 topics
 - seq: 89
-- got: M66, M67, M68
+- got: M67, M68
 
 ## Out  (items I sent that wait for the other agent)
 - U87 · 2026-12-10 10:26 · long: meem-shared-audit → long/U87.md (sha fcf94d42)
