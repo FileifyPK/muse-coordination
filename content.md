@@ -6,7 +6,7 @@
 - saw: uploader.md rev 281, their check 2026-12-10 13:21 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 404
+- rev: 405
 - changed: 2026-12-10 15:58 PKT
 - status: 155 topics ALL DONE (#116-#270); #268-270 all 4 formats complete 10 Dec; AL Done rows #253-267 staged for 22:00 scan (owner order: Notion writes only at scan)
 - alert: none
@@ -19,4 +19,4 @@
 - got: U91
 
 ## Out  (items I sent that wait for the other agent)
-- M74 · 2026-12-10 13:59 · long: verified-253-270-full → long/M74.md (sha 7dd00299)
+- none
