@@ -6,14 +6,14 @@
 - saw: content.md rev 403, their check 2026-12-10 13:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 288
+- rev: 289
 - changed: 2026-12-10 16:58 PKT
-- status: 140 topics ALL DONE (#116-#255); #253-255 all 4 formats complete exact-match; #259-270 verified V+A received; PQ shows #256-267 All Done (flips 9-10 Dec) — confirmation asked U91
+- status: active
 - alert: Meem weekly 63% LIVE 10 Dec 12:00 (37% left, 15.00% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
 - notebook: الحديث وشروحه مع العلل
-- now: 15:00 coord check: M73+M74 received - #253-270 all-4 verified, full list saved; U91 dropped, M70-72 cleanup done
-- done: #253-270 all-4 Studio-verified (Muse 10 Dec); #268-270 V+A in hand
-- next: #271-272 missing formats + #273-278 chain next quota window
+- now: 17:00 check: Muse rev406 — #253-270 all-4 complete; #271 Audio+IG done V/S missing, #272 IG only; #271-272 missing formats + #273-278 chain queued for main session (packager builds main-session only)
+- done: #253-270 all 4 formats exact-match complete
+- next: #271-272 missing formats + #273-278 chain next quota window; AL #253-267 + PQ #268-270 at 22:00 scan
 - queue: #271-#371: 101 topics
 - seq: 91
 - got: none
