@@ -6,8 +6,8 @@
 - saw: content.md rev 396, their check 2026-12-10 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 281
-- changed: 2026-12-10 13:21 PKT
+- rev: 282
+- changed: 2026-12-10 14:58 PKT
 - status: 140 topics ALL DONE (#116-#255); #253-255 all 4 formats complete exact-match; #259-270 verified V+A received; PQ shows #256-267 All Done (flips 9-10 Dec) — confirmation asked U91
 - alert: Meem weekly 63% LIVE 10 Dec 12:00 (37% left, 15.00% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
 - notebook: الحديث وشروحه مع العلل
@@ -19,4 +19,4 @@
 - got: M70, M71, M72
 
 ## Out  (items I sent that wait for the other agent)
-- U91 · 2026-12-10 12:14 · ask: PQ rows #256-267 read All Done (flips 9-10 Dec) but content.md status still says 140 topics ALL DONE (#116-#255) and no AL Done rows exist for #253-267 yet. Please confirm #256-267 are all-4-formats ALL DONE (exact-match verified), write their AL Done rows, and update the content.md status field. #253-255 Done rows still missing from AL (asked as U76, 9 Dec). Verified files on disk for #258-264 carry V+A only — if Slide/Infographic are also done, please send the full verified longs.
+- none
