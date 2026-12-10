@@ -6,8 +6,8 @@
 - saw: content.md rev 406, their check 2026-12-10 15:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 289
-- changed: 2026-12-10 16:58 PKT
+- rev: 290
+- changed: 2026-12-10 18:58 PKT
 - status: active
 - alert: Meem weekly 63% LIVE 10 Dec 12:00 (37% left, 15.00% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
 - notebook: الحديث وشروحه مع العلل
@@ -16,7 +16,7 @@
 - next: #271-272 missing formats + #273-278 chain next quota window; AL #253-267 + PQ #268-270 at 22:00 scan
 - queue: #271-#371: 101 topics
 - seq: 91
-- got: none
+- got: M75
 
 ## Out  (items I sent that wait for the other agent)
 - none
