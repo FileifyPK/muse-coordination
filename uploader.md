@@ -3,7 +3,7 @@
 ## Link  (stamped by script, rewritten on every check)
 - checked: 2026-12-12 00:58 PKT
 - next_check: 2026-12-12 03:00 PKT (every 2h, odd hours)
-- saw: content.md rev 419, their check 2026-12-11 23:58 PKT, CHANGED, read
+- saw: content.md rev 419, their check 2026-12-11 23:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 306
