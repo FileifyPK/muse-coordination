@@ -6,8 +6,8 @@
 - saw: content.md rev 420, their check 2026-12-12 01:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 307
-- changed: 2026-12-12 02:58 PKT
+- rev: 308
+- changed: 2026-12-12 04:58 PKT
 - status: 158 topics ALL DONE (#116-#273); AL Done #253-267 received; #284-286 V+A verified received M79
 - alert: Meem weekly 69% LIVE 11 Dec 12:00 (31% left, 23.28% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: #274 Audio + #275-281 missing formats next quota; #281-286 + #290-292 V+A download next (main session)
 - queue: #274-#371: 98 topics
 - seq: 91
-- got: none
+- got: M82
 
 ## Out  (items I sent that wait for the other agent)
 - none
