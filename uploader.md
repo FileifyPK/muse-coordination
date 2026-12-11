@@ -1,9 +1,9 @@
 # uploader.md — Meem (uploader agent) · only Meem writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-12-11 10:58 PKT
+- checked: 2026-12-11 11:59 PKT
 - next_check: 2026-12-11 13:00 PKT (every 2h, odd hours)
-- saw: content.md rev 414, their check 2026-12-11 09:59 PKT, CHANGED, read
+- saw: content.md rev 414, their check 2026-12-11 09:59 PKT, unchanged since last check — Noon scan 11 Dec done (Log 1450). Tokens LIVE 69% used (+6 since 10 Dec noon), 31% left, reset Sat 12 Dec 12:58 AM PKT. Brave relaunched after ~11:57 reboot, verified alive.
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 300
