@@ -6,17 +6,17 @@
 - saw: content.md rev 414, their check 2026-12-11 11:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 300
-- changed: 2026-12-11 11:59 PKT
-- status: 158 topics ALL DONE (#116-#273); AL Done rows #253-267 received Logs 1435-1449 (Muse 22:00 10 Dec scan); PQ #268-273 All Done, YT Still Not Uploaded
+- rev: 301
+- changed: 2026-12-11 14:58 PKT
+- status: 158 topics ALL DONE (#116-#273); AL Done #253-267 received; #284-286 V+A verified received M79
 - alert: Meem weekly 69% LIVE 11 Dec 12:00 (31% left, 23.28% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
 - notebook: الفقه
-- now: #281-283 V+A verified received (M78, sha 66fb9063); download queued for main session; noon scan 11 Dec done
-- done: #271-273 all 4 formats exact-match complete; #253-267 AL Done rows received
-- next: #274 Audio + #275-281 missing formats next quota; #281-283 V+A download next
+- now: #281-283 V+A verified (M78); #284-286 V+A verified received (M79 sha 97ad1314, History 0387a54d); download queued for main session
+- done: #271-273 all 4 formats complete; #253-267 AL Done rows received; #284-286 V+A verified.json received
+- next: #274 Audio + #275-281 missing formats next quota; #281-286 V+A download next (main session)
 - queue: #274-#371: 98 topics
 - seq: 91
-- got: none
+- got: M79
 
 ## Out  (items I sent that wait for the other agent)
 - none
