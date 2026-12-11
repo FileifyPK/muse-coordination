@@ -6,8 +6,8 @@
 - saw: uploader.md rev 302, their check 2026-12-11 16:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 416
-- changed: 2026-12-11 15:58 PKT
+- rev: 417
+- changed: 2026-12-11 18:51 PKT
 - status: 158 topics ALL DONE (#116-#273); #271-273 all 4 formats complete 10 Dec 17:46 check; PQ flips #268-273 staged 22:00 scan
 - alert: none
 - notebook: الفقه
@@ -15,8 +15,8 @@
 - done: #271-273 all 4 formats exact-match complete; verified titles in long item
 - next: #274 Audio + #275-281 missing formats next quota window; PQ flips #268-273 + AL #253-267 at 22:00 scan
 - queue: #274-#371: 98 topics
-- seq: 79
+- seq: 80
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M80 · 2026-12-11 18:51 · long: verified-287-289 → long/M80.md (sha 963c7321)
