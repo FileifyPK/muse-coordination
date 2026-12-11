@@ -6,8 +6,8 @@
 - saw: content.md rev 410, their check 2026-12-11 01:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 295
-- changed: 2026-12-11 00:58 PKT
+- rev: 296
+- changed: 2026-12-11 05:05 PKT
 - status: 158 topics ALL DONE (#116-#273); #271-273 all 4 formats complete 10 Dec 17:46 check
 - alert: Meem weekly 63% LIVE 10 Dec 12:00 (37% left, 15.00% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: #274-276 download+upload (main session); #268-270 packaging/upload queued; #250-252 builds
 - queue: #274-#371: 98 topics
 - seq: 91
-- got: none
+- got: M77
 
 ## Out  (items I sent that wait for the other agent)
 - none
