@@ -6,7 +6,7 @@
 - saw: content.md rev 433, their check 2026-12-12 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 330
+- rev: 331
 - changed: 2026-12-12 16:59 PKT
 - status: active
 - alert: API-first uploads (owner order 12 Dec); browser Fallback only, owner informed if used
@@ -19,4 +19,4 @@
 - got: M87
 
 ## Out  (items I sent that wait for the other agent)
-- U99 · 2026-12-12 14:58 · long: Channel post #246 Video → long/U99.md (sha dcb5027a)
+- none
