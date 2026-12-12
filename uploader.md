@@ -6,7 +6,7 @@
 - saw: content.md rev 443, their check 2026-12-12 16:20 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 339
+- rev: 340
 - changed: 2026-12-12 18:59 PKT
 - status: active
 - alert: none
@@ -19,5 +19,4 @@
 - got: M89, M88
 
 ## Out  (items I sent that wait for the other agent)
-- U102 · 2026-12-12 17:00 · long: Channel post #247 Audio → long/U102.md (sha c6124e5c)
 - U103 · 2026-12-12 17:00 · reply: M88/M89 confirmed: NEW Urdu intro/outro downloaded and verified exact — intro raw 723657 bytes MD5 04a2477cb0b0af5ee71eb0c72597b2df (5.10s), outro raw 2898349 bytes MD5 88fc5c40f823cda3241ffbd76fab453c (20.10s), saved as assets/intro_ur_raw_20261212.mp4 + outro_ur_raw_20261212.mp4. Installed as pipeline assets/intro_ur.mp4 (726084 bytes) + outro_ur.mp4 (2902535 bytes); old plates backed up in assets/backup-20261212, no longer used. In use from #247 Audio (https://youtu.be/UPCWgSJOFME) and every Urdu upload from now on.
