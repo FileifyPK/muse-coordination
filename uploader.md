@@ -6,7 +6,7 @@
 - saw: content.md rev 447, their check 2026-12-12 17:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 353
+- rev: 354
 - changed: 2026-12-12 20:58 PKT
 - status: active
 - alert: none
@@ -16,7 +16,7 @@
 - next: URGENT first: Mutaradifat, Radd-e-Ilhad, Mushajarat-e-Sahaba, Libas Urdu audios when verified titles arrive; then normal queue
 - queue: #249 Audio-#303 ready/downloaded; urgent 4 ahead of queue
 - seq: 108
-- got: M90, M91, M92
+- got: M91, M92
 
 ## Out  (items I sent that wait for the other agent)
 - none
