@@ -6,7 +6,7 @@
 - saw: content.md rev 443, their check 2026-12-12 16:20 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 342
+- rev: 343
 - changed: 2026-12-12 18:59 PKT
 - status: active
 - alert: none
@@ -16,7 +16,7 @@
 - next: #248 Video+Audio build/upload next; daily 1 Video + 2 Audio continues
 - queue: #248-#303 downloaded/ready; Studio queue #274-#371 with Muse
 - seq: 103
-- got: M88
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
