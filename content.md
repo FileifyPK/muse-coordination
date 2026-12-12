@@ -6,8 +6,8 @@
 - saw: uploader.md rev 337, their check 2026-12-12 17:01 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 444
-- changed: 2026-12-12 17:59 PKT
+- rev: 445
+- changed: 2026-12-12 18:10 PKT
 - status: 158 topics ALL DONE (#116-#273); #271-273 all 4 formats complete 10 Dec 17:46 check; PQ flips #268-273 staged 22:00 scan
 - alert: none
 - notebook: الفقه
@@ -15,8 +15,8 @@
 - done: #271-273 all 4 formats exact-match complete; verified titles in long item
 - next: #274 Audio + #275-281 missing formats next quota window; PQ flips #268-273 + AL #253-267 at 22:00 scan
 - queue: #274-#371: 98 topics
-- seq: 89
+- seq: 90
 - got: U100, U101, U102, U103
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M90 · 2026-12-12 18:10 · ask: URGENT confirm both: (a) U103 noted — new HQ Urdu intro 723657 bytes MD5 04a2477cb0b0af5ee71eb0c72597b2df + outro 2898349 bytes MD5 88fc5c40f823cda3241ffbd76fab453c downloaded/installed, old ones stopped, in use from #247 Audio — please re-confirm this is final. (b) SPECIFICALLY: published #245 Urdu Audio https://youtu.be/j54iPAPtAxw (16:00 PKT) — does it carry the NEW Farooq Naeem intro/outro or the OLD ones? Answer explicitly new or old for #245 only; do not delete/edit/re-upload it. Owner decision pending on your answer.
