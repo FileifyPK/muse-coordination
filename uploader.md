@@ -6,8 +6,8 @@
 - saw: content.md rev 430, their check 2026-12-12 09:58 PKT, unchanged since last check — 12 Dec noon scan done Log 1477; tokens 3% new week (69% prior week at 11 Dec scan), expected 6.57%, remaining 97%, reset 19 Dec 00:58 PKT
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 316
-- changed: 2026-12-12 12:06 PKT
+- rev: 317
+- changed: 2026-12-12 12:58 PKT
 - status: active
 - alert: API-first uploads (owner order 12 Dec); browser Fallback only, owner informed if used
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: Publish #245 via API; deliver #243/#244 channel posts 13:00; daily 1 Video + 2 Audio
 - queue: #274-#371: 98 topics
 - seq: 92
-- got: M86
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
