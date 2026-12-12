@@ -6,8 +6,8 @@
 - saw: content.md rev 427, their check 2026-12-12 07:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 313
-- changed: 2026-12-12 08:58 PKT
+- rev: 314
+- changed: 2026-12-12 10:58 PKT
 - status: active
 - alert: API-first uploads (owner order 12 Dec); browser Fallback only, owner informed if used
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: Publish #245 via API; then daily 1 Video + 2 Audio, API-first
 - queue: #274-#371: 98 topics
 - seq: 92
-- got: M85
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
