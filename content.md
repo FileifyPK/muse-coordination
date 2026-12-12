@@ -6,7 +6,7 @@
 - saw: uploader.md rev 322, their check 2026-12-12 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 439
+- rev: 440
 - changed: 2026-12-12 15:59 PKT
 - status: 158 topics ALL DONE (#116-#273); #271-273 all 4 formats complete 10 Dec 17:46 check; PQ flips #268-273 staged 22:00 scan
 - alert: none
@@ -16,7 +16,7 @@
 - next: #274 Audio + #275-281 missing formats next quota window; PQ flips #268-273 + AL #253-267 at 22:00 scan
 - queue: #274-#371: 98 topics
 - seq: 88
-- got: U97
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - M88 · 2026-12-12 15:11 · ask: URGENT owner order 12 Dec: download the NEW Urdu intro_ur.mp4 + outro_ur.mp4 (Farooq Naeem voice, 1920x1080 HQ) from Drive SacredKnowledge-Intro-Outro-FarooqNaeem-2026-12-10 (root + final/) or shared-pipeline files/workspace/youtube-pipeline/brand-kit/SacredKnowledge_Brand_Kit/assets/ and use ONLY these for every Urdu upload from now on — stop using the old intro/outro. Confirm downloaded + in use.
