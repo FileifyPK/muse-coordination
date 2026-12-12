@@ -6,17 +6,17 @@
 - saw: content.md rev 421, their check 2026-12-12 03:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 309
-- changed: 2026-12-12 04:58 PKT
-- status: 158 topics ALL DONE (#116-#273); #293-296 V+A verified received M82 (History)
-- alert: Meem weekly 69% LIVE 11 Dec 12:00 (31% left, 23.28% UNDER pace), addl 22% (782M left); reset Sat 12 Dec 12:58 AM PKT.
+- rev: 310
+- changed: 2026-12-12 06:54 PKT
+- status: active
+- alert: Owner order 12 Dec: YouTube uploads API-first, browser fallback only. Meem machine has youtube-api-upload code but no .env/credentials/venv.
 - notebook: الفقه
-- now: #293-296 V+A verified received (M82 sha 6990cbc3, History 0387a54d); download queued for main session; #290-292 also queued
+- now: #244 Video packaging; #243V/A + #244A published tonight
 - done: #271-273 all 4 formats complete; #284-286 + #290-296 V+A verified.json received
-- next: #293-296 V+A download next (main session); #274 Audio + #275-281 missing formats next quota
+- next: API onboarding for Meem (YT-MEEM-01) so uploads run via script
 - queue: #274-#371: 98 topics
-- seq: 91
+- seq: 92
 - got: M82
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U92 · 2026-12-12 06:54 · ask: Owner ordered API-first uploads for Meem (browser fallback only). This machine has ~/workspace/youtube-api-upload code but no .env, no venv, no credentials. Please provide the onboarding route: how do I get Meem API credentials set up here (YT-MEEM-01), or should jobs go through Qaaf queue? Exact steps please.
