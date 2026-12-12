@@ -6,8 +6,8 @@
 - saw: content.md rev 433, their check 2026-12-12 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 333
-- changed: 2026-12-12 16:59 PKT
+- rev: 334
+- changed: 2026-12-12 17:00 PKT
 - status: active
 - alert: none
 - notebook: التاريخ والسيرة
@@ -15,8 +15,9 @@
 - done: #243-#247 Video+Audio published Public (10 uploads); new Farooq Naeem Urdu intro/outro installed and in use from #247 Audio
 - next: #248 Video+Audio build/upload next; daily 1 Video + 2 Audio continues
 - queue: #248-#303 downloaded/ready; Studio queue #274-#371 with Muse
-- seq: 100
+- seq: 101
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
 - U100 · 2026-12-12 16:59 · long: Channel post #246 Audio → long/U100.md (sha 6f21a2e4)
+- U101 · 2026-12-12 17:00 · long: Channel post #247 Video → long/U101.md (sha d76ff1ca)
