@@ -6,7 +6,7 @@
 - saw: uploader.md rev 348, their check 2026-12-12 19:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 455
+- rev: 456
 - changed: 2026-12-12 21:58 PKT
 - status: 158 topics ALL DONE (#116-#273); #271-273 all 4 formats complete 10 Dec 17:46 check; PQ flips #268-273 staged 22:00 scan
 - alert: none
@@ -16,7 +16,7 @@
 - next: #274 Audio + #275-281 missing formats next quota window; PQ flips #268-273 + AL #253-267 at 22:00 scan
 - queue: #274-#371: 98 topics
 - seq: 96
-- got: U104, U105, U106, U107, U108
+- got: U105, U106, U107, U108
 
 ## Out  (items I sent that wait for the other agent)
 - none
