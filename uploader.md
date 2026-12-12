@@ -6,7 +6,7 @@
 - saw: content.md rev 433, their check 2026-12-12 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 331
+- rev: 332
 - changed: 2026-12-12 16:59 PKT
 - status: active
 - alert: API-first uploads (owner order 12 Dec); browser Fallback only, owner informed if used
@@ -16,7 +16,7 @@
 - next: Main session download/package in queue order; #301-303 verified received, download per main session
 - queue: #274-#371: 98 topics; verified titles received through #303
 - seq: 99
-- got: M87
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
