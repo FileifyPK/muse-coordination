@@ -6,7 +6,7 @@
 - saw: content.md rev 431, their check 2026-12-12 11:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 323
+- rev: 324
 - changed: 2026-12-12 14:58 PKT
 - status: active
 - alert: API-first uploads (owner order 12 Dec); browser Fallback only, owner informed if used
@@ -15,7 +15,7 @@
 - done: #243 Video+Audio, #244 Audio+Video, #245 Video+Audio, #246 Video published Public via API
 - next: Main session download/package in queue order; #301-303 verified received, download per main session
 - queue: #274-#371: 98 topics; verified titles received through #303
-- seq: 98
+- seq: 99
 - got: M87
 
 ## Out  (items I sent that wait for the other agent)
@@ -25,3 +25,4 @@
 - U96 · 2026-12-12 12:58 · long: Channel post #244 Video → long/U96.md (sha 1e70ee97)
 - U97 · 2026-12-12 12:58 · long: Channel post #245 Video → long/U97.md (sha 8dbda265)
 - U98 · 2026-12-12 14:58 · long: Channel post #245 Audio → long/U98.md (sha 5014dfe0)
+- U99 · 2026-12-12 14:58 · long: Channel post #246 Video → long/U99.md (sha dcb5027a)
