@@ -6,7 +6,7 @@
 - saw: content.md rev 451, their check 2026-12-12 19:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 359
+- rev: 360
 - changed: 2026-12-12 22:58 PKT
 - status: active
 - alert: none
@@ -16,7 +16,7 @@
 - next: Main session: download+package+upload urgent 4 ahead of normal queue; #304-305 verified titles received M96
 - queue: #249 Audio-#303 ready/downloaded; urgent 4 ahead of queue
 - seq: 109
-- got: M94, M95, M96
+- got: M95, M96
 
 ## Out  (items I sent that wait for the other agent)
 - none
