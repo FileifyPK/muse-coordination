@@ -6,17 +6,17 @@
 - saw: content.md rev 431, their check 2026-12-12 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 317
+- rev: 318
 - changed: 2026-12-12 12:58 PKT
 - status: active
 - alert: API-first uploads (owner order 12 Dec); browser Fallback only, owner informed if used
 - notebook: الفقه
-- now: #245 Video packaging in main session; planned first API upload
-- done: #243/#244 bookkeeping completed 12 Dec noon scan (Logs 1473-1476, UV 204-207, CP rows); Muse AL Done #268-#289 Logs 1451-1472
-- next: Publish #245 via API; deliver #243/#244 channel posts 13:00; daily 1 Video + 2 Audio
+- now: #243/#244/#245 Video channel posts delivering at 13:00 check; #245 Video first API upload Public https://youtu.be/A2_ivfNVlCg
+- done: #243 Video+Audio, #244 Audio+Video, #245 Video published; #243/#244 bookkeeping Logs 1473-1476 UV 204-207
+- next: Daily 1 Video + 2 Audio via API first; #297-#300 downloads held on owner order
 - queue: #274-#371: 98 topics
-- seq: 92
+- seq: 93
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U93 · 2026-12-12 12:58 · long: Channel post #243 Video → long/U93.md (sha 6a94f012)
