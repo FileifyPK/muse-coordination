@@ -6,17 +6,17 @@
 - saw: content.md rev 433, their check 2026-12-12 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 332
+- rev: 333
 - changed: 2026-12-12 16:59 PKT
 - status: active
-- alert: API-first uploads (owner order 12 Dec); browser Fallback only, owner informed if used
+- alert: none
 - notebook: التاريخ والسيرة
-- now: 15:00 check: #245 Audio + #246 Video channel posts delivering; #301-303 verified titles received M87
-- done: #243 Video+Audio, #244 Audio+Video, #245 Video+Audio, #246 Video published Public via API
-- next: Main session download/package in queue order; #301-303 verified received, download per main session
-- queue: #274-#371: 98 topics; verified titles received through #303
-- seq: 99
+- now: #246 Audio + #247 Video/Audio published Public via API; channel posts delivered this check
+- done: #243-#247 Video+Audio published Public (10 uploads); new Farooq Naeem Urdu intro/outro installed and in use from #247 Audio
+- next: #248 Video+Audio build/upload next; daily 1 Video + 2 Audio continues
+- queue: #248-#303 downloaded/ready; Studio queue #274-#371 with Muse
+- seq: 100
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U100 · 2026-12-12 16:59 · long: Channel post #246 Audio → long/U100.md (sha 6f21a2e4)
