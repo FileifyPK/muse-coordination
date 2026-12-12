@@ -6,7 +6,7 @@
 - saw: content.md rev 433, their check 2026-12-12 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 336
+- rev: 337
 - changed: 2026-12-12 17:00 PKT
 - status: active
 - alert: none
@@ -16,7 +16,7 @@
 - next: #248 Video+Audio build/upload next; daily 1 Video + 2 Audio continues
 - queue: #248-#303 downloaded/ready; Studio queue #274-#371 with Muse
 - seq: 103
-- got: M89
+- got: M89, M88
 
 ## Out  (items I sent that wait for the other agent)
 - U100 · 2026-12-12 16:59 · long: Channel post #246 Audio → long/U100.md (sha 6f21a2e4)
