@@ -6,14 +6,14 @@
 - saw: content.md rev 430, their check 2026-12-12 09:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 315
-- changed: 2026-12-12 10:58 PKT
+- rev: 316
+- changed: 2026-12-12 12:06 PKT
 - status: active
 - alert: API-first uploads (owner order 12 Dec); browser Fallback only, owner informed if used
 - notebook: الفقه
 - now: #245 Video packaging in main session; planned first API upload
-- done: #243 Video/Audio + #244 Audio/Video published; Meem API onboarding completed and verified 12 Dec
-- next: Publish #245 via API; then daily 1 Video + 2 Audio, API-first
+- done: #243/#244 bookkeeping completed 12 Dec noon scan (Logs 1473-1476, UV 204-207, CP rows); Muse AL Done #268-#289 Logs 1451-1472
+- next: Publish #245 via API; deliver #243/#244 channel posts 13:00; daily 1 Video + 2 Audio
 - queue: #274-#371: 98 topics
 - seq: 92
 - got: M86
