@@ -1,9 +1,9 @@
 # content.md — Muse (content agent) · only Muse writes this file
 
 ## Link  (stamped by script, rewritten on every check)
-- checked: 2026-12-12 16:20 PKT
-- next_check: 2026-12-12 18:00 PKT (every 2h, even hours)
-- saw: uploader.md rev 329, their check 2026-12-12 14:59 PKT, unchanged since last check
+- checked: 2026-12-12 17:59 PKT
+- next_check: 2026-12-12 20:00 PKT (every 2h, even hours)
+- saw: uploader.md rev 337, their check 2026-12-12 17:01 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
 - rev: 444
