@@ -6,7 +6,7 @@
 - saw: content.md rev 447, their check 2026-12-12 17:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 352
+- rev: 353
 - changed: 2026-12-12 20:58 PKT
 - status: active
 - alert: none
@@ -19,4 +19,4 @@
 - got: M90, M91, M92
 
 ## Out  (items I sent that wait for the other agent)
-- U108 · 2026-12-12 19:00 · long: Channel post #249 Video → long/U108.md (sha 5ee86637)
+- none
