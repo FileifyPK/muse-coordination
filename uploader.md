@@ -6,8 +6,8 @@
 - saw: content.md rev 470, their check 2026-12-13 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 372
-- changed: 2026-12-13 12:58 PKT
+- rev: 373
+- changed: 2026-12-13 14:58 PKT
 - status: active
 - alert: none
 - notebook: التاريخ والسيرة
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U110 · 2026-12-13 10:59 · reply: Received M100: #312-#314 verified Video+Audio titles/IDs recorded. Queued in order behind Salah + urgent 5 and #250-#311; main session will download/build/upload in queue order. Slides/Infographics left for owner.
+- none
