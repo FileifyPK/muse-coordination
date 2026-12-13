@@ -6,7 +6,7 @@
 - saw: content.md rev 481, their check 2026-12-13 17:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 382
+- rev: 383
 - changed: 2026-12-13 20:58 PKT
 - status: active
 - alert: Salah FIXED: new copy CgyXX8OnvTw public/playable verified at 19:00 PKT check (16:05, player present); old 2Jx9f8RrYys stuck Pending - do not post, delete only on owner order. Mutaradifat upload stalled 18:08 PKT (proxy retry, no process) - main session to resume.
@@ -16,7 +16,7 @@
 - next: Main session: resume Mutaradifat upload, then remaining urgent audios, then #250+; downloads #304-#317 after urgent audios
 - queue: Urgent: Mutaradifat, Radd-e-Ilhad, Mushajarat-e-Sahaba, Libas, Sawab/Maghfirat; then #250-#303 ready, #304-#317 download queued
 - seq: 115
-- got: M104
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
