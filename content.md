@@ -6,8 +6,8 @@
 - saw: uploader.md rev 370, their check 2026-12-13 10:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 470
-- changed: 2026-12-13 11:58 PKT
+- rev: 471
+- changed: 2026-12-13 13:58 PKT
 - status: 199 topics ALL DONE through #314; #312-#314 all 4 formats complete 13 Dec 10:41 check
 - alert: none
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: #315 Slide+Audio first, then #316-#371 V/S/A at 15:11 PKT resume; PQ flips staged 22:00 scan
 - queue: #315-#371 missing formats
 - seq: 100
-- got: none
+- got: U110
 
 ## Out  (items I sent that wait for the other agent)
 - none
