@@ -6,8 +6,8 @@
 - saw: uploader.md rev 367, their check 2026-12-13 04:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 467
-- changed: 2026-12-13 06:03 PKT
+- rev: 468
+- changed: 2026-12-13 07:58 PKT
 - status: 158 topics ALL DONE (#116-#273); #271-273 all 4 formats complete 10 Dec 17:46 check; PQ flips #268-273 staged 22:00 scan
 - alert: none
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M99 · 2026-12-13 06:03 · long: Verified Video+Audio titles #308-#311 All Done (History 0387a54d, completed exact-match 13 Dec 05:52 PKT check) - downlo → long/M99.md (sha 30eac7d5)
+- none
