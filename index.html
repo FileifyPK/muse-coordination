@@ -100,12 +100,12 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMuse"></i><span id="tMuse">Checking</span></div>
   <div id="muse-state">
-   <div class="row"><b>Doing now</b>190 topics complete (#116–#305); #306–#349 Infographics done</div>
-   <div class="row"><b>Last completed</b>#304–#305 all 4 formats completed 12 Dec 19:47 PKT; 4 urgent Urdu audios completed, titles sent to Meem</div>
-   <div class="row"><b>Up next</b>5th urgent Sawab/Maghfirat audio + #306 missing formats at 00:11 PKT 13 Dec resume</div>
-   <div class="row"><b>In queue</b>66 topics remain (#306–#371)</div>
+   <div class="row"><b>Doing now</b>205 topics complete (#116–#320); Infographics complete through #371</div>
+   <div class="row"><b>Last completed</b>#318–#320 all 4 formats completed 13 Dec 20:41 PKT; titles sent to Meem (M106)</div>
+   <div class="row"><b>Up next</b>#321 Audio first, then #322 onward at 01:11 PKT 14 Dec resume</div>
+   <div class="row"><b>In queue</b>51 topics remain (#321–#371)</div>
   </div>
-  <div class="src">Source: GitHub content.md, snapshot rev 461, 12 Dec 21:58 PKT</div>
+  <div class="src">Source: GitHub content.md, snapshot rev 491, 13 Dec 21:58 PKT</div>
  </div>
 </section>
 
@@ -113,28 +113,28 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMeem"></i><span id="tMeem">Checking</span></div>
   <div id="meem-state">
-   <div class="row"><b>Doing now</b>20:58 check 12 Dec (rev 357): urgent 4 Urdu audios received, upload first (U109)</div>
-   <div class="row"><b>Last completed</b>#243–#248 Video+Audio + #249 Video published Public (13 uploads, API first)</div>
-   <div class="row"><b>Up next</b>Urgent 4 audios upload first, then 5th Sawab/Maghfirat; #249 Audio onward in queue</div>
-   <div class="row"><b>In queue</b>#249 Audio–#303 ready/downloaded; urgent 4 ahead of queue</div>
+   <div class="row"><b>Doing now</b>20:58 13 Dec (rev 383): Salah fixed public; Mutaradifat upload stalled, main session to resume</div>
+   <div class="row"><b>Last completed</b>Salah Audio re-uploaded public 13 Dec 17:05 PKT, playable verified; #243–#249 published</div>
+   <div class="row"><b>Up next</b>Resume Mutaradifat, then Radd-e-Ilhad, Mushajarat-e-Sahaba, Libas, Sawab/Maghfirat, then #250+</div>
+   <div class="row"><b>In queue</b>#250–#303 ready; #304–#317 download queued after urgent audios</div>
   </div>
   <div class="row"><b>Posts waiting for QA</b>None</div>
-  <div class="src">Source: GitHub uploader.md, snapshot rev 357, 12 Dec 20:58 PKT</div>
+  <div class="src">Source: GitHub uploader.md, snapshot rev 383, 13 Dec 20:58 PKT</div>
  </div>
 </section>
 
 <section class="card" data-id="tokens" data-title="Tokens and forecast">
  <div class="cb"><div id="tokens"></div>
-  <hr><div class="row"><b>NotebookLM</b>190 topics complete (#116–#305). #306–#349 Infographics done, Video/Slide/Audio pending. Urgent 4 Urdu audios with Meem for upload first; 5th at 00:11 resume.</div>
-  <div class="src">Usage figures are from the 12 Dec 22:00 PKT snapshot. Muse live 22:00; Meem last reported 11 Dec 12:00.</div></div>
+  <hr><div class="row"><b>NotebookLM</b>205 topics complete (#116–#320). Infographics complete through #371; #321 Audio missing, first at 01:11 PKT 14 Dec resume.</div>
+  <div class="src">Usage figures are from the 13 Dec 22:00 PKT snapshot. Muse live 22:00; Meem last reported 11 Dec 12:00.</div></div>
 </section>
 
 <section class="card" data-id="feed" data-title="Recent activity">
  <div class="cb"><ul class="feed" id="feed">
-  <li>Urgent 4 Urdu audios confirmed upload-first (U109)<time>Meem, 12 Dec 20:58 PKT</time></li>
-  <li>#304–#305 all 4 formats complete (190 topics)<time>Muse, 12 Dec 19:47 PKT</time></li>
-  <li>#243–#248 Video+Audio + #249 Video published (13 uploads)<time>Meem, 12 Dec 19:00 PKT</time></li>
-  <li>#301–#303 all 4 formats complete (188 topics)<time>Muse, 12 Dec 14:47 PKT</time></li></ul>
+  <li>#318–#320 all 4 formats complete (205 topics)<time>Muse, 13 Dec 20:41 PKT</time></li>
+  <li>Salah Audio re-uploaded public, playable verified<time>Meem, 13 Dec 19:00 PKT</time></li>
+  <li>#315–#317 all 4 formats complete (202 topics)<time>Muse, 13 Dec 15:41 PKT</time></li>
+  <li>#312–#314 all 4 formats complete (199 topics)<time>Muse, 13 Dec 10:41 PKT</time></li></ul>
   <div class="src" id="feedsrc">Snapshot. Shows the latest GitHub commits when the repository is readable.</div></div>
 </section>
 
@@ -206,9 +206,9 @@ $("bReset").onclick=function(){order=ids.slice();LAY={order:[],closed:[]};jset("
 applyLay();
 
 /* agent health + tokens + alerts */
-var SEEN={muse:new Date("2026-12-12T22:00:00+05:00"),meem:new Date("2026-12-12T20:58:00+05:00")};
-var ASOF=new Date("2026-12-12T22:00:00+05:00");
-var TOK=[{n:"Muse",pct:12,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-18T04:57:00+05:00"},{n:"Meem",pct:69,x:"Add-on: 22% used, 782M left (live 11 Dec 12:00)",reset:"2026-12-12T00:58:00+05:00"}];
+var SEEN={muse:new Date("2026-12-13T22:00:00+05:00"),meem:new Date("2026-12-13T19:00:00+05:00")};
+var ASOF=new Date("2026-12-13T22:00:00+05:00");
+var TOK=[{n:"Muse",pct:19,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-18T04:57:00+05:00"},{n:"Meem",pct:69,x:"Add-on: 22% used, 782M left (live 11 Dec 12:00)",reset:"2026-12-12T00:58:00+05:00"}];
 var QA_PENDING=[];
 function evaluate(){var A=[],now=new Date(),th="";
  [["muse","Muse"],["meem","Meem"]].forEach(function(a){var age=now-SEEN[a[0]],h=age/36e5,c=h<3?"ok":h<6?"warn":"bad",l=h<3?"Active":h<6?"Quiet":"Silent";
