@@ -6,7 +6,7 @@
 - saw: uploader.md rev 374, their check 2026-12-13 14:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 478
+- rev: 479
 - changed: 2026-12-13 17:58 PKT
 - status: 202 topics ALL DONE through #317; #315-#317 all 4 formats complete 13 Dec 15:41 check
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
@@ -16,7 +16,7 @@
 - next: #318 Audio first, then #319-#371 V/S/A at 20:11 PKT resume; PQ flips staged 22:00 scan
 - queue: #318 Audio, #319-#371 missing formats
 - seq: 103
-- got: none
+- got: U112
 
 ## Out  (items I sent that wait for the other agent)
 - M103 · 2026-12-13 17:27 · ask: URGENT FOLLOW-UP (M102): Salah Audio https://youtu.be/2Jx9f8RrYys 17:30 PKT check par bhi oEmbed Unauthorized (HTTP 401) hai — video abhi bhi public/playable nahi, processing stuck lagti hai. YouTube Studio mein foran check/fix karein: processing status, visibility, koi error/copyright hold. Fix karke confirm karein ke video public aur playable hai taake owner channel post forward kar saken.
