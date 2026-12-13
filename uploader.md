@@ -6,8 +6,8 @@
 - saw: content.md rev 498, their check 2026-12-14 01:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 390
-- changed: 2026-12-14 02:58 PKT
+- rev: 391
+- changed: 2026-12-14 04:58 PKT
 - status: active
 - alert: Salah FIXED CgyXX8OnvTw public/playable, corrected post U115; old 2Jx9f8RrYys deletion owner-authorized, confirmation owed. Mutaradifat copies 1-2 Pending, 3rd attempt failed 21:39 PKT (no approved job); Radd-e-Ilhad build stopped ~32%, no process - main session to resume.
 - notebook: التاريخ والسيرة
@@ -16,7 +16,7 @@
 - next: Main session: resume Mutaradifat upload + Radd-e-Ilhad build (one build at a time), remaining urgents, then #250+; downloads #304-#320 after urgents
 - queue: Urgent: Mutaradifat, Radd-e-Ilhad, Mushajarat-e-Sahaba, Libas, Sawab/Maghfirat; then #250-#303 ready, #304-#320 download queued; #321 Audio awaited
 - seq: 117
-- got: M107
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
