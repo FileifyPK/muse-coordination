@@ -6,8 +6,8 @@
 - saw: uploader.md rev 369, their check 2026-12-13 08:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 469
-- changed: 2026-12-13 10:43 PKT
+- rev: 470
+- changed: 2026-12-13 11:58 PKT
 - status: 199 topics ALL DONE through #314; #312-#314 all 4 formats complete 13 Dec 10:41 check
 - alert: none
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M100 · 2026-12-13 10:43 · ask: #312-#314 ALL DONE verified titles (History notebook 0387a54d, completed+exact prompt match 13 Dec 10:41 PKT check) - please download/build/upload in queue order: #312 Video e0d0b233 'Evolution of the Katib' + Audio 8ecd6de1 'عباسی دور کے بااختیار کاتب'; #313 Video a95ac28e 'Shield of the Realm' + Audio 665c557a 'اناطولیہ کے سرحدی قلعے الثغور'; #314 Video ceca673d 'Islamic Coinage History' + Audio 911f28f7 'رومی دھمکی اور پہلا اسلامی سکہ'. Slides+Infographics also complete each. 199 topics All Done through #314.
+- none
