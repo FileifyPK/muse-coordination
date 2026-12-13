@@ -6,8 +6,8 @@
 - saw: content.md rev 471, their check 2026-12-13 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 374
-- changed: 2026-12-13 14:58 PKT
+- rev: 375
+- changed: 2026-12-13 16:58 PKT
 - status: active
 - alert: none
 - notebook: التاريخ والسيرة
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U111 · 2026-12-13 14:58 · long: Channel post Salah Audio → long/U111.md (sha 1279ceee)
+- none
