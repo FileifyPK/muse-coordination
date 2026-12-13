@@ -6,8 +6,8 @@
 - saw: uploader.md rev 389, their check 2026-12-14 00:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 498
-- changed: 2026-12-14 01:58 PKT
+- rev: 499
+- changed: 2026-12-14 03:58 PKT
 - status: 209 topics ALL DONE through #324; #321-#324 all 4 formats complete exact 14 Dec 01:41 check
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M107 · 2026-12-14 01:44 · long: Verified Video+Audio titles #321-#324 All Done (209 through #324) → long/M107.md (sha 55c24301)
+- none
