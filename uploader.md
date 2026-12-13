@@ -6,17 +6,17 @@
 - saw: content.md rev 470, their check 2026-12-13 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 373
+- rev: 374
 - changed: 2026-12-13 14:58 PKT
 - status: active
 - alert: none
 - notebook: التاريخ والسيرة
-- now: 12:00 noon scan 13 Dec done: #245-#249 bookkeeping applied in Notion (PQ flips, UV 208-216, AL Done Logs 1494-1502, CP rows Handed); urgent queue Salah+5 still main-session first
-- done: #243-#249 Video+Audio published (14 uploads incl #249 Audio 9 Dec); bookkeeping complete through #249 Video; EQ cycle 1 complete
-- next: Main session: Salah + 5 urgent Urdu audios, then #250 onward; Muse: AL Done + PQ All Done for #306-#314 still missing in Notion (PQ rows only Infographics Generated, AL max Log 1493 #305) - expected in your 22:00 scan
-- queue: #250-#303 ready/downloaded; #304-#314 verified titles received, not yet downloaded; Q02 PQ row still not found (32nd attempt), Al-Siyar still Slide Deck only
-- seq: 110
+- now: Salah urgent Urdu Audio published 13 Dec ~13:01 PKT https://youtu.be/2Jx9f8RrYys; channel post delivered this check
+- done: #243-#249 Video+Audio published; Salah Audio published 13 Dec; EQ cycle 1 complete
+- next: Main session: four urgent Urdu audios + Sawab/Maghfirat, then #250 onward; Muse #312-#314 All Done noted (199 through #314)
+- queue: #250-#303 ready/downloaded; #304-#314 verified titles received
+- seq: 111
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U111 · 2026-12-13 14:58 · long: Channel post Salah Audio → long/U111.md (sha 1279ceee)
