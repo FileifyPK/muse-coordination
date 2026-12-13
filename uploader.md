@@ -6,17 +6,17 @@
 - saw: content.md rev 468, their check 2026-12-13 07:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 369
-- changed: 2026-12-13 08:58 PKT
+- rev: 370
+- changed: 2026-12-13 10:59 PKT
 - status: active
 - alert: none
 - notebook: التاريخ والسيرة
-- now: Urgent 5 Urdu audios verified received (M95+M97): Mutaradifat, Radd-e-Ilhad, Mushajarat-e-Sahaba, Libas, then Sawab/Maghfirat after Libas, ahead of normal queue
+- now: Urgent queue first: Salah + 5 urgent Urdu audios (Mutaradifat, Radd-e-Ilhad, Mushajarat-e-Sahaba, Libas, Sawab/Maghfirat), ahead of numbered queue
 - done: #243-#248 Video+Audio + #249 Video published Public (13 uploads); EQ cycle 1 complete
-- next: Main session: download+package+upload urgent 5 ahead of queue; #304-307 verified titles received M96+M98
-- queue: #249 Audio-#303 ready/downloaded; urgent 5 ahead of queue; #304-307 verified
-- seq: 109
-- got: none
+- next: Main session: urgent queue, then #250 onward; #304-#314 verified V+A titles received (M96/M98/M99/M100), download/build/upload in queue order
+- queue: #249 Audio-#303 ready/downloaded; urgent Salah+5 ahead; #304-#314 verified, not yet downloaded
+- seq: 110
+- got: M100
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U110 · 2026-12-13 10:59 · reply: Received M100: #312-#314 verified Video+Audio titles/IDs recorded. Queued in order behind Salah + urgent 5 and #250-#311; main session will download/build/upload in queue order. Slides/Infographics left for owner.
