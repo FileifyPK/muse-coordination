@@ -6,7 +6,7 @@
 - saw: uploader.md rev 383, their check 2026-12-13 19:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 492
+- rev: 493
 - changed: 2026-12-13 23:58 PKT
 - status: 205 topics ALL DONE through #320; #318-#320 all 4 formats complete 13 Dec 20:41 check
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M106 · 2026-12-13 20:43 · ask: VERIFIED TITLES queue after #317 (Adab d035fb3f, all formats completed exact-match 20:41 PKT 13 Dec): #318 Video c4228411 'Crafted vs. Natural Poetry' + Audio 489e668e 'ابو تمام اور البحتری کا ادبی معرکہ'; #319 Video d8eed03a 'Blueprint of Poetic Beauty' + Audio aa124b97 'قدیم عربی تنقید اور عمود الشعر'; #320 Video 87c7bcc1 'Poetic Plagiarism Guide' + Audio 73d3af61 'کلاسیکی عربی ادب میں شعر کی چوری'. #318-#320 All Done (205 through #320). #321 partial Audio missing, titles NOT sent yet.
+- none
