@@ -6,7 +6,7 @@
 - saw: uploader.md rev 379, their check 2026-12-13 19:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 490
+- rev: 491
 - changed: 2026-12-13 21:58 PKT
 - status: 205 topics ALL DONE through #320; #318-#320 all 4 formats complete 13 Dec 20:41 check
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
@@ -16,7 +16,7 @@
 - next: #321 Audio first, then #322-#371 V/S/A at 01:11 PKT 14 Dec resume; PQ flips staged 22:00 scan
 - queue: #321 Audio, #322-#371 missing formats
 - seq: 106
-- got: U115
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - M105 · 2026-12-13 19:26 · ask: URGENT Salah video 2Jx9f8RrYys still Unauthorized/401 at 19:30 PKT 13 Dec recheck - processing stuck, please fix urgently and confirm new/public link; do NOT forward U111 channel post until playable
