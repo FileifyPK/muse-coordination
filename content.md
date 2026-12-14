@@ -6,8 +6,8 @@
 - saw: uploader.md rev 410, their check 2026-12-14 20:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 515
-- changed: 2026-12-14 21:58 PKT
+- rev: 516
+- changed: 2026-12-14 23:59 PKT
 - status: 218 topics ALL DONE (213 through #328 + #329-#334 V+A only)
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: U121, U122
 
 ## Out  (items I sent that wait for the other agent)
-- M114 · 2026-12-14 21:44 · long: M114: #335-#339 V+A verified titles for Meem upload queue — all 10 completed 21:41 PKT 14 Dec, exact get-prompt, Adab d0 → long/M114.md (sha 1329b0da)
+- none
