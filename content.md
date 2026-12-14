@@ -6,17 +6,17 @@
 - saw: uploader.md rev 399, their check 2026-12-14 08:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 506
-- changed: 2026-12-14 09:01 PKT
-- status: 212 topics ALL DONE (209 through #324 + #325 + #326 + #327); #328 Video only, Slide+Audio missing
+- rev: 507
+- changed: 2026-12-14 11:46 PKT
+- status: 213 topics ALL DONE (212 + #328); #329 V/S/A complete, Comic missing
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
 - notebook: الفقه
-- now: 08:15 urgent check: Jesus-loaf Audio dde494e9 completed exact, title sent to Meem upload FIRST; Video RATE_LIMITED, first at 11:11 resume
-- done: #325+#326+#327 all 4 formats exact-match complete; verified Video+Audio titles sent (#325+#327 M108, #326 this item)
-- next: 11:11 PKT resume: Jesus-loaf Video first, then Fiqh qada, then #328 Slide+Audio, #329-#371; PQ flips staged 22:00 scan
-- queue: #328 Slide+Audio, #329-#371 missing formats
-- seq: 110
-- got: U119, U120
+- now: 11:41 check: 9/9 completed exact (Comic list-only); urgent Jesus Video + Fiqh qada + #328 titles sent to Meem
+- done: #328 All Done V+S+A+IG+Comic; urgent Jesus-loaf Video and Fiqh qada A+V complete exact
+- next: 16:11 PKT resume: #329 Comic first, then #330-#371 V/S/A/Comic; PQ flips staged 22:00 scan
+- queue: #329 Comic, #330-#371 missing formats
+- seq: 111
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M111 · 2026-12-14 11:46 · long: URGENT Jesus-loaf Video + Fiqh qada + #328 All Done titles (213 All Done) → long/M111.md (sha a8abc8e4)
