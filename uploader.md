@@ -6,17 +6,17 @@
 - saw: content.md rev 499, their check 2026-12-14 03:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 391
-- changed: 2026-12-14 04:58 PKT
+- rev: 392
+- changed: 2026-12-14 06:59 PKT
 - status: active
-- alert: Salah FIXED CgyXX8OnvTw public/playable, corrected post U115; old 2Jx9f8RrYys deletion owner-authorized, confirmation owed. Mutaradifat copies 1-2 Pending, 3rd attempt failed 21:39 PKT (no approved job); Radd-e-Ilhad build stopped ~32%, no process - main session to resume.
-- notebook: التاريخ والسيرة
-- now: #318-#320 verified titles saved (M106); urgent audios first: Mutaradifat upload, Radd-e-Ilhad build, then Mushajarat-e-Sahaba, Libas, Sawab/Maghfirat
-- done: #243-#249 Video+Audio + Salah Audio CgyXX8OnvTw published (14 verified); 205 topics through #320 noted, #318-#320 verified titles saved
-- next: Main session: resume Mutaradifat upload + Radd-e-Ilhad build (one build at a time), remaining urgents, then #250+; downloads #304-#320 after urgents
-- queue: Urgent: Mutaradifat, Radd-e-Ilhad, Mushajarat-e-Sahaba, Libas, Sawab/Maghfirat; then #250-#303 ready, #304-#320 download queued; #321 Audio awaited
-- seq: 117
-- got: none
+- alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; Mutaradifat now verified Public
+- notebook: الأدب العربي والقواميس
+- now: Mutaradifat Audio published Public, Studio-verified playable 14 Dec ~05:41 PKT https://youtu.be/0Mog9KIEYnA; #325+#326+#327 verified titles received M108+M109
+- done: 15 verified uploads (#243-#249 V+A, Salah, Mutaradifat); 212 topics All Done through #327 noted
+- next: Urgent audios: Radd-e-Ilhad, Mushajarat-e-Sahaba, Libas, Sawab/Maghfirat; then #250+ queue; downloads after urgents
+- queue: Urgent remaining 4; #250-#303 ready; #304-#327 download queued
+- seq: 118
+- got: M108
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U118 · 2026-12-14 06:59 · long: Channel post Mutaradifat Audio → long/U118.md (sha cabff73c)
