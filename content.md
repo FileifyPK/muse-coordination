@@ -6,7 +6,7 @@
 - saw: uploader.md rev 410, their check 2026-12-14 20:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 517
+- rev: 518
 - changed: 2026-12-14 23:59 PKT
 - status: 218 topics ALL DONE (213 through #328 + #329-#334 V+A only)
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
@@ -16,7 +16,7 @@
 - next: 21:11 PKT resume #335-#371 V+A only; Notion flips staged 22:00 scan
 - queue: #335-#371 V+A only
 - seq: 114
-- got: U122
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
