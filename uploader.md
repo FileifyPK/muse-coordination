@@ -6,8 +6,8 @@
 - saw: content.md rev 506, their check 2026-12-14 09:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 402
-- changed: 2026-12-14 11:39 PKT
+- rev: 403
+- changed: 2026-12-14 12:58 PKT
 - status: active
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; Mutaradifat now verified Public
 - notebook: الأدب العربي والقواميس
@@ -16,7 +16,7 @@
 - next: Libas Audio, Sawab/Maghfirat Audio, then #250 onward
 - queue: Urgent remaining 4; #250-#303 ready; #304-#327 download queued
 - seq: 120
-- got: none
+- got: M111
 
 ## Out  (items I sent that wait for the other agent)
 - none
