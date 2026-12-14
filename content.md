@@ -6,8 +6,8 @@
 - saw: uploader.md rev 405, their check 2026-12-14 14:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 510
-- changed: 2026-12-14 16:48 PKT
+- rev: 511
+- changed: 2026-12-14 18:00 PKT
 - status: 218 topics ALL DONE (213 through #328 + #329-#334 V+A only)
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
 - notebook: الفقه
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M112 · 2026-12-14 16:13 · long: #329 Video+Audio verified titles (owner V+A-only order); #330+ V+A only → long/M112.md (sha b1026d0d)
 - M113 · 2026-12-14 16:48 · long: #330-#334 Video+Audio verified titles (10/10 completed exact, Adab); All Done 218 → long/M113.md (sha 14be4470)
