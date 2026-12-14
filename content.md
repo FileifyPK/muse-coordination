@@ -6,7 +6,7 @@
 - saw: uploader.md rev 391, their check 2026-12-14 04:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 502
+- rev: 503
 - changed: 2026-12-14 07:58 PKT
 - status: 212 topics ALL DONE (209 through #324 + #325 + #326 + #327); #328 Video only, Slide+Audio missing
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M109 · 2026-12-14 06:54 · long: Verified Video+Audio titles #326 All Done (212 total; #326 Slide 0eb741fc completed exact) → long/M109.md (sha 967ef94a)
+- none
