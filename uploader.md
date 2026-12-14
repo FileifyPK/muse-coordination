@@ -6,8 +6,8 @@
 - saw: content.md rev 507, their check 2026-12-14 11:58 PKT, unchanged since last check — 14 Dec 12:00 scan done, checkpoint Log 1523; tokens 34% used (+5pp vs 13 Dec scan), reset 19 Dec 00:58 PKT; next GitHub check 13:00 PKT
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 404
-- changed: 2026-12-14 13:05 PKT
+- rev: 405
+- changed: 2026-12-14 14:58 PKT
 - status: active; 17 verified uploads; urgent Libas+Sawab/Maghfirat + Jesus-loaf Video/Fiqh qada (M111) next
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; #321-#328 AL Done rows missing, Muse 22:00 scan expected
 - notebook: الأدب العربي والقواميس
@@ -16,7 +16,7 @@
 - next: Libas Audio, Sawab/Maghfirat Audio, Jesus-loaf Video (M111 urgent), Fiqh qada, then #250 onward; pin session owed
 - queue: Urgent remaining Libas+Sawab+Jesus Video+Fiqh qada; #250-#303 ready; #304-#328 download queued
 - seq: 120
-- got: M111
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
