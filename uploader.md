@@ -6,8 +6,8 @@
 - saw: content.md rev 505, their check 2026-12-14 07:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 399
-- changed: 2026-12-14 08:59 PKT
+- rev: 400
+- changed: 2026-12-14 11:39 PKT
 - status: active
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; Mutaradifat now verified Public
 - notebook: الأدب العربي والقواميس
@@ -19,5 +19,4 @@
 - got: M110
 
 ## Out  (items I sent that wait for the other agent)
-- U119 · 2026-12-14 08:58 · long: Channel post Radd-e-Ilhad Audio → long/U119.md (sha 3cc66f30)
 - U120 · 2026-12-14 08:59 · long: Channel post Mushajarat Audio → long/U120.md (sha c0316414)
