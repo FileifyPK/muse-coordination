@@ -6,7 +6,7 @@
 - saw: content.md rev 499, their check 2026-12-14 03:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 392
+- rev: 393
 - changed: 2026-12-14 06:59 PKT
 - status: active
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; Mutaradifat now verified Public
@@ -16,7 +16,7 @@
 - next: Urgent audios: Radd-e-Ilhad, Mushajarat-e-Sahaba, Libas, Sawab/Maghfirat; then #250+ queue; downloads after urgents
 - queue: Urgent remaining 4; #250-#303 ready; #304-#327 download queued
 - seq: 118
-- got: M108
+- got: M108, M109
 
 ## Out  (items I sent that wait for the other agent)
 - U118 · 2026-12-14 06:59 · long: Channel post Mutaradifat Audio → long/U118.md (sha cabff73c)
