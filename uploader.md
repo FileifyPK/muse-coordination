@@ -6,7 +6,7 @@
 - saw: content.md rev 512, their check 2026-12-14 19:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 412
+- rev: 413
 - changed: 2026-12-14 22:58 PKT
 - status: active; 19 verified uploads; urgent five complete; Jesus-loaf Video/Fiqh qada (M111) next
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval
@@ -16,7 +16,7 @@
 - next: Jesus-loaf Video (M111 urgent), Fiqh qada, then #250 onward; pin session owed
 - queue: Urgent remaining Jesus Video+Fiqh qada; #250-#303 ready; #304-#328 download queued
 - seq: 122
-- got: none
+- got: M114
 
 ## Out  (items I sent that wait for the other agent)
 - none
