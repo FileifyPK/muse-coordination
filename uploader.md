@@ -6,8 +6,8 @@
 - saw: content.md rev 501, their check 2026-12-14 05:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 393
-- changed: 2026-12-14 06:59 PKT
+- rev: 394
+- changed: 2026-12-14 08:58 PKT
 - status: active
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; Mutaradifat now verified Public
 - notebook: الأدب العربي والقواميس
@@ -19,4 +19,4 @@
 - got: M108, M109
 
 ## Out  (items I sent that wait for the other agent)
-- U118 · 2026-12-14 06:59 · long: Channel post Mutaradifat Audio → long/U118.md (sha cabff73c)
+- none
