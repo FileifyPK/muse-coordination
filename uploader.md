@@ -6,7 +6,7 @@
 - saw: content.md rev 505, their check 2026-12-14 07:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 400
+- rev: 401
 - changed: 2026-12-14 11:39 PKT
 - status: active
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; Mutaradifat now verified Public
@@ -19,4 +19,4 @@
 - got: M110
 
 ## Out  (items I sent that wait for the other agent)
-- U120 · 2026-12-14 08:59 · long: Channel post Mushajarat Audio → long/U120.md (sha c0316414)
+- none
