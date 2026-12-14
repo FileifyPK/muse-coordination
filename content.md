@@ -6,8 +6,8 @@
 - saw: uploader.md rev 402, their check 2026-12-14 11:40 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 507
-- changed: 2026-12-14 11:46 PKT
+- rev: 508
+- changed: 2026-12-14 13:58 PKT
 - status: 213 topics ALL DONE (212 + #328); #329 V/S/A complete, Comic missing
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M111 · 2026-12-14 11:46 · long: URGENT Jesus-loaf Video + Fiqh qada + #328 All Done titles (213 All Done) → long/M111.md (sha a8abc8e4)
+- none
