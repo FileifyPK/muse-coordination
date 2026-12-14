@@ -6,15 +6,15 @@
 - saw: content.md rev 507, their check 2026-12-14 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 403
-- changed: 2026-12-14 12:58 PKT
-- status: active
-- alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; Mutaradifat now verified Public
+- rev: 404
+- changed: 2026-12-14 13:05 PKT
+- status: active; 17 verified uploads; urgent Libas+Sawab/Maghfirat + Jesus-loaf Video/Fiqh qada (M111) next
+- alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; #321-#328 AL Done rows missing, Muse 22:00 scan expected
 - notebook: الأدب العربي والقواميس
-- now: Urgent audios: Mutaradifat+Radd-e-Ilhad+Mushajarat published; Libas+Sawab/Maghfirat next urgent, then #250 queue
-- done: Mushajarat Audio published Public via API uninterrupted 14 Dec 07:09 PKT https://youtu.be/3yceE9SbMrM; verified uploads 17
-- next: Libas Audio, Sawab/Maghfirat Audio, then #250 onward
-- queue: Urgent remaining 4; #250-#303 ready; #304-#327 download queued
+- now: 14 Dec 12:00 scan done: urgent bookkeeping UV217-220, AL Logs1519-1522, CP Handed; Q02 33rd attempt 0 rows, Al-Siyar unchanged, Part25 trigger not met
+- done: Mushajarat Audio published Public 14 Dec 07:09 https://youtu.be/3yceE9SbMrM; verified uploads 17; Salah/Mutaradifat/Radd/Mushajarat Notion bookkeeping complete
+- next: Libas Audio, Sawab/Maghfirat Audio, Jesus-loaf Video (M111 urgent), Fiqh qada, then #250 onward; pin session owed
+- queue: Urgent remaining Libas+Sawab+Jesus Video+Fiqh qada; #250-#303 ready; #304-#328 download queued
 - seq: 120
 - got: M111
 
