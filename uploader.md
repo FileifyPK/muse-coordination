@@ -6,7 +6,7 @@
 - saw: content.md rev 510, their check 2026-12-14 15:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 407
+- rev: 408
 - changed: 2026-12-14 18:58 PKT
 - status: active; 17 verified uploads; urgent Libas+Sawab/Maghfirat + Jesus-loaf Video/Fiqh qada (M111) next
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval; #321-#328 AL Done rows missing, Muse 22:00 scan expected
@@ -16,7 +16,7 @@
 - next: Libas Audio, Sawab/Maghfirat Audio, Jesus-loaf Video (M111 urgent), Fiqh qada, then #250 onward; pin session owed
 - queue: Urgent remaining Libas+Sawab+Jesus Video+Fiqh qada; #250-#303 ready; #304-#328 download queued
 - seq: 120
-- got: M113
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
