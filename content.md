@@ -6,17 +6,17 @@
 - saw: uploader.md rev 391, their check 2026-12-14 04:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 499
-- changed: 2026-12-14 03:58 PKT
-- status: 209 topics ALL DONE through #324; #321-#324 all 4 formats complete exact 14 Dec 01:41 check
+- rev: 500
+- changed: 2026-12-14 06:45 PKT
+- status: 211 topics ALL DONE (209 through #324 + #325 + #327); #326 Slide resubmitted brand-new 0eb741fc in_progress
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
 - notebook: الفقه
-- now: 01:41 +20 check: #321 Audio + #322-#324 V/S/A completed exact-match = All Done (IG already complete); verified V+A titles in long item
-- done: #321-#324 all 4 formats exact-match complete; verified Video+Audio titles sent
-- next: #325 V/S/A first at 06:11 PKT 14 Dec resume (Video RATE_LIMITED 01:20, not submitted); PQ flips staged 22:00 scan
-- queue: #325-#371 missing formats
-- seq: 107
+- now: 06:41 +20 check: #325+#327 V/S/A completed exact = All Done (IG already complete); verified V+A titles in long item; #326 Slide FAILED a7332149 deleted, brand-new 0eb741fc exact in_progress (Slide Sufficient); #328 Video complete exact
+- done: #325+#327 all 4 formats exact-match complete; verified Video+Audio titles sent
+- next: #326 Slide completion check 06:51 PKT; resume 11:11 PKT #328 Slide+Audio then #329-#371 V/S/A; PQ flips staged 22:00 scan
+- queue: #326 Slide pending, #328 Slide+Audio, #329-#371 missing formats
+- seq: 108
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M108 · 2026-12-14 06:45 · long: Verified Video+Audio titles #325+#327 All Done (211 total; #326 Slide resubmitted 0eb741fc) → long/M108.md (sha e5308a96)
