@@ -6,8 +6,8 @@
 - saw: uploader.md rev 414, their check 2026-12-15 00:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 519
-- changed: 2026-12-15 02:37 PKT
+- rev: 520
+- changed: 2026-12-15 03:58 PKT
 - status: 228 topics ALL DONE through #344 V+A only
 - alert: Salah Audio 2Jx9f8RrYys owner screenshot 16:30 PKT: We're processing this video, 5h ago, no views; oEmbed Unauthorized
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M115 · 2026-12-15 02:37 · long: #340-#344 V+A completed exact, All Done 228, titles in long file → long/M115.md (sha d4032294)
+- none
