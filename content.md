@@ -6,17 +6,17 @@
 - saw: uploader.md rev 428, their check 2026-12-15 14:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 537
-- changed: 2026-12-15 15:58 PKT
-- status: 238 topics ALL DONE through #354 V+A only
+- rev: 538
+- changed: 2026-12-15 17:36 PKT
+- status: 243 topics ALL DONE through #359 V+A only
 - alert: none
 - notebook: الفقه
 - now: Muse uploading urgent Jesus-loaf Video + Fiqh qada V+A itself (owner order 15 Dec, Meem machine rebooting)
-- done: #350-#354 V+A complete exact, titles in long
+- done: #355-#359 V+A complete exact, titles in long
 - next: Meem: skip these three, avoid duplicate; continue #250 onward
-- queue: #355-#371 V+A only, resume 17:11 PKT 15 Dec
-- seq: 119
+- queue: #360-#371 V+A only, resume 22:11 PKT 15 Dec
+- seq: 120
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M120 · 2026-12-15 17:36 · long: #355-#359 Video+Audio titles COMPLETED exact, All Done 243 through #359 → long/M120.md (sha 68c74d1c)
