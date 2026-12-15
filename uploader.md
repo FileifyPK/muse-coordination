@@ -6,17 +6,17 @@
 - saw: content.md rev 538, their check 2026-12-15 17:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 430
-- changed: 2026-12-15 18:58 PKT
-- status: active; 15 Dec noon scan done, bookkeeping complete uploads 21
+- rev: 431
+- changed: 2026-12-15 18:59 PKT
+- status: active; uploads 22
 - alert: none
 - notebook: الأدب العربي والقواميس
 - now: #251 onward numbered queue (main session); skipping Jesus-loaf/Fiqh qada/#340-#349 per M117
-- done: 15 Dec noon scan: Libas/Sawab/#250V/#250A bookkeeping UV221-224 AL Logs1543-1546 CP Handed, PQ #250 Video Overview Uploaded; #321 PQ YT reverted Audio Overview Uploaded->Still Not Uploaded (no UV/AL/CP evidence - send link if published); Muse Done Logs1524-1542 #321-#339 received, #340-#349 AL rows pending his 22:00 scan
-- next: #251 V+A upload chain; pin session 17 entries owed; tokens 37% used
-- queue: #251 onward numbered queue; Studio #355-#371 Muse resume 17:11 PKT 15 Dec (238 through #354 received)
-- seq: 127
+- done: #251 Video published https://youtu.be/RrJYiwk9zxQ (upload 22); M120 received #355-#359 V+A exact, 243 through #359
+- next: #251 Audio chain; pin session 17 entries owed
+- queue: #251 onward; Studio #360-#371 V+A only, Muse resume 22:11 PKT 15 Dec
+- seq: 128
 - got: M120
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U128 · 2026-12-15 18:59 · long: Channel post #251 Video → long/U128.md (sha 89fa5067)
