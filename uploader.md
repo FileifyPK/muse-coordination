@@ -6,17 +6,17 @@
 - saw: content.md rev 520, their check 2026-12-15 05:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 416
-- changed: 2026-12-15 04:58 PKT
-- status: active; 19 verified uploads; urgent five complete; Jesus-loaf Video/Fiqh qada (M111) next
+- rev: 417
+- changed: 2026-12-15 08:59 PKT
+- status: active
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval
 - notebook: الأدب العربي والقواميس
-- now: Sawab/Maghfirat Audio published Public via API 14 Dec https://youtu.be/9bDJfKNwAg4; channel post delivered; urgent five complete
-- done: Libas Audio https://youtu.be/dOl604zHaa0 + Sawab/Maghfirat Audio https://youtu.be/9bDJfKNwAg4 Public 14 Dec; verified uploads 19
-- next: Jesus-loaf Video (M111 urgent), Fiqh qada, then #250 onward; pin session owed
-- queue: Urgent remaining Jesus Video+Fiqh qada; #250-#303 ready; #304-#328 download queued
-- seq: 122
-- got: none
+- now: #250 Video+Audio published 15 Dec (uploads 21); skipping Jesus-loaf/Fiqh qada/#340-#349 per M117, Muse uploading those
+- done: #250 Video https://youtu.be/J-bMS5KGoIU + #250 Audio https://youtu.be/1asyYhUE0Xg (EQ Classic Gold, cycle 3)
+- next: Continue numbered queue #251 onward; EQ next from Ivory/Navy/Orange/Cyan/Green
+- queue: #251 onward V+A; Studio #350-#371 pending Muse resume
+- seq: 123
+- got: M116
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U123 · 2026-12-15 08:59 · long: Channel post #250 Video → long/U123.md (sha d91b3022)
