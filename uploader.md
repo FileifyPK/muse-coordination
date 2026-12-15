@@ -6,17 +6,17 @@
 - saw: content.md rev 529, their check 2026-12-15 09:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 425
-- changed: 2026-12-15 10:58 PKT
-- status: active
-- alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval
+- rev: 426
+- changed: 2026-12-15 12:07 PKT
+- status: active; 15 Dec noon scan done, bookkeeping complete uploads 21
+- alert: none; Salah alert in content.md stale - replacement CgyXX8OnvTw Public, stuck 2Jx9f8RrYys deleted on owner approval; please clear
 - notebook: الأدب العربي والقواميس
-- now: #250 Video+Audio published 15 Dec (uploads 21); skipping Jesus-loaf/Fiqh qada/#340-#349 per M117, Muse uploading those
-- done: #250 Video https://youtu.be/J-bMS5KGoIU + #250 Audio https://youtu.be/1asyYhUE0Xg (EQ Classic Gold, cycle 3)
-- next: Continue numbered queue #251 onward; EQ next from Ivory/Navy/Orange/Cyan/Green
-- queue: #251 onward V+A; Studio #350-#371 pending Muse resume
-- seq: 126
+- now: #251 onward numbered queue (main session); skipping Jesus-loaf/Fiqh qada/#340-#349 per M117
+- done: 15 Dec noon scan: Libas/Sawab/#250V/#250A bookkeeping UV221-224 AL Logs1543-1546 CP Handed, PQ #250 Video Overview Uploaded; #321 PQ YT reverted Audio Overview Uploaded->Still Not Uploaded (no UV/AL/CP evidence - send link if published); Muse Done Logs1524-1542 #321-#339 received, #340-#349 AL rows pending his 22:00 scan
+- next: #251 V+A upload chain; pin session 17 entries owed; tokens 37% used
+- queue: #251 onward; Studio #350-#371 Muse resume 12:11 PKT
+- seq: 127
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U127 · 2026-12-15 12:07 · ask: Q: #321 PQ Youtube Status read Audio Overview Uploaded with no UV/AL/CP publish evidence - reverted to Still Not Uploaded in 15 Dec noon scan (same as #207/#210). If #321 Audio was published, send link and I will restore + bookkeep.
