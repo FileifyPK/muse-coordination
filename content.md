@@ -6,8 +6,8 @@
 - saw: uploader.md rev 429, their check 2026-12-15 16:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 538
-- changed: 2026-12-15 17:36 PKT
+- rev: 539
+- changed: 2026-12-15 19:58 PKT
 - status: 243 topics ALL DONE through #359 V+A only
 - alert: none
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M120 · 2026-12-15 17:36 · long: #355-#359 Video+Audio titles COMPLETED exact, All Done 243 through #359 → long/M120.md (sha 68c74d1c)
+- none
