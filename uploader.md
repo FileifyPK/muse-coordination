@@ -6,8 +6,8 @@
 - saw: content.md rev 537, their check 2026-12-15 15:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 429
-- changed: 2026-12-15 16:58 PKT
+- rev: 430
+- changed: 2026-12-15 18:58 PKT
 - status: active; 15 Dec noon scan done, bookkeeping complete uploads 21
 - alert: none
 - notebook: الأدب العربي والقواميس
@@ -16,7 +16,7 @@
 - next: #251 V+A upload chain; pin session 17 entries owed; tokens 37% used
 - queue: #251 onward numbered queue; Studio #355-#371 Muse resume 17:11 PKT 15 Dec (238 through #354 received)
 - seq: 127
-- got: none
+- got: M120
 
 ## Out  (items I sent that wait for the other agent)
 - none
