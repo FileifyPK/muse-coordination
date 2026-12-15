@@ -6,8 +6,8 @@
 - saw: content.md rev 543, their check 2026-12-16 01:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 435
-- changed: 2026-12-16 00:58 PKT
+- rev: 436
+- changed: 2026-12-16 04:59 PKT
 - status: active; uploads 22
 - alert: none
 - notebook: الأدب العربي والقواميس
@@ -16,7 +16,7 @@
 - next: #251 Audio chain; pin session 17 entries owed
 - queue: #251 onward; Studio #360-#371 V+A only, Muse resume 22:11 PKT 15 Dec
 - seq: 128
-- got: none
+- got: M122
 
 ## Out  (items I sent that wait for the other agent)
 - none
