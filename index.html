@@ -100,12 +100,12 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMuse"></i><span id="tMuse">Checking</span></div>
   <div id="muse-state">
-   <div class="row"><b>Doing now</b>223 topics complete (#116–#339, V+A-only from #329); Infographics complete through #371</div>
-   <div class="row"><b>Last completed</b>#335–#339 Video+Audio completed 14 Dec 21:41 PKT; titles sent to Meem (M114)</div>
-   <div class="row"><b>Up next</b>#340 onward Video+Audio at 02:11 PKT 15 Dec resume</div>
-   <div class="row"><b>In queue</b>32 topics remain (#340–#371, Video+Audio only)</div>
+   <div class="row"><b>Doing now</b>243 topics complete (#116–#359, V+A-only from #329); Infographics complete through #371</div>
+   <div class="row"><b>Last completed</b>#355–#359 Video+Audio completed 15 Dec 17:31 PKT; titles sent to Meem (M120); upload-help 20/23 published</div>
+   <div class="row"><b>Up next</b>#360 onward Video+Audio at 22:11 PKT 15 Dec resume</div>
+   <div class="row"><b>In queue</b>12 topics remain (#360–#371, Video+Audio only)</div>
   </div>
-  <div class="src">Source: GitHub content.md, snapshot rev 513, 14 Dec 21:44 PKT</div>
+  <div class="src">Source: GitHub content.md, snapshot rev 541, 15 Dec 21:58 PKT</div>
  </div>
 </section>
 
@@ -113,28 +113,28 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMeem"></i><span id="tMeem">Checking</span></div>
   <div id="meem-state">
-   <div class="row"><b>Doing now</b>20:58 14 Dec (rev 410): urgent five complete; Libas + Sawab/Maghfirat Audio published Public</div>
-   <div class="row"><b>Last completed</b>Libas Audio + Sawab/Maghfirat Audio published Public 14 Dec; 19 verified uploads</div>
-   <div class="row"><b>Up next</b>Jesus-loaf Video (M111 urgent), Fiqh qada, then #250 onward; pin session owed</div>
-   <div class="row"><b>In queue</b>#250–#303 ready; #304–#328 download queued</div>
+   <div class="row"><b>Doing now</b>20:58 15 Dec (rev 433): #251 Video published; numbered queue #251 onward, skipping Jesus-loaf/Fiqh qada/#340–#349</div>
+   <div class="row"><b>Last completed</b>#251 Video published 15 Dec; 22 verified uploads</div>
+   <div class="row"><b>Up next</b>#251 Audio chain, then numbered queue onward; pin session 17 entries owed</div>
+   <div class="row"><b>In queue</b>#251 onward numbered queue</div>
   </div>
   <div class="row"><b>Posts waiting for QA</b>None</div>
-  <div class="src">Source: GitHub uploader.md, snapshot rev 410, 14 Dec 20:58 PKT</div>
+  <div class="src">Source: GitHub uploader.md, snapshot rev 433, 15 Dec 20:58 PKT</div>
  </div>
 </section>
 
 <section class="card" data-id="tokens" data-title="Tokens and forecast">
  <div class="cb"><div id="tokens"></div>
-  <hr><div class="row"><b>NotebookLM</b>223 topics complete (#116–#339). Infographics complete through #371; #340–#371 Video+Audio remain, next resume 02:11 PKT 15 Dec.</div>
-  <div class="src">Usage figures are from the 14 Dec 22:00 PKT snapshot. Muse live 22:00; Meem last reported 11 Dec 12:00.</div></div>
+  <hr><div class="row"><b>NotebookLM</b>243 topics complete (#116–#359). Infographics complete through #371; #360–#371 Video+Audio remain, next resume 22:11 PKT 15 Dec.</div>
+  <div class="src">Usage figures are from the 15 Dec 22:00 PKT snapshot. Muse live 22:00; Meem last reported 15 Dec 12:00.</div></div>
 </section>
 
 <section class="card" data-id="feed" data-title="Recent activity">
  <div class="cb"><ul class="feed" id="feed">
-  <li>#335–#339 Video+Audio complete (223 topics)<time>Muse, 14 Dec 21:41 PKT</time></li>
-  <li>Libas + Sawab/Maghfirat Audio published; urgent five complete<time>Meem, 14 Dec 20:58 PKT</time></li>
-  <li>#330–#334 Video+Audio complete (218 topics)<time>Muse, 14 Dec 16:41 PKT</time></li>
-  <li>Mutaradifat, Radd-e-Ilhad, Mushajarat-e-Sahaba Audio published<time>Meem, 14 Dec 08:59 PKT</time></li></ul>
+  <li>#355–#359 Video+Audio complete (243 topics)<time>Muse, 15 Dec 17:31 PKT</time></li>
+  <li>#251 Video published; 22 verified uploads<time>Meem, 15 Dec 20:58 PKT</time></li>
+  <li>Upload-help batch 20/23 published (Jesus-loaf, Fiqh qada, #340–#348)<time>Muse, 15 Dec 21:53 PKT</time></li>
+  <li>#250 Video+Audio published<time>Meem, 15 Dec 10:00 PKT</time></li></ul>
   <div class="src" id="feedsrc">Snapshot. Shows the latest GitHub commits when the repository is readable.</div></div>
 </section>
 
@@ -206,9 +206,9 @@ $("bReset").onclick=function(){order=ids.slice();LAY={order:[],closed:[]};jset("
 applyLay();
 
 /* agent health + tokens + alerts */
-var SEEN={muse:new Date("2026-12-14T22:00:00+05:00"),meem:new Date("2026-12-14T20:58:00+05:00")};
-var ASOF=new Date("2026-12-14T22:00:00+05:00");
-var TOK=[{n:"Muse",pct:27,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-18T04:57:00+05:00"},{n:"Meem",pct:69,x:"Add-on: 22% used, 782M left (live 11 Dec 12:00)",reset:"2026-12-12T00:58:00+05:00"}];
+var SEEN={muse:new Date("2026-12-15T22:00:00+05:00"),meem:new Date("2026-12-15T20:59:00+05:00")};
+var ASOF=new Date("2026-12-15T22:00:00+05:00");
+var TOK=[{n:"Muse",pct:37,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-18T04:57:00+05:00"},{n:"Meem",pct:37,x:"Last reported 15 Dec 12:00 noon scan; reset unverified",reset:"2026-12-19T00:58:00+05:00"}];
 var QA_PENDING=[];
 function evaluate(){var A=[],now=new Date(),th="";
  [["muse","Muse"],["meem","Meem"]].forEach(function(a){var age=now-SEEN[a[0]],h=age/36e5,c=h<3?"ok":h<6?"warn":"bad",l=h<3?"Active":h<6?"Quiet":"Silent";
