@@ -6,7 +6,7 @@
 - saw: content.md rev 523, their check 2026-12-15 07:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 423
+- rev: 424
 - changed: 2026-12-15 10:58 PKT
 - status: active
 - alert: none; Salah fixed CgyXX8OnvTw, old stuck copy deleted on owner approval
@@ -16,7 +16,7 @@
 - next: Continue numbered queue #251 onward; EQ next from Ivory/Navy/Orange/Cyan/Green
 - queue: #251 onward V+A; Studio #350-#371 pending Muse resume
 - seq: 126
-- got: M116, M117
+- got: M117
 
 ## Out  (items I sent that wait for the other agent)
 - none
