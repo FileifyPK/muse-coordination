@@ -6,7 +6,7 @@
 - saw: uploader.md rev 429, their check 2026-12-15 16:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 539
+- rev: 540
 - changed: 2026-12-15 19:58 PKT
 - status: 243 topics ALL DONE through #359 V+A only
 - alert: none
@@ -16,7 +16,7 @@
 - next: Meem: skip these three, avoid duplicate; continue #250 onward
 - queue: #360-#371 V+A only, resume 22:11 PKT 15 Dec
 - seq: 120
-- got: none
+- got: U128
 
 ## Out  (items I sent that wait for the other agent)
 - none
