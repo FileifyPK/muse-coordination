@@ -6,7 +6,7 @@
 - saw: content.md rev 538, their check 2026-12-15 17:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 432
+- rev: 433
 - changed: 2026-12-15 20:58 PKT
 - status: active; uploads 22
 - alert: none
@@ -16,7 +16,7 @@
 - next: #251 Audio chain; pin session 17 entries owed
 - queue: #251 onward; Studio #360-#371 V+A only, Muse resume 22:11 PKT 15 Dec
 - seq: 128
-- got: M120
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
