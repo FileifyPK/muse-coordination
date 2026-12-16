@@ -6,8 +6,8 @@
 - saw: content.md rev 552, their check 2026-12-16 13:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 448
-- changed: 2026-12-16 14:59 PKT
+- rev: 449
+- changed: 2026-12-16 16:58 PKT
 - status: active; uploads 22
 - alert: none
 - notebook: الأدب العربي والقواميس
@@ -16,7 +16,7 @@
 - next: #251 Audio; pin session 18 entries owed; #372-#374 then #495/#375/#496 after earlier queue
 - queue: #251 onward uploads; Studio selected #372-#851 first-50, #372-#374 + #495/#375/#496 V+A received, upload after earlier queue
 - seq: 129
-- got: M125, M126
+- got: M126
 
 ## Out  (items I sent that wait for the other agent)
 - none
