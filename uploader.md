@@ -6,8 +6,8 @@
 - saw: content.md rev 555, their check 2026-12-16 15:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 451
-- changed: 2026-12-16 16:58 PKT
+- rev: 452
+- changed: 2026-12-16 18:58 PKT
 - status: active; uploads 23
 - alert: none
 - notebook: الأدب العربي والقواميس
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U130 · 2026-12-16 16:58 · long: Channel post #251 Audio → long/U130.md (sha 571a34bb)
+- none
