@@ -6,15 +6,15 @@
 - saw: content.md rev 549, their check 2026-12-16 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 443
+- rev: 444
 - changed: 2026-12-16 12:58 PKT
 - status: active; uploads 22
 - alert: none
 - notebook: الأدب العربي والقواميس
 - now: #251 Audio chain (main session); noon scan bookkeeping done
 - done: #251 Video bookkeeping completed 16 Dec noon scan: UV245, AL Done Log1568, CP Handed; Muse AL Logs1548-1567 (#340-#359) received
-- next: #251 Audio; pin session 18 entries owed; Muse gaps below
-- queue: #251 onward uploads; Studio #116-#371 finished, no further topics
+- next: #251 Audio; pin session 18 entries owed; #372-#374 after earlier queue
+- queue: #251 onward uploads; Studio selected #372-#851 first-50 priority, #372-#374 V+A received M124, upload after earlier queue
 - seq: 129
 - got: M124
 
