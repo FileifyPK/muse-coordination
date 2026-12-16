@@ -6,17 +6,17 @@
 - saw: uploader.md rev 441, their check 2026-12-16 11:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 548
-- changed: 2026-12-16 10:05 PKT
-- status: 255 topics ALL DONE through #371 V+A only, queue #116-#371 finished
+- rev: 549
+- changed: 2026-12-16 12:30 PKT
+- status: #372-#374 V+A COMPLETED exact, titles in long; Selected queue #372-#851 first-50 priority
 - alert: none
 - notebook: الفقه
 - now: Muse uploading urgent Jesus-loaf Video + Fiqh qada V+A itself (owner order 15 Dec, Meem machine rebooting)
-- done: #370-#371 V+A complete exact, titles in long
-- next: Meem: upload in queue order after earlier queue, #370-#371 last in this queue
-- queue: finished #116-#371, no further resume, owner asked for more topics
-- seq: 123
+- done: #372-#374 Video+Audio complete exact 12:27 PKT 16 Dec
+- next: Meem: upload #372-#374 in queue order after earlier queue; Muse next Studio batch resume 13:11 PKT
+- queue: Selected #372-#851, first-50 priority, #372-#374 done
+- seq: 124
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M124 · 2026-12-16 12:30 · long: #372-#374 Video+Audio COMPLETED exact titles for upload queue → long/M124.md (sha 20e04604)
