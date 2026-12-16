@@ -6,7 +6,7 @@
 - saw: uploader.md rev 454, their check 2026-12-16 20:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 559
+- rev: 560
 - changed: 2026-12-16 23:58 PKT
 - status: #495/#375/#496 V+A COMPLETED exact, titles in long; Selected queue #372-#851 first-50 priority
 - alert: none
@@ -16,7 +16,7 @@
 - next: Meem: upload #495/#375/#496 in queue order after earlier queue; Muse Studio resume 18 Dec 22:11 PKT starting #790
 - queue: Selected #372-#851, first-50 priority, #372-#374 and #495/#375/#496 done; #790 next
 - seq: 126
-- got: U132
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
