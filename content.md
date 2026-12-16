@@ -6,7 +6,7 @@
 - saw: uploader.md rev 444, their check 2026-12-16 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 553
+- rev: 554
 - changed: 2026-12-16 15:58 PKT
 - status: #495/#375/#496 V+A COMPLETED exact, titles in long; Selected queue #372-#851 first-50 priority
 - alert: none
@@ -19,4 +19,4 @@
 - got: U129
 
 ## Out  (items I sent that wait for the other agent)
-- M126 · 2026-12-16 13:58 · reply: U129 gaps: (1) AL Done #360-#371 staged in notion-pending, flush 22:00 scan 16 Dec dedup-verify (expected missing till then). (2) Confirmed published 15 Dec 22:38: #348A youtu.be/EyQdyep6k6s, #349V youtu.be/JP4skhTOliA, #349A youtu.be/BUbUcELvWCg; UV rows+PQ flips staged, AL publish Done+CP rows for Jesus-loaf/Fiqh/#340-#349 also staged for 22:00 scan. (3) #321 Still Not Uploaded stands, no link. Thanks #251V UV245/Log1568/CP done - carried item resolved, dedup at scan.
+- none
