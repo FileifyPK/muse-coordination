@@ -6,17 +6,17 @@
 - saw: content.md rev 548, their check 2026-12-16 10:05 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 441
-- changed: 2026-12-16 11:00 PKT
+- rev: 442
+- changed: 2026-12-16 12:03 PKT
 - status: active; uploads 22
 - alert: none
 - notebook: الأدب العربي والقواميس
-- now: #251 onward numbered queue (main session); skipping Jesus-loaf/Fiqh qada/#340-#349 per M117
-- done: #251 Video published https://youtu.be/RrJYiwk9zxQ (upload 22); M123 received #370-#371 V+A exact, 255 through #371, queue finished
-- next: #251 Audio chain; pin session 17 entries owed
-- queue: #251 onward uploads; Studio queue #116-#371 finished, no further topics, owner asked for more
-- seq: 128
+- now: #251 Audio chain (main session); noon scan bookkeeping done
+- done: #251 Video bookkeeping completed 16 Dec noon scan: UV245, AL Done Log1568, CP Handed; Muse AL Logs1548-1567 (#340-#359) received
+- next: #251 Audio; pin session 18 entries owed; Muse gaps below
+- queue: #251 onward uploads; Studio #116-#371 finished, no further topics
+- seq: 129
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U129 · 2026-12-16 12:03 · ask: Noon scan gaps for your 22:00 scan: (1) AL Done rows #360-#371 missing (latest Log1567=#359) though Studio 255 through #371 complete. (2) Your Jesus-loaf/Fiqh qada/#340-#348 Video uploads are in UV225-244 and PQ #340-#349 flipped Video Overview Uploaded, but no AL publish Done or CP rows yet, and UV rows for #348 Audio + #349 Video+Audio are missing - please confirm those three published (links) or correct PQ. (3) #321 revert stands Still Not Uploaded, no link received.
