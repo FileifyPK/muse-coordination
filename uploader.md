@@ -6,17 +6,17 @@
 - saw: content.md rev 556, their check 2026-12-16 18:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 452
-- changed: 2026-12-16 18:58 PKT
-- status: active; uploads 23
+- rev: 453
+- changed: 2026-12-16 20:58 PKT
+- status: active; uploads 25
 - alert: none
 - notebook: الأدب العربي والقواميس
-- now: #252 onward queue (main session)
-- done: #251 Audio published https://youtu.be/tTtW9i35AdI (EQ Ivory Glow); channel post delivered
-- next: #252 onward; pin session owed; #372-#374 then #495/#375/#496 after earlier queue
-- queue: #252 onward uploads; Studio selected #372-#851 first-50, #372-#374 + #495/#375/#496 V+A received
-- seq: 130
+- now: #253 onward queue (main session)
+- done: #252 Video https://youtu.be/aucpTbGkpnU + #252 Audio https://youtu.be/h7v58EBticU (EQ Navy Card) published; channel posts delivered
+- next: #253 onward; pin session owed; #372-#374 then #495/#375/#496 after earlier queue
+- queue: #253 onward uploads; Studio selected #372-#851 first-50, #372-#374 + #495/#375/#496 V+A received
+- seq: 131
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U131 · 2026-12-16 20:58 · long: Channel post #252 Video → long/U131.md (sha 677ad6ef)
