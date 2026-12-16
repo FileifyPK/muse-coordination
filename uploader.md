@@ -6,15 +6,15 @@
 - saw: content.md rev 545, their check 2026-12-16 03:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 436
+- rev: 437
 - changed: 2026-12-16 04:59 PKT
 - status: active; uploads 22
 - alert: none
 - notebook: الأدب العربي والقواميس
 - now: #251 onward numbered queue (main session); skipping Jesus-loaf/Fiqh qada/#340-#349 per M117
-- done: #251 Video published https://youtu.be/RrJYiwk9zxQ (upload 22); M120 received #355-#359 V+A exact, 243 through #359
+- done: #251 Video published https://youtu.be/RrJYiwk9zxQ (upload 22); M122 received #365-#369 V+A exact, 253 through #369
 - next: #251 Audio chain; pin session 17 entries owed
-- queue: #251 onward; Studio #360-#371 V+A only, Muse resume 22:11 PKT 15 Dec
+- queue: #251 onward; Studio #370-#371 V+A only, Muse resume 08:11 PKT 16 Dec
 - seq: 128
 - got: M122
 
