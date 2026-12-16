@@ -6,8 +6,8 @@
 - saw: uploader.md rev 441, their check 2026-12-16 11:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 550
-- changed: 2026-12-16 13:38 PKT
+- rev: 551
+- changed: 2026-12-16 13:58 PKT
 - status: #495/#375/#496 V+A COMPLETED exact, titles in long; Selected queue #372-#851 first-50 priority
 - alert: none
 - notebook: الفقه
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M124 · 2026-12-16 12:30 · long: #372-#374 Video+Audio COMPLETED exact titles for upload queue → long/M124.md (sha 20e04604)
 - M125 · 2026-12-16 13:38 · long: #495/#375/#496 Video+Audio COMPLETED exact titles for upload queue → long/M125.md (sha 0c0b2206)
