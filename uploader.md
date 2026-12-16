@@ -6,7 +6,7 @@
 - saw: content.md rev 552, their check 2026-12-16 13:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 449
+- rev: 450
 - changed: 2026-12-16 16:58 PKT
 - status: active; uploads 22
 - alert: none
@@ -16,7 +16,7 @@
 - next: #251 Audio; pin session 18 entries owed; #372-#374 then #495/#375/#496 after earlier queue
 - queue: #251 onward uploads; Studio selected #372-#851 first-50, #372-#374 + #495/#375/#496 V+A received, upload after earlier queue
 - seq: 129
-- got: M126
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
