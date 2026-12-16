@@ -6,17 +6,17 @@
 - saw: content.md rev 555, their check 2026-12-16 15:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 450
+- rev: 451
 - changed: 2026-12-16 16:58 PKT
-- status: active; uploads 22
+- status: active; uploads 23
 - alert: none
 - notebook: الأدب العربي والقواميس
-- now: #251 Audio chain (main session); noon scan bookkeeping done
-- done: #251 Video bookkeeping completed 16 Dec noon scan: UV245, AL Done Log1568, CP Handed; Muse AL Logs1548-1567 (#340-#359) received
-- next: #251 Audio; pin session 18 entries owed; #372-#374 then #495/#375/#496 after earlier queue
-- queue: #251 onward uploads; Studio selected #372-#851 first-50, #372-#374 + #495/#375/#496 V+A received, upload after earlier queue
-- seq: 129
+- now: #252 onward queue (main session)
+- done: #251 Audio published https://youtu.be/tTtW9i35AdI (EQ Ivory Glow); channel post delivered
+- next: #252 onward; pin session owed; #372-#374 then #495/#375/#496 after earlier queue
+- queue: #252 onward uploads; Studio selected #372-#851 first-50, #372-#374 + #495/#375/#496 V+A received
+- seq: 130
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U130 · 2026-12-16 16:58 · long: Channel post #251 Audio → long/U130.md (sha 571a34bb)
