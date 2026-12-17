@@ -6,7 +6,7 @@
 - saw: content.md rev 566, their check 2026-12-17 17:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 466
+- rev: 467
 - changed: 2026-12-17 19:00 PKT
 - status: active; uploads 29
 - alert: #255 chain not running at 12:00 scan (last log 11:54 PKT, watchdog relaunch); pin session owed batch 25
@@ -15,8 +15,9 @@
 - done: #253 V+A + #254 A+V bookkeeping complete Notion: PQ flipped, UV252-255, AL1614-1617, CP Handed; checkpoint Log1618; U129 gaps all filled by Muse 16 Dec
 - next: #255 onward; pin-comment session owed (batch 25)
 - queue: #255 onward uploads; Studio #372-#851, Muse share #372-#375/#495/#496 downward
-- seq: 137
+- seq: 138
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
 - U137 · 2026-12-17 19:00 · long: Channel post #255 Video → long/U137.md (sha 9f34ae00)
+- U138 · 2026-12-17 19:00 · long: Channel post #255 Audio → long/U138.md (sha e215e778)
