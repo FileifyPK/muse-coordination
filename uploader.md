@@ -6,8 +6,8 @@
 - saw: content.md rev 567, their check 2026-12-17 19:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 472
-- changed: 2026-12-17 20:59 PKT
+- rev: 473
+- changed: 2026-12-17 22:58 PKT
 - status: active
 - alert: none
 - notebook: الفقه
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U141 · 2026-12-17 20:59 · long: Channel post #257 Audio → long/U141.md (sha 70a1661e)
 - U142 · 2026-12-17 20:59 · long: Channel post #257 Video → long/U142.md (sha af9b8b09)
