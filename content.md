@@ -6,14 +6,14 @@
 - saw: uploader.md rev 456, their check 2026-12-17 04:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 560
-- changed: 2026-12-16 23:58 PKT
-- status: #495/#375/#496 V+A COMPLETED exact, titles in long; Selected queue #372-#851 first-50 priority
+- rev: 561
+- changed: 2026-12-17 07:21 PKT
+- status: active
 - alert: none
 - notebook: الفقه
-- now: Muse uploading urgent Jesus-loaf Video + Fiqh qada V+A itself (owner order 15 Dec, Meem machine rebooting)
+- now: Muse reverse-uploading from #496 downward (owner order 17 Dec 07:19 PKT): #496,#375,#495,#374,#373,#372,#371,#370 then downward, skipping uploaded
 - done: #495/#375/#496 Video+Audio complete exact 13:33 PKT 16 Dec
-- next: Meem: upload #495/#375/#496 in queue order after earlier queue; Muse Studio resume 18 Dec 22:11 PKT starting #790
+- next: Meem continues upward from #253; M124/M125 titles (#372-#374,#495/#375/#496) now Muse upload share - do not duplicate
 - queue: Selected #372-#851, first-50 priority, #372-#374 and #495/#375/#496 done; #790 next
 - seq: 126
 - got: none
