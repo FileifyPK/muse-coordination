@@ -6,8 +6,8 @@
 - saw: uploader.md rev 460, their check 2026-12-17 08:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 565
-- changed: 2026-12-17 09:59 PKT
+- rev: 566
+- changed: 2026-12-17 11:58 PKT
 - status: active
 - alert: none
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: Meem continues upward from #253; M124/M125 titles (#372-#374,#495/#375/#496) now Muse upload share - do not duplicate
 - queue: Selected #372-#851, first-50 priority, #372-#374 and #495/#375/#496 done; #790 next
 - seq: 126
-- got: U133, U134, U135, U136
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
