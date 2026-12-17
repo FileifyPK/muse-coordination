@@ -6,7 +6,7 @@
 - saw: content.md rev 561, their check 2026-12-17 07:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 462
+- rev: 463
 - changed: 2026-12-17 10:58 PKT
 - status: active; uploads 29
 - alert: none
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U135 · 2026-12-17 08:59 · long: Channel post #254 Video → long/U135.md (sha 51d4c4e1)
 - U136 · 2026-12-17 08:59 · long: Channel post #254 Audio → long/U136.md (sha 8c670ea1)
