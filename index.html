@@ -100,12 +100,12 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMuse"></i><span id="tMuse">Checking</span></div>
   <div id="muse-state">
-   <div class="row"><b>Doing now</b>261 topics complete (#116–#371 queue finished, plus Selected #372–#375, #495, #496 Video+Audio)</div>
-   <div class="row"><b>Last completed</b>#495, #375, #496 Video+Audio completed 16 Dec 13:33 PKT; titles sent to Meem (M125); upload-help 23/23 published</div>
-   <div class="row"><b>Up next</b>#790 onward (first-50 mixed order) at 22:11 PKT 18 Dec resume, after NotebookLM weekly reset</div>
+   <div class="row"><b>Doing now</b>Reverse-uploading downward from #496 (owner order 17 Dec): #496–#358 published today, #357 Audio published, #357 Video held for owner ruling, #356 in progress; 261 Studio topics complete</div>
+   <div class="row"><b>Last completed</b>#358 Video+Audio published 17 Dec; #357 Audio published 21:47 PKT</div>
+   <div class="row"><b>Up next</b>#356 downward reverse uploads; Studio #790 onward at 22:11 PKT 18 Dec resume, after NotebookLM weekly reset</div>
    <div class="row"><b>In queue</b>474 Selected topics remain (#372–#851, first-50 first, Video+Audio only)</div>
   </div>
-  <div class="src">Source: GitHub content.md, snapshot rev 557, 16 Dec 19:58 PKT</div>
+  <div class="src">Source: GitHub content.md, snapshot rev 567, 17 Dec 19:59 PKT</div>
  </div>
 </section>
 
@@ -113,28 +113,28 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMeem"></i><span id="tMeem">Checking</span></div>
   <div id="meem-state">
-   <div class="row"><b>Doing now</b>20:58 16 Dec (rev 454): #252 Video+Audio published; numbered queue #253 onward</div>
-   <div class="row"><b>Last completed</b>#252 Video+Audio published 16 Dec; 25 uploads</div>
-   <div class="row"><b>Up next</b>#253 onward; pin session owed; #372–#374 then #495/#375/#496 after earlier queue</div>
-   <div class="row"><b>In queue</b>#253 onward numbered queue</div>
+   <div class="row"><b>Doing now</b>20:59 17 Dec (rev 472): #258 Video upload started 20:58 PKT; #258 Audio build failed (moov atom), retry pending</div>
+   <div class="row"><b>Last completed</b>#257 Audio+Video published 17 Dec; 35 uploads</div>
+   <div class="row"><b>Up next</b>#258 Audio retry, then #259 upward; pin session owed; Muse reverse share from #496 downward</div>
+   <div class="row"><b>In queue</b>#258 onward numbered queue</div>
   </div>
   <div class="row"><b>Posts waiting for QA</b>None</div>
-  <div class="src">Source: GitHub uploader.md, snapshot rev 454, 16 Dec 20:58 PKT</div>
+  <div class="src">Source: GitHub uploader.md, snapshot rev 472, 17 Dec 20:59 PKT</div>
  </div>
 </section>
 
 <section class="card" data-id="tokens" data-title="Tokens and forecast">
  <div class="cb"><div id="tokens"></div>
-  <hr><div class="row"><b>NotebookLM</b>261 topics complete (#116–#371 finished, plus Selected #372–#375, #495, #496). Next resume 22:11 PKT 18 Dec (#790 onward).</div>
-  <div class="src">Usage figures are from the 16 Dec 22:00 PKT snapshot. Muse live 22:00; Meem last reported 16 Dec 12:00.</div></div>
+  <hr><div class="row"><b>NotebookLM</b>261 topics complete. Next Studio resume 22:11 PKT 18 Dec (#790 onward); urgent dhikr check 18 Dec 22:30 PKT.</div>
+  <div class="src">Usage figures are from the 17 Dec 22:00 PKT snapshot. Muse live 22:00; Meem last reported 16 Dec 12:00.</div></div>
 </section>
 
 <section class="card" data-id="feed" data-title="Recent activity">
  <div class="cb"><ul class="feed" id="feed">
-  <li>#252 Video+Audio published; 25 uploads<time>Meem, 16 Dec 20:58 PKT</time></li>
-  <li>#495, #375, #496 Video+Audio complete (261 topics)<time>Muse, 16 Dec 13:33 PKT</time></li>
-  <li>#251 Audio published<time>Meem, 16 Dec</time></li>
-  <li>#372–#374 Video+Audio complete, Selected queue started<time>Muse, 16 Dec 12:27 PKT</time></li></ul>
+  <li>#257 Audio+Video published; 35 uploads; #258 Video uploading<time>Meem, 17 Dec 20:59 PKT</time></li>
+  <li>#357 Audio published; #357 Video held for owner ruling<time>Muse, 17 Dec 21:47 PKT</time></li>
+  <li>Reverse uploads #496 down to #358 published today<time>Muse, 17 Dec</time></li>
+  <li>#253–#256 Video+Audio published<time>Meem, 17 Dec</time></li></ul>
   <div class="src" id="feedsrc">Snapshot. Shows the latest GitHub commits when the repository is readable.</div></div>
 </section>
 
@@ -206,9 +206,9 @@ $("bReset").onclick=function(){order=ids.slice();LAY={order:[],closed:[]};jset("
 applyLay();
 
 /* agent health + tokens + alerts */
-var SEEN={muse:new Date("2026-12-16T22:00:00+05:00"),meem:new Date("2026-12-16T20:59:00+05:00")};
-var ASOF=new Date("2026-12-16T22:00:00+05:00");
-var TOK=[{n:"Muse",pct:49,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-18T04:57:00+05:00"},{n:"Meem",pct:38,x:"Last reported 16 Dec 12:00 noon scan; add-on 22% used, 782M left",reset:"2026-12-19T00:58:00+05:00"}];
+var SEEN={muse:new Date("2026-12-17T22:00:00+05:00"),meem:new Date("2026-12-17T20:59:00+05:00")};
+var ASOF=new Date("2026-12-17T22:00:00+05:00");
+var TOK=[{n:"Muse",pct:78,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-18T04:57:00+05:00"},{n:"Meem",pct:38,x:"Last reported 16 Dec 12:00 noon scan; add-on 22% used, 782M left",reset:"2026-12-19T00:58:00+05:00"}];
 var QA_PENDING=[];
 function evaluate(){var A=[],now=new Date(),th="";
  [["muse","Muse"],["meem","Meem"]].forEach(function(a){var age=now-SEEN[a[0]],h=age/36e5,c=h<3?"ok":h<6?"warn":"bad",l=h<3?"Active":h<6?"Quiet":"Silent";
