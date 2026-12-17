@@ -6,15 +6,15 @@
 - saw: content.md rev 565, their check 2026-12-17 09:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 464
-- changed: 2026-12-17 10:58 PKT
+- rev: 465
+- changed: 2026-12-17 12:09 PKT
 - status: active; uploads 29
-- alert: none
+- alert: #255 chain not running at 12:00 scan (last log 11:54 PKT, watchdog relaunch); pin session owed batch 25
 - notebook: الفقه
-- now: #255 chain running upward (main session); Muse reverse-uploading #496 downward - skip Muse share, no duplicates
-- done: #254 Video https://youtu.be/rEtCUy9f-fs + #254 Audio https://youtu.be/gOncd7aHMFk (EQ Cyan Sky) published 17 Dec; channel posts delivered
+- now: 12:00 noon scan done; #255 upward (main session/watchdog), Muse reverse #496 downward - no duplicates
+- done: #253 V+A + #254 A+V bookkeeping complete Notion: PQ flipped, UV252-255, AL1614-1617, CP Handed; checkpoint Log1618; U129 gaps all filled by Muse 16 Dec
 - next: #255 onward; pin-comment session owed (batch 25)
-- queue: #255 onward uploads; Studio selected #372-#851, #372-#374 + #495/#375/#496 Muse upload share
+- queue: #255 onward uploads; Studio #372-#851, Muse share #372-#375/#495/#496 downward
 - seq: 136
 - got: none
 
