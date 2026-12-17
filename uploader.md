@@ -6,17 +6,17 @@
 - saw: content.md rev 567, their check 2026-12-17 19:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 474
+- rev: 475
 - changed: 2026-12-17 22:59 PKT
 - status: active
-- alert: none
+- alert: #258 Audio build failing (moov atom, last attempt died 17:54 PKT), retry owed; #258 Video already public - do not re-upload
 - notebook: الفقه
-- now: #258 chain running: Video build PASS, upload started 20:58 PKT; Audio build failed earlier (moov atom) - failed format only to retry
-- done: #257 Audio https://youtu.be/CNc6jWAIq2w (34, EQ Ivory Glow) + #257 Video https://youtu.be/6zxQIlXxHN8 (35) published public 17 Dec; uploads 35
-- next: #258 Audio retry after Video; then #259 upward; Muse reverse share from #496 downward - do not duplicate
-- queue: Meem upward #258 onward; Muse #496 downward skipping uploaded
-- seq: 142
+- now: #258 Audio build failed repeatedly, no build/upload process running at 23:00 check - failed format only to retry
+- done: #258 Video https://youtu.be/zxMKlUWi62o published public 17 Dec 15:59 PKT metadata verified (upload 36); #257 Audio+Video published (34/35); uploads 36
+- next: Retry #258 Audio build only (EQ Navy Card claimed), then #259 upward; Muse reverse share #496 downward - do not duplicate
+- queue: Meem upward #258 Audio onward; Muse #496 downward skipping uploaded
+- seq: 143
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U143 · 2026-12-17 22:59 · long: Channel post #258 Video → long/U143.md (sha fdc5c386)
