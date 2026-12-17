@@ -6,8 +6,8 @@
 - saw: content.md rev 573, their check 2026-12-17 21:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 475
-- changed: 2026-12-17 22:59 PKT
+- rev: 476
+- changed: 2026-12-18 00:59 PKT
 - status: active
 - alert: #258 Audio build failing (moov atom, last attempt died 17:54 PKT), retry owed; #258 Video already public - do not re-upload
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U143 · 2026-12-17 22:59 · long: Channel post #258 Video → long/U143.md (sha fdc5c386)
+- none
