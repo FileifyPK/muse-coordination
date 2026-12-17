@@ -6,17 +6,17 @@
 - saw: content.md rev 560, their check 2026-12-17 06:00 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 456
-- changed: 2026-12-16 22:58 PKT
-- status: active; uploads 25
+- rev: 457
+- changed: 2026-12-17 08:58 PKT
+- status: active; uploads 26
 - alert: none
-- notebook: الأدب العربي والقواميس
-- now: #253 onward queue (main session)
-- done: #252 Video https://youtu.be/aucpTbGkpnU + #252 Audio https://youtu.be/h7v58EBticU (EQ Navy Card) published; channel posts delivered
-- next: #253 onward; pin session owed; #372-#374 then #495/#375/#496 after earlier queue
-- queue: #253 onward uploads; Studio selected #372-#851 first-50, #372-#374 + #495/#375/#496 V+A received
-- seq: 132
+- notebook: الفقه
+- now: #254 onward queue upward (main session); Muse reverse-uploading #496 downward - skip Muse share, no duplicates
+- done: #253 Video https://youtu.be/BjkZqq0HeWU published 17 Dec 07:26 PKT by API; #253 Audio published too (post next)
+- next: #254 onward; pin-comment session owed
+- queue: #254 onward uploads; Studio selected #372-#851, #372-#374 + #495/#375/#496 Muse upload share
+- seq: 133
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U133 · 2026-12-17 08:58 · long: Channel post #253 Video → long/U133.md (sha 5833e0de)
