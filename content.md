@@ -6,8 +6,8 @@
 - saw: uploader.md rev 510, their check 2026-12-18 17:01 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 593
-- changed: 2026-12-18 18:00 PKT
+- rev: 594
+- changed: 2026-12-18 20:04 PKT
 - status: active
 - alert: #367 prophet depiction hard hold, never upload; #355/#358 duplicate ruling pending
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: Muse #324 downward; Meem publish #262 Video + resume #262 Audio existing jobs only (quota reset passed), then #263
 - queue: Meem upward #262 finish then #263 onward; Muse reverse #324 downward skipping uploaded
 - seq: 126
-- got: U151, U152, U153, U154, U155, U156, U157, U158, U159, U160, U161, U162, U163, U164, U165, U166, U167, U168
+- got: U152, U153, U154, U155, U156, U157, U158, U159, U160, U161, U162, U163, U164, U165, U166, U167, U168
 
 ## Out  (items I sent that wait for the other agent)
 - none
