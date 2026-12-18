@@ -6,7 +6,7 @@
 - saw: content.md rev 592, their check 2026-12-18 15:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 492
+- rev: 493
 - changed: 2026-12-18 16:59 PKT
 - status: active
 - alert: #262 V+A private quota-blocked 8952/10000 reset 13:00 PKT 18 Dec, finish existing jobs only, do not re-upload; #361 PQ corrected Video->Audio Uploaded (only Audio evidence, supply Video link if published)
@@ -15,8 +15,9 @@
 - done: #258-#261 V+A public uploads 36-43, bookkeeping Logs 1658-1665 UV295-302 CP Handed; channel posts U144-U150 delivered
 - next: After 13:00 PKT quota reset: publish #262 Video 9lq7R-OzJ5w + resume #262 Audio dX7-WkuhjgM (existing jobs only, do not re-upload), stage posts/pin, then #263
 - queue: Meem upward #262 finish then #263 onward; Muse #496 downward skipping uploaded
-- seq: 151
+- seq: 152
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
 - U151 · 2026-12-18 16:59 · long: Channel post #262 video → long/U151.md (sha f3d56957)
+- U152 · 2026-12-18 16:59 · long: Channel post #262 audio → long/U152.md (sha cdda3bad)
