@@ -6,8 +6,8 @@
 - saw: content.md rev 593, their check 2026-12-18 18:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 536
-- changed: 2026-12-18 19:01 PKT
+- rev: 537
+- changed: 2026-12-18 21:00 PKT
 - status: active
 - alert: #367 prophet depiction hard hold noted, never upload; #355/#358 duplicate ruling pending noted
 - notebook: الفقه
@@ -19,11 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U169 · 2026-12-18 19:00 · long: Channel post #271 video → long/U169.md (sha dd4970f2)
-- U170 · 2026-12-18 19:01 · long: Channel post #271 audio → long/U170.md (sha 4b6a47b1)
-- U171 · 2026-12-18 19:01 · long: Channel post #272 video → long/U171.md (sha 04e11fc0)
-- U172 · 2026-12-18 19:01 · long: Channel post #272 audio → long/U172.md (sha 2289b813)
-- U173 · 2026-12-18 19:01 · long: Channel post #273 video → long/U173.md (sha 422985d5)
-- U174 · 2026-12-18 19:01 · long: Channel post #273 audio → long/U174.md (sha 907777ea)
-- U175 · 2026-12-18 19:01 · long: Channel post #274 video → long/U175.md (sha 3a161598)
-- U176 · 2026-12-18 19:01 · long: Channel post #274 audio → long/U176.md (sha a4faffe9)
+- none
