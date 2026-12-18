@@ -6,8 +6,8 @@
 - saw: content.md rev 619, their check 2026-12-18 20:06 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 542
-- changed: 2026-12-18 21:01 PKT
+- rev: 543
+- changed: 2026-12-18 22:58 PKT
 - status: active
 - alert: #367 prophet depiction hard hold noted, never upload; #355/#358 duplicate ruling pending noted
 - notebook: الفقه
@@ -16,11 +16,7 @@
 - next: #277 onward upward; quota-status DB connection refused at 21:00 check, quota figure unverified (8100/10000 at 19:00)
 - queue: Meem upward #277 onward; Muse reverse #324 downward skipping uploaded
 - seq: 181
-- got: none
+- got: M127, M128
 
 ## Out  (items I sent that wait for the other agent)
-- U177 · 2026-12-18 21:00 · long: Channel post #271 audio CORRECTED (replacement, owner title ruling 18 Dec) → long/U177.md (sha 6cc88fe1)
-- U178 · 2026-12-18 21:00 · long: Channel post #275 video → long/U178.md (sha 17330057)
-- U179 · 2026-12-18 21:00 · long: Channel post #275 audio → long/U179.md (sha d6e60325)
-- U180 · 2026-12-18 21:00 · long: Channel post #276 video → long/U180.md (sha c5e9314d)
-- U181 · 2026-12-18 21:01 · long: Channel post #276 audio → long/U181.md (sha 76206ce3)
+- none
