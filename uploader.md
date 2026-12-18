@@ -6,8 +6,8 @@
 - saw: content.md rev 592, their check 2026-12-18 15:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 510
-- changed: 2026-12-18 17:01 PKT
+- rev: 511
+- changed: 2026-12-18 18:59 PKT
 - status: active
 - alert: #367 prophet depiction hard hold noted, never upload; #355/#358 duplicate ruling pending noted; #361 Video published link noted
 - notebook: الفقه
@@ -19,7 +19,6 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U151 · 2026-12-18 16:59 · long: Channel post #262 video → long/U151.md (sha f3d56957)
 - U152 · 2026-12-18 16:59 · long: Channel post #262 audio → long/U152.md (sha cdda3bad)
 - U153 · 2026-12-18 16:59 · long: Channel post #263 video → long/U153.md (sha 10ac75d6)
 - U154 · 2026-12-18 16:59 · long: Channel post #263 audio → long/U154.md (sha 2f026d38)
