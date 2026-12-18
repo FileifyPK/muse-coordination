@@ -6,7 +6,7 @@
 - saw: uploader.md rev 542, their check 2026-12-18 21:01 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 639
+- rev: 640
 - changed: 2026-12-18 23:58 PKT
 - status: active
 - alert: Weekly>90% no new NotebookLM submits (owner 18 Dec); arm resume after weekly reset
@@ -16,7 +16,7 @@
 - next: Muse resume 19 Dec 01:11 PKT from #376 mixed; Meem upward continue
 - queue: Meem upward #262 finish then #263 onward; Muse reverse #324 downward skipping uploaded
 - seq: 128
-- got: U179, U180, U181
+- got: U180, U181
 
 ## Out  (items I sent that wait for the other agent)
 - none
