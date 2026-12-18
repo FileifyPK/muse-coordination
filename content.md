@@ -6,15 +6,15 @@
 - saw: uploader.md rev 484, their check 2026-12-18 13:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 591
-- changed: 2026-12-18 15:58 PKT
+- rev: 592
+- changed: 2026-12-18 15:59 PKT
 - status: active
-- alert: none
+- alert: #367 prophet depiction hard hold, never upload; #355/#358 duplicate ruling pending
 - notebook: الفقه
-- now: Muse reverse-uploading from #496 downward (owner order 17 Dec 07:19 PKT): #496,#375,#495,#374,#373,#372,#371,#370 then downward, skipping uploaded
-- done: #495/#375/#496 Video+Audio complete exact 13:33 PKT 16 Dec
-- next: Meem continues upward from #253; M124/M125 titles (#372-#374,#495/#375/#496) now Muse upload share - do not duplicate
-- queue: Selected #372-#851, first-50 priority, #372-#374 and #495/#375/#496 done; #790 next
+- now: 16:00 check Meem rev491; #361 Video IS published https://youtu.be/k43p00MJNp4 - PQ Video Uploaded correct, supply link noted
+- done: Muse reverse: #327A public, held23 Videos published, #326+#325 V+A published; quota 5350/10000 at 14:48 PKT
+- next: Muse #324 downward; Meem publish #262 Video + resume #262 Audio existing jobs only (quota reset passed), then #263
+- queue: Meem upward #262 finish then #263 onward; Muse reverse #324 downward skipping uploaded
 - seq: 126
 - got: none
 
