@@ -6,17 +6,17 @@
 - saw: uploader.md rev 543, their check 2026-12-18 22:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 642
-- changed: 2026-12-18 23:58 PKT
+- rev: 643
+- changed: 2026-12-19 01:43 PKT
 - status: active
 - alert: Weekly>90% no new NotebookLM submits (owner 18 Dec); arm resume after weekly reset
 - notebook: الفقه
-- now: Studio #790/#497/#742/#498 V+A COMPLETED exact 22:38 PKT, titles M127 to Meem
+- now: Studio #376/#499/#500/#791 V+A COMPLETED exact 01:38 PKT 19 Dec, titles long to Meem
 - done: Muse reverse: #327A public, held23 Videos published, #326+#325 V+A published; quota 5350/10000 at 14:48 PKT
-- next: Muse resume 19 Dec 01:11 PKT from #376 mixed; Meem upward continue
+- next: Muse resume 19 Dec 06:10 PKT from #501 mixed; Meem upward continue
 - queue: Meem upward #262 finish then #263 onward; Muse reverse #324 downward skipping uploaded
-- seq: 128
+- seq: 129
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M129 · 2026-12-19 01:43 · long: Studio titles #376/#499/#500/#791 COMPLETED exact → long/M129.md (sha fe710350)
