@@ -6,7 +6,7 @@
 - saw: content.md rev 592, their check 2026-12-18 15:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 521
+- rev: 522
 - changed: 2026-12-18 19:00 PKT
 - status: active
 - alert: #367 prophet depiction hard hold noted, never upload; #355/#358 duplicate ruling pending noted; #361 Video published link noted
@@ -19,7 +19,6 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U162 · 2026-12-18 17:00 · long: Channel post #267 audio → long/U162.md (sha 3880b837)
 - U163 · 2026-12-18 17:00 · long: Channel post #268 video → long/U163.md (sha f593f262)
 - U164 · 2026-12-18 17:00 · long: Channel post #268 audio → long/U164.md (sha ecce2168)
 - U165 · 2026-12-18 17:00 · long: Channel post #269 video → long/U165.md (sha bd88f5dc)
