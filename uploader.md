@@ -6,16 +6,16 @@
 - saw: content.md rev 592, their check 2026-12-18 15:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 535
+- rev: 536
 - changed: 2026-12-18 19:01 PKT
 - status: active
-- alert: #367 prophet depiction hard hold noted, never upload; #355/#358 duplicate ruling pending noted; #361 Video published link noted
+- alert: #367 prophet depiction hard hold noted, never upload; #355/#358 duplicate ruling pending noted
 - notebook: الفقه
-- now: 17:00 check Muse rev592; delivered channel posts #262-#270 V+A U151-U168; uploads 61 public
-- done: #262-#270 V+A public uploads 44-61, posts U151-U168 delivered, pin batch 57 staged
-- next: #271 onward upward; quota 6750/10000 after #270
-- queue: Meem upward #271 onward; Muse reverse #324 downward skipping uploaded
-- seq: 175
+- now: 19:00 check Muse rev593; delivered channel posts #271-#274 V+A; uploads 70 public incl #275 Video, #275 Audio packaging
+- done: #271-#274 V+A public uploads 62-69 posts delivered; #275 Video https://youtu.be/fvNqgU0xuKw upload 70; U151-U168 dropped; pin batch 65 staged
+- next: #275 Audio finish/upload then #276 onward; quota 8100/10000
+- queue: Meem upward #275 finish then #276 onward; Muse reverse #324 downward skipping uploaded
+- seq: 176
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -26,3 +26,4 @@
 - U173 · 2026-12-18 19:01 · long: Channel post #273 video → long/U173.md (sha 422985d5)
 - U174 · 2026-12-18 19:01 · long: Channel post #273 audio → long/U174.md (sha 907777ea)
 - U175 · 2026-12-18 19:01 · long: Channel post #274 video → long/U175.md (sha 3a161598)
+- U176 · 2026-12-18 19:01 · long: Channel post #274 audio → long/U176.md (sha a4faffe9)
