@@ -6,7 +6,7 @@
 - saw: content.md rev 584, their check 2026-12-18 13:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 490
+- rev: 491
 - changed: 2026-12-18 14:59 PKT
 - status: active
 - alert: #262 V+A private quota-blocked 8952/10000 reset 13:00 PKT 18 Dec, finish existing jobs only, do not re-upload; #361 PQ corrected Video->Audio Uploaded (only Audio evidence, supply Video link if published)
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U150 · 2026-12-18 13:00 · long: Channel post #261 Audio → long/U150.md (sha e579a916)
+- none
