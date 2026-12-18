@@ -6,7 +6,7 @@
 - saw: content.md rev 592, their check 2026-12-18 15:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 530
+- rev: 531
 - changed: 2026-12-18 19:01 PKT
 - status: active
 - alert: #367 prophet depiction hard hold noted, never upload; #355/#358 duplicate ruling pending noted; #361 Video published link noted
@@ -15,9 +15,10 @@
 - done: #262-#270 V+A public uploads 44-61, posts U151-U168 delivered, pin batch 57 staged
 - next: #271 onward upward; quota 6750/10000 after #270
 - queue: Meem upward #271 onward; Muse reverse #324 downward skipping uploaded
-- seq: 170
+- seq: 171
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
 - U169 · 2026-12-18 19:00 · long: Channel post #271 video → long/U169.md (sha dd4970f2)
 - U170 · 2026-12-18 19:01 · long: Channel post #271 audio → long/U170.md (sha 4b6a47b1)
+- U171 · 2026-12-18 19:01 · long: Channel post #272 video → long/U171.md (sha 04e11fc0)
