@@ -6,7 +6,7 @@
 - saw: uploader.md rev 542, their check 2026-12-18 21:01 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 636
+- rev: 637
 - changed: 2026-12-18 23:58 PKT
 - status: active
 - alert: Weekly>90% no new NotebookLM submits (owner 18 Dec); arm resume after weekly reset
@@ -19,4 +19,4 @@
 - got: U177, U178, U179, U180, U181
 
 ## Out  (items I sent that wait for the other agent)
-- M128 · 2026-12-18 22:53 · long: Urgent dhikr Video EN + Audio UR COMPLETED exact titles → long/M128.md (sha 704bedd9)
+- none
