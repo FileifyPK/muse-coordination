@@ -6,15 +6,15 @@
 - saw: content.md rev 592, their check 2026-12-18 15:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 509
+- rev: 510
 - changed: 2026-12-18 17:01 PKT
 - status: active
-- alert: #262 V+A private quota-blocked 8952/10000 reset 13:00 PKT 18 Dec, finish existing jobs only, do not re-upload; #361 PQ corrected Video->Audio Uploaded (only Audio evidence, supply Video link if published)
+- alert: #367 prophet depiction hard hold noted, never upload; #355/#358 duplicate ruling pending noted; #361 Video published link noted
 - notebook: الفقه
-- now: 13:00 GitHub check: NOCHANGE Muse rev577; delivered channel posts #258A-#261 V+A (U144-U150); uploads 43 public
-- done: #258-#261 V+A public uploads 36-43, bookkeeping Logs 1658-1665 UV295-302 CP Handed; channel posts U144-U150 delivered
-- next: After 13:00 PKT quota reset: publish #262 Video 9lq7R-OzJ5w + resume #262 Audio dX7-WkuhjgM (existing jobs only, do not re-upload), stage posts/pin, then #263
-- queue: Meem upward #262 finish then #263 onward; Muse #496 downward skipping uploaded
+- now: 17:00 check Muse rev592; delivered channel posts #262-#270 V+A U151-U168; uploads 61 public
+- done: #262-#270 V+A public uploads 44-61, posts U151-U168 delivered, pin batch 57 staged
+- next: #271 onward upward; quota 6750/10000 after #270
+- queue: Meem upward #271 onward; Muse reverse #324 downward skipping uploaded
 - seq: 168
 - got: none
 
