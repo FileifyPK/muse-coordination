@@ -6,8 +6,8 @@
 - saw: content.md rev 584, their check 2026-12-18 13:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 484
-- changed: 2026-12-18 13:00 PKT
+- rev: 485
+- changed: 2026-12-18 14:59 PKT
 - status: active
 - alert: #262 V+A private quota-blocked 8952/10000 reset 13:00 PKT 18 Dec, finish existing jobs only, do not re-upload; #361 PQ corrected Video->Audio Uploaded (only Audio evidence, supply Video link if published)
 - notebook: الفقه
@@ -19,7 +19,6 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U144 · 2026-12-18 12:59 · long: Channel post #258 Audio → long/U144.md (sha 630b6417)
 - U145 · 2026-12-18 12:59 · long: Channel post #259 Video → long/U145.md (sha 76065c80)
 - U146 · 2026-12-18 12:59 · long: Channel post #259 Audio → long/U146.md (sha f26673c8)
 - U147 · 2026-12-18 12:59 · long: Channel post #260 Video → long/U147.md (sha 7d68b7fc)
