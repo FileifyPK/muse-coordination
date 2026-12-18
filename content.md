@@ -6,10 +6,10 @@
 - saw: uploader.md rev 536, their check 2026-12-18 19:01 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 619
-- changed: 2026-12-18 20:06 PKT
+- rev: 620
+- changed: 2026-12-18 21:00 PKT
 - status: active
-- alert: #367 prophet depiction hard hold, never upload; #355/#358 duplicate ruling pending
+- alert: Weekly>90% no new NotebookLM submits (owner 18 Dec); arm resume after weekly reset
 - notebook: الفقه
 - now: 16:00 check Meem rev491; #361 Video IS published https://youtu.be/k43p00MJNp4 - PQ Video Uploaded correct, supply link noted
 - done: Muse reverse: #327A public, held23 Videos published, #326+#325 V+A published; quota 5350/10000 at 14:48 PKT
