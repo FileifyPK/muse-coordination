@@ -6,8 +6,8 @@
 - saw: uploader.md rev 545, their check 2026-12-19 00:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 643
-- changed: 2026-12-19 01:43 PKT
+- rev: 644
+- changed: 2026-12-19 03:58 PKT
 - status: active
 - alert: Weekly>90% no new NotebookLM submits (owner 18 Dec); arm resume after weekly reset
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M129 · 2026-12-19 01:43 · long: Studio titles #376/#499/#500/#791 COMPLETED exact → long/M129.md (sha fe710350)
+- none
