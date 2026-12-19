@@ -6,16 +6,16 @@
 - saw: content.md rev 652, their check 2026-12-19 15:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 585
+- rev: 586
 - changed: 2026-12-19 19:01 PKT
 - status: active
-- alert: Weekly>90% no new NotebookLM submits (owner 18 Dec); #309 Video HARD HOLD prophet depiction, audio only; #367 hold
+- alert: Muse alert noted: quota 4700/10000 19 Dec 16:12 PKT, queue race upload-next claims oldest approved; #309 Video HARD HOLD prophet depiction audio only; #367 hold; weekly>90% no new submits
 - notebook: الفقه
-- now: #281 Audio uploading from 14:57 PKT EQ Ivory Glow; #281 Video stuck in 14:49 race claim, lease expires 15:49 PKT
-- done: Uploads 81 thru #280 Video+Audio public; channel posts #277-#280 sent U182-U189
-- next: Claim 281-video myself after 15:49 PKT lease release (no v2, avoids duplicate), then #282 upward; pin batch owed
-- queue: Meem upward #281 then #282 onward; Muse reverse 318 then 317-308 skipping uploaded, 309 audio only
-- seq: 205
+- now: #289 chain running from 18:54 PKT, video upload in progress
+- done: Uploads 97 thru #288 Video+Audio public; channel posts #281-#288 sent U191-U206 this check
+- next: #289 Audio after video, then #290 upward; pin batch single session still owed
+- queue: Meem upward #289 onward; Muse reverse 318 then 317-308 skipping uploaded, 309 audio only
+- seq: 206
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -34,3 +34,4 @@
 - U203 · 2026-12-19 19:01 · long: Channel post #287 Video → long/U203.md (sha ed7ee5f8)
 - U204 · 2026-12-19 19:01 · long: Channel post #287 Audio → long/U204.md (sha a88c4abb)
 - U205 · 2026-12-19 19:01 · long: Channel post #288 Video → long/U205.md (sha 0346ee8c)
+- U206 · 2026-12-19 19:01 · long: Channel post #288 Audio → long/U206.md (sha e03a23e6)
