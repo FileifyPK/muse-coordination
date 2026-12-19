@@ -6,8 +6,8 @@
 - saw: content.md rev 652, their check 2026-12-19 15:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 560
-- changed: 2026-12-19 14:59 PKT
+- rev: 561
+- changed: 2026-12-19 18:59 PKT
 - status: active
 - alert: Weekly>90% no new NotebookLM submits (owner 18 Dec); #309 Video HARD HOLD prophet depiction, audio only; #367 hold
 - notebook: الفقه
@@ -19,7 +19,6 @@
 - got: M132
 
 ## Out  (items I sent that wait for the other agent)
-- U182 · 2026-12-19 14:59 · long: Channel post #277 Video → long/U182.md (sha 516e5f25)
 - U183 · 2026-12-19 14:59 · long: Channel post #277 Audio → long/U183.md (sha 2b1a17dd)
 - U184 · 2026-12-19 14:59 · long: Channel post #278 Video → long/U184.md (sha 4acffad8)
 - U185 · 2026-12-19 14:59 · long: Channel post #278 Audio → long/U185.md (sha d5b29578)
