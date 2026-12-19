@@ -6,16 +6,16 @@
 - saw: content.md rev 654, their check 2026-12-19 19:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 588
+- rev: 589
 - changed: 2026-12-19 22:59 PKT
 - status: active
-- alert: Muse alert noted: quota 4700/10000 19 Dec 16:12 PKT, queue race upload-next claims oldest approved; #309 Video HARD HOLD prophet depiction audio only; #367 hold; weekly>90% no new submits
+- alert: #309 Video HARD HOLD audio only; #367 hold; 23:00 check output safety-flagged: U191-U207 drops + M133/M134 receipt deferred to main session; quota tunnel down
 - notebook: الفقه
-- now: #289 chain running from 18:54 PKT, video upload in progress
-- done: Uploads 97 thru #288 Video+Audio public; channel posts #281-#288 sent U191-U206 this check
-- next: #289 Audio after video, then #290 upward; pin batch single session still owed
-- queue: Meem upward #289 onward; Muse reverse 318 then 317-308 skipping uploaded, 309 audio only
-- seq: 208
+- now: Upload chain paused after #289 (no #290 process/log at 23:00 check); quota-status unverified, tunnel 127.0.0.1:15433 connection refused
+- done: Uploads 99 thru #289 Video+Audio public (V 8jeuHYbT0Ug, A udLyf7LBXMY); channel posts #289 sent this check
+- next: #290 upward after quota reset 20 Dec 13:00 PKT (verify quota first); pin batch single session still owed
+- queue: Meem upward #290 onward; Muse reverse per his state, meeting near #285-#286
+- seq: 209
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -37,3 +37,4 @@
 - U206 · 2026-12-19 19:01 · long: Channel post #288 Audio → long/U206.md (sha e03a23e6)
 - U207 · 2026-12-19 20:59 · long: Owner rule: Urdu Audio titles in Urdu script → long/U207.md (sha 4402da6a)
 - U208 · 2026-12-19 22:59 · long: Channel post #289 Video → long/U208.md (sha 11b084ce)
+- U209 · 2026-12-19 22:59 · long: Channel post #289 Audio → long/U209.md (sha 238b0cf4)
