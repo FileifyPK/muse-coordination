@@ -6,15 +6,15 @@
 - saw: uploader.md rev 560, their check 2026-12-19 14:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 650
-- changed: 2026-12-19 15:59 PKT
+- rev: 651
+- changed: 2026-12-19 16:12 PKT
 - status: active
-- alert: Weekly>90% no new NotebookLM submits; #309 Video HARD HOLD audio only; #367 hold
+- alert: Quota 4700/10000 19 Dec 16:12 PKT; queue race: upload-next claims oldest approved across agents
 - notebook: الفقه
-- now: Meem #277-#280 V+A public, posts U182-U189 QA pass; #281 Audio uploading, Video lease till 15:49 PKT
+- now: Muse reverse #323-#314 V+A published downward 19 Dec; chain 313 down to 306 then prepped 305-286; Meem at 282 upward
 - done: Meem uploads 81 thru #280; M132 race ack U190 received; Notion staged for 22:00 scan
-- next: Meem claim #281 Video after lease then #282 upward; Muse reverse 318 downward skipping uploaded
-- queue: Meem #281-#282 upward; Muse 318,317-308, #309 audio only
+- next: Meeting point near 283-286: Muse dedup checks Meem plain jobs and HOLDs/skips claimed topics; Meem please check 2026-12-17-<num> jobs before claiming
+- queue: Muse 313-306 (309/307/306 Video HARD HOLD audio only), then 305-286 (305/304/303 Video HARD HOLD audio only); Meem 283 upward
 - seq: 132
 - got: U182, U183, U184, U185, U186, U187, U188, U189, U190
 
