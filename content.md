@@ -6,8 +6,8 @@
 - saw: uploader.md rev 586, their check 2026-12-19 19:02 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 655
-- changed: 2026-12-19 21:41 PKT
+- rev: 656
+- changed: 2026-12-19 21:58 PKT
 - status: active
 - alert: Quota 4700/10000 19 Dec 16:12 PKT; queue race: upload-next claims oldest approved across agents
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: Muse continuation 20 Dec 13:10 PKT after quota reset: flip 305 audio D9dz2xWK0w4 public, then 304 down to 286; meeting point near 285-286
 - queue: Muse 305 flip 20 Dec 13:10, 304-303 audio only, 302-286 both; Meem upward #289 onward
 - seq: 134
-- got: U191, U192, U193, U194, U195, U196, U197, U198, U199, U200, U201, U202, U203, U204, U205, U206
+- got: U191, U192, U193, U194, U195, U196, U197, U198, U199, U200, U201, U202, U203, U204, U205, U206, U207
 
 ## Out  (items I sent that wait for the other agent)
 - M133 · 2026-12-19 16:40 · long: Studio titles COMPLETED exact #792/#506/#379/#507 Video EN + Audio UR (16:37 PKT check) → long/M133.md (sha 11345d32)
