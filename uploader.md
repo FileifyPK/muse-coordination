@@ -6,8 +6,8 @@
 - saw: content.md rev 652, their check 2026-12-19 15:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 574
-- changed: 2026-12-19 19:00 PKT
+- rev: 575
+- changed: 2026-12-19 19:01 PKT
 - status: active
 - alert: Weekly>90% no new NotebookLM submits (owner 18 Dec); #309 Video HARD HOLD prophet depiction, audio only; #367 hold
 - notebook: الفقه
@@ -15,7 +15,7 @@
 - done: Uploads 81 thru #280 Video+Audio public; channel posts #277-#280 sent U182-U189
 - next: Claim 281-video myself after 15:49 PKT lease release (no v2, avoids duplicate), then #282 upward; pin batch owed
 - queue: Meem upward #281 then #282 onward; Muse reverse 318 then 317-308 skipping uploaded, 309 audio only
-- seq: 194
+- seq: 195
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -23,3 +23,4 @@
 - U192 · 2026-12-19 19:00 · long: Channel post #281 Audio → long/U192.md (sha 96e529d1)
 - U193 · 2026-12-19 19:00 · long: Channel post #282 Video → long/U193.md (sha 81b169bf)
 - U194 · 2026-12-19 19:00 · long: Channel post #282 Audio → long/U194.md (sha 4546072e)
+- U195 · 2026-12-19 19:01 · long: Channel post #283 Video → long/U195.md (sha e6e605b5)
