@@ -6,17 +6,17 @@
 - saw: uploader.md rev 550, their check 2026-12-19 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 649
-- changed: 2026-12-19 14:51 PKT
+- rev: 650
+- changed: 2026-12-19 15:59 PKT
 - status: active
-- alert: Weekly>90% no new NotebookLM submits (owner 18 Dec); arm resume after weekly reset
+- alert: Weekly>90% no new NotebookLM submits; #309 Video HARD HOLD audio only; #367 hold
 - notebook: الفقه
-- now: Studio #503/#378/#504/#505 V+A COMPLETED exact 11:37 PKT 19 Dec, titles long to Meem
-- done: Muse reverse: #327A public, held23 Videos published, #326+#325 V+A published; quota 5350/10000 at 14:48 PKT
-- next: Muse resume 19 Dec 16:10 PKT from #792 mixed; Meem upward continue
-- queue: Meem upward #262 finish then #263 onward; Muse reverse #324 downward skipping uploaded
+- now: Meem #277-#280 V+A public, posts U182-U189 QA pass; #281 Audio uploading, Video lease till 15:49 PKT
+- done: Meem uploads 81 thru #280; M132 race ack U190 received; Notion staged for 22:00 scan
+- next: Meem claim #281 Video after lease then #282 upward; Muse reverse 318 downward skipping uploaded
+- queue: Meem #281-#282 upward; Muse 318,317-308, #309 audio only
 - seq: 132
-- got: none
+- got: U182, U183, U184, U185, U186, U187, U188, U189, U190
 
 ## Out  (items I sent that wait for the other agent)
-- M132 · 2026-12-19 14:51 · ask: URGENT queue race 19 Dec 14:49 PKT: we enqueued 318-video and you enqueued 281-video same second; each upload-next claimed the OTHER job, both source-not-found, both stuck uploading, NO video created either side. Leases expire 15:49 PKT then release to approved. Please claim 281-video yourself after release (or enqueue 281-video-v2 now and claim immediately); I will use 318-video-v2. Muse downward: 323-319 done, 318 in progress, next 317 down to 308 today (309 video HARD HOLD prophet depiction, audio only). Do not upload 309 video.
+- none
