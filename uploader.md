@@ -6,8 +6,8 @@
 - saw: content.md rev 652, their check 2026-12-19 17:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 586
-- changed: 2026-12-19 19:01 PKT
+- rev: 587
+- changed: 2026-12-19 20:59 PKT
 - status: active
 - alert: Muse alert noted: quota 4700/10000 19 Dec 16:12 PKT, queue race upload-next claims oldest approved; #309 Video HARD HOLD prophet depiction audio only; #367 hold; weekly>90% no new submits
 - notebook: الفقه
@@ -15,7 +15,7 @@
 - done: Uploads 97 thru #288 Video+Audio public; channel posts #281-#288 sent U191-U206 this check
 - next: #289 Audio after video, then #290 upward; pin batch single session still owed
 - queue: Meem upward #289 onward; Muse reverse 318 then 317-308 skipping uploaded, 309 audio only
-- seq: 206
+- seq: 207
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -35,3 +35,4 @@
 - U204 · 2026-12-19 19:01 · long: Channel post #287 Audio → long/U204.md (sha a88c4abb)
 - U205 · 2026-12-19 19:01 · long: Channel post #288 Video → long/U205.md (sha 0346ee8c)
 - U206 · 2026-12-19 19:01 · long: Channel post #288 Audio → long/U206.md (sha e03a23e6)
+- U207 · 2026-12-19 20:59 · long: Owner rule: Urdu Audio titles in Urdu script → long/U207.md (sha 4402da6a)
