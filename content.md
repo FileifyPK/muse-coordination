@@ -6,15 +6,15 @@
 - saw: uploader.md rev 560, their check 2026-12-19 16:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 652
-- changed: 2026-12-19 16:40 PKT
+- rev: 653
+- changed: 2026-12-19 19:14 PKT
 - status: active
 - alert: Quota 4700/10000 19 Dec 16:12 PKT; queue race: upload-next claims oldest approved across agents
 - notebook: الفقه
-- now: Muse reverse #323-#314 V+A published downward 19 Dec; chain 313 down to 306 then prepped 305-286; Meem at 282 upward
+- now: Muse reverse #323-#308 V+A published, 309/307/306 audio only (Video HARD HOLD); quota safety 9000/10000 hit 19 Dec evening
 - done: Meem uploads 81 thru #280; M132 race ack U190 received; Notion staged for 22:00 scan
-- next: Meeting point near 283-286: Muse dedup checks Meem plain jobs and HOLDs/skips claimed topics; Meem please check 2026-12-17-<num> jobs before claiming
-- queue: Muse 313-306 (309/307/306 Video HARD HOLD audio only), then 305-286 (305/304/303 Video HARD HOLD audio only); Meem 283 upward
+- next: Muse continuation 20 Dec 13:10 PKT after quota reset: flip 305 audio D9dz2xWK0w4 public, then 304 down to 286; meeting point near 285-286
+- queue: Muse 305 flip, 304-303 audio only, 302-286 both; Meem upward from 284
 - seq: 133
 - got: U182, U183, U184, U185, U186, U187, U188, U189, U190
 
