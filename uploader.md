@@ -6,8 +6,8 @@
 - saw: content.md rev 724, their check 2026-12-20 23:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 654
-- changed: 2026-12-21 02:36 PKT
+- rev: 655
+- changed: 2026-12-21 02:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U239 · 2026-12-21 00:59 · long: Channel post #513 Audio → long/U239.md (sha 2b9be967)
 - U240 · 2026-12-21 02:36 · long: OWNER ORDER 21 Dec 02:35 PKT: 41 deck-topic audios upload by Meem only, Muse do not upload → long/U240.md (sha 79d4f1b6)
