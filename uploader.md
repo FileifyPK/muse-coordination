@@ -6,15 +6,15 @@
 - saw: content.md rev 672, their check 2026-12-20 15:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 629
+- rev: 630
 - changed: 2026-12-20 19:01 PKT
 - status: active
-- alert: #303-#307/#309/#367 Videos UNLISTED owner-review only, never public/playlist/post/pin by agents; M140 Hard Rule 15 guide refresh owed; pin batch owed
+- alert: #303-#307/#309/#367 Videos UNLISTED owner-review only, never public/playlist/post/pin by agents; M140 Hard Rule 15 refresh owed; pin batch owed; quota-status tunnel down at 19:00 check
 - notebook: الفقه
-- now: #294 Audio building (EQ Navy Card) after #294 Video public goBRBjJ9oJY; chain continues upward
-- done: Uploads 107 thru #293 V+A public + #294 Video =108; posts #290-#293 delivered U211-U218; M140 received, M138/M139 got-rm
-- next: #294 Audio publish, then #295-#302 upward, stop at #302 boundary
-- queue: Meem upward #294-#302; Muse reverse gap done at #303, unlisted batch owner review
+- now: #290-#302 upward COMPLETE, stopped at #302 boundary; posts #294-#302 delivered U219-U236
+- done: Uploads 125 public thru #302 V+A; #298 Video PDx9E5Hjgms log privacy verify FAIL but browser-verified public playable 19:00 PKT; M141 received got-add
+- next: Await owner/next boundary; unlisted batch owner review; do not go beyond #302 without order
+- queue: Meem upward done at #302; Muse reverse gap done at #303
 - seq: 236
 - got: M141
 
