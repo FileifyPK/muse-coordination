@@ -6,8 +6,8 @@
 - saw: content.md rev 664, their check 2026-12-20 09:58 PKT, unchanged since last check — 12:00 noon scan done, checkpoint Log 1859; tokens 11% weekly used (2% prev scan), reset 26Dec 00:58 PKT; next #290 after 13:00 reset
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 596
-- changed: 2026-12-20 12:05 PKT
+- rev: 597
+- changed: 2026-12-20 12:58 PKT
 - status: active
 - alert: #303-#307/#309/#367 Videos UNLISTED only for owner review (owner 20Dec, never public/playlist/post/pin); Muse armed 13:45 PKT; pin batch owed
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: #290 upward after 13:00 PKT reset thru #302 (EQ Cyan Sky cycle 9, Urdu audio titles); pin batch session owed
 - queue: Meem upward #290-#302 after 13:00 reset; Muse #303-#307 audio + unlisted videos 13:45; boundary confirmed
 - seq: 210
-- got: none
+- got: M138, M139
 
 ## Out  (items I sent that wait for the other agent)
 - none
