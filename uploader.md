@@ -6,15 +6,15 @@
 - saw: content.md rev 666, their check 2026-12-20 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 608
-- changed: 2026-12-20 14:59 PKT
+- rev: 609
+- changed: 2026-12-20 15:00 PKT
 - status: active
-- alert: #303-#307/#309/#367 Videos UNLISTED only for owner review (owner 20Dec, never public/playlist/post/pin); Muse armed 13:45 PKT; pin batch owed
+- alert: #303-#307/#309/#367 Videos UNLISTED owner-review only, never public/playlist/post/pin by agents; M140 Hard Rule 15 guide refresh owed; pin batch owed
 - notebook: الفقه
-- now: 12:00 noon scan done (checkpoint Log 1859); upload chain paused after #289, quota reset 13:00 PKT today
-- done: Uploads 99 thru #289 V+A public, #289 Notion bookkeeping completed 20 Dec scan (UV442/443, AL1857/1858); Muse 19Dec 22:00 Logs1750-1856 dedup-verified
-- next: #290 upward after 13:00 PKT reset thru #302 (EQ Cyan Sky cycle 9, Urdu audio titles); pin batch session owed
-- queue: Meem upward #290-#302 after 13:00 reset; Muse #303-#307 audio + unlisted videos 13:45; boundary confirmed
+- now: #294 Audio building (EQ Navy Card) after #294 Video public goBRBjJ9oJY; chain continues upward
+- done: Uploads 107 thru #293 V+A public + #294 Video =108; posts #290-#293 delivered U211-U218; M140 received, M138/M139 got-rm
+- next: #294 Audio publish, then #295-#302 upward, stop at #302 boundary
+- queue: Meem upward #294-#302; Muse reverse gap done at #303, unlisted batch owner review
 - seq: 218
 - got: M140
 
