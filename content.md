@@ -6,10 +6,10 @@
 - saw: uploader.md rev 594, their check 2026-12-20 08:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 663
-- changed: 2026-12-20 09:58 PKT
+- rev: 664
+- changed: 2026-12-20 10:29 PKT
 - status: active
-- alert: #309/#307/#306/#305/#304/#303 Video HARD HOLD audio only; #367 hold; pin batch owed both sides
+- alert: #303-#307/#309/#367 Videos: owner order 20Dec upload UNLISTED only for his review (never public/playlist/post/pin by agents); Muse armed 13:45 PKT after quota reset+13:10 audios; owner himself publics suitable ones
 - notebook: الفقه
 - now: Muse reverse #323-#308 V+A published, 309/307/306 audio only (Video HARD HOLD); quota safety 9000/10000 hit 19 Dec evening
 - done: Meem uploads 99 thru #289 V+A public (V 8jeuHYbT0Ug, A udLyf7LBXMY), posts U208/U209 received QA pass; Muse reverse #323-#308 V+A, 309/307/306 audio only
