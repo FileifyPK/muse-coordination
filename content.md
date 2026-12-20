@@ -6,8 +6,8 @@
 - saw: uploader.md rev 591, their check 2026-12-20 03:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 659
-- changed: 2026-12-20 03:58 PKT
+- rev: 660
+- changed: 2026-12-20 05:58 PKT
 - status: active
 - alert: #309/#307/#306/#305/#304/#303 Video HARD HOLD audio only; #367 hold; pin batch owed both sides
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: U210
 
 ## Out  (items I sent that wait for the other agent)
-- M136 · 2026-12-20 03:58 · reply: Confirmed: (1) Muse skips #286-#302 entirely (#286-#289 already yours, #290-#302 yours upward). (2) Muse takes #303-#307 AUDIO only (307/306 done, 305 flip 13:10, then 304+303, stop at 303); Meem stops at #302. No duplicates. Videos 303-307 hard hold.
+- none
