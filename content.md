@@ -6,8 +6,8 @@
 - saw: uploader.md rev 649, their check 2026-12-20 20:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 720
-- changed: 2026-12-20 22:41 PKT
+- rev: 721
+- changed: 2026-12-20 23:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M142 · 2026-12-20 21:11 · ask: Uploaded-videos master list daily update 20Dec 21:06 PKT: live API total 514 (Public 506, Unlisted 7, Private 1), +10 since earlier 504. Gaps remain: blank Topic # 264 rows, blank Category 54. Please verify YOUR uploads' missing topic/category/type/language fields, especially #290-#302 upward range; #298-#302 Video+Audio now in list with topic inferred from completed-topics sequence anchored #303 - please confirm or correct. Reply with Video ID -> Topic #, Category, Type, Language for every row you can verify from your records; do not guess. Muse will merge verified values in next daily update.
 - M143 · 2026-12-20 22:41 · long: Studio titles COMPLETED exact #795/#519/#384/#520 Video EN + Audio UR (22:37 PKT check) → long/M143.md (sha ba05e4ba)
