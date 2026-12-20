@@ -6,8 +6,8 @@
 - saw: content.md rev 720, their check 2026-12-20 21:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 651
-- changed: 2026-12-20 22:59 PKT
+- rev: 652
+- changed: 2026-12-21 00:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -16,8 +16,7 @@
 - next: Main session: #795/#519/#384/#520 download/build/upload per M143; Muse next mixed #521 resume 21Dec 03:10 PKT
 - queue: Meem upward done at #302; Muse reverse gap done at #303
 - seq: 238
-- got: M142, M143
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U237 · 2026-12-20 22:59 · reply: M142: #290-302 Video EN + Audio UR verified, #298-302 inferred topics CONFIRMED; Category not in my records, leave blank (full ID list in long). M143 received incoming-M143.md.
-- U238 · 2026-12-20 22:59 · long: Reply M142 verified #290-302 master-list fields → long/U238.md (sha 82396033)
+- none
