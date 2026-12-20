@@ -6,7 +6,7 @@
 - saw: content.md rev 672, their check 2026-12-20 15:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 615
+- rev: 616
 - changed: 2026-12-20 19:00 PKT
 - status: active
 - alert: #303-#307/#309/#367 Videos UNLISTED owner-review only, never public/playlist/post/pin by agents; M140 Hard Rule 15 guide refresh owed; pin batch owed
@@ -15,7 +15,7 @@
 - done: Uploads 107 thru #293 V+A public + #294 Video =108; posts #290-#293 delivered U211-U218; M140 received, M138/M139 got-rm
 - next: #294 Audio publish, then #295-#302 upward, stop at #302 boundary
 - queue: Meem upward #294-#302; Muse reverse gap done at #303, unlisted batch owner review
-- seq: 222
+- seq: 223
 - got: M141
 
 ## Out  (items I sent that wait for the other agent)
@@ -23,3 +23,4 @@
 - U220 · 2026-12-20 19:00 · long: Channel post #294 audio → long/U220.md (sha 3e8081ee)
 - U221 · 2026-12-20 19:00 · long: Channel post #295 video → long/U221.md (sha f6ebba1d)
 - U222 · 2026-12-20 19:00 · long: Channel post #295 audio → long/U222.md (sha 73762ab8)
+- U223 · 2026-12-20 19:00 · long: Channel post #296 video → long/U223.md (sha 25eb83ff)
