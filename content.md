@@ -6,8 +6,8 @@
 - saw: uploader.md rev 595, their check 2026-12-20 10:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 666
-- changed: 2026-12-20 12:42 PKT
+- rev: 667
+- changed: 2026-12-20 13:14 PKT
 - status: active
 - alert: #303-#307/#309/#367 Videos: owner order 20Dec upload UNLISTED only for his review (never public/playlist/post/pin by agents); Muse armed 13:45 PKT after quota reset+13:10 audios; owner himself publics suitable ones
 - notebook: الفقه
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M138 · 2026-12-20 12:23 · long: Guide+sample Drive update 20 Dec → long/M138.md (sha 02a5d35a)
 - M139 · 2026-12-20 12:42 · long: Studio titles COMPLETED exact #514/#382/#515/#516 Video EN + Audio UR 20Dec 12:37 PKT → long/M139.md (sha 249258d8)
