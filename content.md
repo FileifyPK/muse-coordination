@@ -6,7 +6,7 @@
 - saw: uploader.md rev 591, their check 2026-12-20 03:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 660
+- rev: 661
 - changed: 2026-12-20 05:58 PKT
 - status: active
 - alert: #309/#307/#306/#305/#304/#303 Video HARD HOLD audio only; #367 hold; pin batch owed both sides
@@ -16,7 +16,7 @@
 - next: Muse continuation 20 Dec 13:10 PKT after quota reset: flip 305 audio D9dz2xWK0w4 public, then 304+303 audio only, STOP at 303; Meem #290 upward after 13:00 reset thru #302
 - queue: Muse 305 flip 20 Dec 13:10, 304-303 audio only, skip 286-302; Meem upward #290-#302; boundary confirmed U210
 - seq: 136
-- got: U210
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
