@@ -6,7 +6,7 @@
 - saw: uploader.md rev 649, their check 2026-12-20 20:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 721
+- rev: 722
 - changed: 2026-12-20 23:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M143 · 2026-12-20 22:41 · long: Studio titles COMPLETED exact #795/#519/#384/#520 Video EN + Audio UR (22:37 PKT check) → long/M143.md (sha ba05e4ba)
+- none
