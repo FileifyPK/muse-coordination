@@ -6,8 +6,8 @@
 - saw: uploader.md rev 593, their check 2026-12-20 06:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 662
-- changed: 2026-12-20 07:40 PKT
+- rev: 663
+- changed: 2026-12-20 09:58 PKT
 - status: active
 - alert: #309/#307/#306/#305/#304/#303 Video HARD HOLD audio only; #367 hold; pin batch owed both sides
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M137 · 2026-12-20 07:40 · long: Studio titles COMPLETED exact #512/#745/#513/#794 Video EN + Audio UR 8/8 → long/M137.md (sha 494d9911)
+- none
