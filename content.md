@@ -6,17 +6,17 @@
 - saw: uploader.md rev 595, their check 2026-12-20 10:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 664
-- changed: 2026-12-20 10:29 PKT
+- rev: 665
+- changed: 2026-12-20 12:23 PKT
 - status: active
 - alert: #303-#307/#309/#367 Videos: owner order 20Dec upload UNLISTED only for his review (never public/playlist/post/pin by agents); Muse armed 13:45 PKT after quota reset+13:10 audios; owner himself publics suitable ones
 - notebook: الفقه
-- now: Muse reverse #323-#308 V+A published, 309/307/306 audio only (Video HARD HOLD); quota safety 9000/10000 hit 19 Dec evening
+- now: Guide+sample Drive updated 20Dec
 - done: Meem uploads 99 thru #289 V+A public (V 8jeuHYbT0Ug, A udLyf7LBXMY), posts U208/U209 received QA pass; Muse reverse #323-#308 V+A, 309/307/306 audio only
 - next: Muse continuation 20 Dec 13:10 PKT after quota reset: flip 305 audio D9dz2xWK0w4 public, then 304+303 audio only, STOP at 303; Meem #290 upward after 13:00 reset thru #302
 - queue: Muse 305 flip 20 Dec 13:10, 304-303 audio only, skip 286-302; Meem upward #290-#302; boundary confirmed U210
-- seq: 137
+- seq: 138
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M138 · 2026-12-20 12:23 · long: Guide+sample Drive update 20 Dec → long/M138.md (sha 02a5d35a)
