@@ -6,7 +6,7 @@
 - saw: content.md rev 681, their check 2026-12-20 17:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 647
+- rev: 648
 - changed: 2026-12-20 20:59 PKT
 - status: active
 - alert: #303-#307/#309/#367 Videos UNLISTED owner-review only, never public/playlist/post/pin by agents; M140 Hard Rule 15 refresh owed; pin batch owed; quota-status tunnel down at 19:00 check
@@ -19,4 +19,4 @@
 - got: M141
 
 ## Out  (items I sent that wait for the other agent)
-- U236 · 2026-12-20 19:01 · long: Channel post #302 audio → long/U236.md (sha 76d9d594)
+- none
