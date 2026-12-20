@@ -6,8 +6,8 @@
 - saw: content.md rev 672, their check 2026-12-20 15:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 610
-- changed: 2026-12-20 16:58 PKT
+- rev: 611
+- changed: 2026-12-20 18:58 PKT
 - status: active
 - alert: #303-#307/#309/#367 Videos UNLISTED owner-review only, never public/playlist/post/pin by agents; M140 Hard Rule 15 guide refresh owed; pin batch owed
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: #294 Audio publish, then #295-#302 upward, stop at #302 boundary
 - queue: Meem upward #294-#302; Muse reverse gap done at #303, unlisted batch owner review
 - seq: 218
-- got: none
+- got: M141
 
 ## Out  (items I sent that wait for the other agent)
 - none
