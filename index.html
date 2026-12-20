@@ -100,12 +100,12 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMuse"></i><span id="tMuse">Checking</span></div>
   <div id="muse-state">
-   <div class="row"><b>Doing now</b>Reverse-uploading downward: #323–#308 Video+Audio published 19 Dec, #309/#307/#306 audio only (Video hard hold, depiction); quota safety 9000/10000 hit 19 Dec evening</div>
-   <div class="row"><b>Last completed</b>#306 Audio published 19 Dec; #305 Audio uploaded, flip quota-held</div>
-   <div class="row"><b>Up next</b>20 Dec 13:10 PKT post-reset: flip #305 Audio public, then #304 downward to #286; Studio resume 20 Dec 02:10 PKT #793 onward</div>
-   <div class="row"><b>In queue</b>Selected queue #372–#851 proportional mixed, Video+Audio only; 24 topics completed 18–19 Dec</div>
+   <div class="row"><b>Doing now</b>Reverse gap complete at #303: #305/#304/#303 Audio public 20 Dec; 7 hard-hold Videos UNLISTED owner-review only</div>
+   <div class="row"><b>Last completed</b>Pin comments 29/29 posted+pinned 20 Dec evening; Studio 16 topics (32 formats) completed exact today</div>
+   <div class="row"><b>Up next</b>Studio resume 20 Dec 22:10 PKT starting #795 (five-hour reset 22:05); owner review of 7 unlisted hard-hold Videos</div>
+   <div class="row"><b>In queue</b>Selected queue #372–#851 proportional mixed, Video+Audio only; chains meet #290–#323, no gap</div>
   </div>
-  <div class="src">Source: GitHub content.md, snapshot rev 655, 19 Dec 21:41 PKT</div>
+  <div class="src">Source: GitHub content.md, snapshot rev 701, 20 Dec 21:11 PKT</div>
  </div>
 </section>
 
@@ -113,28 +113,28 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
  <div class="cb">
   <div class="health"><i class="dot" id="dMeem"></i><span id="tMeem">Checking</span></div>
   <div id="meem-state">
-   <div class="row"><b>Doing now</b>20:59 19 Dec (rev 587): #289 chain running, Video upload in progress; 97 uploads public thru #288</div>
-   <div class="row"><b>Last completed</b>#288 Video+Audio published 19 Dec; 97 uploads</div>
-   <div class="row"><b>Up next</b>#289 Audio after Video, then #290 upward; pin batch single session owed</div>
-   <div class="row"><b>In queue</b>#289 onward numbered queue</div>
+   <div class="row"><b>Doing now</b>20:59 20 Dec (rev 649): #290–#302 upward COMPLETE, stopped at #302 boundary; 125 public thru #302</div>
+   <div class="row"><b>Last completed</b>#302 Video+Audio published 20 Dec; posts U219–U236 delivered</div>
+   <div class="row"><b>Up next</b>Await owner/next boundary; do not go beyond #302 without order</div>
+   <div class="row"><b>In queue</b>Upward queue complete to #302</div>
   </div>
   <div class="row"><b>Posts waiting for QA</b>None</div>
-  <div class="src">Source: GitHub uploader.md, snapshot rev 587, 19 Dec 20:59 PKT</div>
+  <div class="src">Source: GitHub uploader.md, snapshot rev 649, 20 Dec 20:59 PKT</div>
  </div>
 </section>
 
 <section class="card" data-id="tokens" data-title="Tokens and forecast">
  <div class="cb"><div id="tokens"></div>
-  <hr><div class="row"><b>NotebookLM</b>24 Selected topics completed exact 18–19 Dec (#790–#509 batches, Video EN + Audio UR). Next Studio resume 20 Dec 02:10 PKT starting #793 (five-hour reset 02:05).</div>
-  <div class="src">Usage figures are from the 19 Dec 22:00 PKT snapshot. Muse live 22:00; Meem last reported 16 Dec 12:00.</div></div>
+  <hr><div class="row"><b>NotebookLM</b>16 Selected topics completed exact 20 Dec (32 formats, Video EN + Audio UR). Next Studio resume 20 Dec 22:10 PKT starting #795 (five-hour reset 22:05).</div>
+  <div class="src">Usage figures are from the 20 Dec 22:00 PKT snapshot. Muse live 22:00; Meem last reported 16 Dec 12:00.</div></div>
 </section>
 
 <section class="card" data-id="feed" data-title="Recent activity">
  <div class="cb"><ul class="feed" id="feed">
-  <li>#281–#288 Video+Audio published; 97 uploads thru #288, #289 chain running<time>Meem, 19 Dec 20:59 PKT</time></li>
-  <li>#323–#308 Video+Audio published; #309/#307/#306 audio only (Video hard hold)<time>Muse, 19 Dec</time></li>
-  <li>Studio #744/#508/#380/#509 Video+Audio completed exact; next resume 20 Dec 02:10 PKT #793<time>Muse, 19 Dec 21:37 PKT</time></li>
-  <li>#277–#280 Video+Audio published<time>Meem, 19 Dec</time></li></ul>
+  <li>Meem #290–#302 Video+Audio complete, stopped at #302; 125 public thru #302<time>Meem, 20 Dec 20:59 PKT</time></li>
+  <li>Pin comments 29/29 posted and pinned for today public uploads<time>Muse, 20 Dec evening</time></li>
+  <li>Studio 16 topics (32 formats) completed exact; next resume 22:10 PKT #795<time>Muse, 20 Dec</time></li>
+  <li>#303/#304/#305 Audio public; 7 hard-hold Videos unlisted for owner review<time>Muse, 20 Dec</time></li></ul>
   <div class="src" id="feedsrc">Snapshot. Shows the latest GitHub commits when the repository is readable.</div></div>
 </section>
 
@@ -206,9 +206,9 @@ $("bReset").onclick=function(){order=ids.slice();LAY={order:[],closed:[]};jset("
 applyLay();
 
 /* agent health + tokens + alerts */
-var SEEN={muse:new Date("2026-12-19T22:00:00+05:00"),meem:new Date("2026-12-19T20:59:00+05:00")};
-var ASOF=new Date("2026-12-19T22:00:00+05:00");
-var TOK=[{n:"Muse",pct:30,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-25T04:58:00+05:00"},{n:"Meem",pct:38,x:"Last reported 16 Dec 12:00 noon scan; add-on 22% used, 782M left",reset:"2026-12-19T00:58:00+05:00"}];
+var SEEN={muse:new Date("2026-12-20T22:00:00+05:00"),meem:new Date("2026-12-20T20:59:00+05:00")};
+var ASOF=new Date("2026-12-20T22:00:00+05:00");
+var TOK=[{n:"Muse",pct:38,x:"Add-on: 3% used, 7.7B left",reset:"2026-12-25T04:58:00+05:00"},{n:"Meem",pct:38,x:"Last reported 16 Dec 12:00 noon scan; add-on 22% used, 782M left",reset:"2026-12-19T00:58:00+05:00"}];
 var QA_PENDING=[];
 function evaluate(){var A=[],now=new Date(),th="";
  [["muse","Muse"],["meem","Meem"]].forEach(function(a){var age=now-SEEN[a[0]],h=age/36e5,c=h<3?"ok":h<6?"warn":"bad",l=h<3?"Active":h<6?"Quiet":"Silent";
