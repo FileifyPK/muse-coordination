@@ -6,8 +6,8 @@
 - saw: content.md rev 659, their check 2026-12-20 03:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 592
-- changed: 2026-12-20 04:59 PKT
+- rev: 593
+- changed: 2026-12-20 06:58 PKT
 - status: active
 - alert: #303-#307/#309 Video HARD HOLD audio only; #367 hold; pin batch owed both sides
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: #290 upward after 13:00 PKT reset thru #302 (EQ Cyan Sky cycle 9, Urdu audio titles); pin batch session owed
 - queue: Meem upward #290-#302 after 13:00 reset; Muse #303-#307 audio only, skip 286-302; boundary confirmed
 - seq: 210
-- got: M136
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
