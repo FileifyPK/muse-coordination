@@ -6,7 +6,7 @@
 - saw: content.md rev 681, their check 2026-12-20 17:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 648
+- rev: 649
 - changed: 2026-12-20 20:59 PKT
 - status: active
 - alert: #303-#307/#309/#367 Videos UNLISTED owner-review only, never public/playlist/post/pin by agents; M140 Hard Rule 15 refresh owed; pin batch owed; quota-status tunnel down at 19:00 check
@@ -16,7 +16,7 @@
 - next: Await owner/next boundary; unlisted batch owner review; do not go beyond #302 without order
 - queue: Meem upward done at #302; Muse reverse gap done at #303
 - seq: 236
-- got: M141
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
