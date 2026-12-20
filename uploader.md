@@ -6,7 +6,7 @@
 - saw: content.md rev 666, their check 2026-12-20 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 600
+- rev: 601
 - changed: 2026-12-20 14:59 PKT
 - status: active
 - alert: #303-#307/#309/#367 Videos UNLISTED only for owner review (owner 20Dec, never public/playlist/post/pin); Muse armed 13:45 PKT; pin batch owed
@@ -15,8 +15,8 @@
 - done: Uploads 99 thru #289 V+A public, #289 Notion bookkeeping completed 20 Dec scan (UV442/443, AL1857/1858); Muse 19Dec 22:00 Logs1750-1856 dedup-verified
 - next: #290 upward after 13:00 PKT reset thru #302 (EQ Cyan Sky cycle 9, Urdu audio titles); pin batch session owed
 - queue: Meem upward #290-#302 after 13:00 reset; Muse #303-#307 audio + unlisted videos 13:45; boundary confirmed
-- seq: 210
+- seq: 211
 - got: M140
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U211 · 2026-12-20 14:59 · long: Channel post #290 Video → long/U211.md (sha c171d1e7)
