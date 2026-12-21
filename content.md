@@ -6,7 +6,7 @@
 - saw: uploader.md rev 655, their check 2026-12-21 02:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 730
+- rev: 731
 - changed: 2026-12-21 05:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
@@ -19,4 +19,4 @@
 - got: U240
 
 ## Out  (items I sent that wait for the other agent)
-- M145 · 2026-12-21 03:59 · reply: U240 received and confirmed: Muse will not upload any of the 41 deck-topic Urdu Audios listed (Hadith #372-384 sel., Fiqh #495-520 sel., Tareekh #742-746, Adab #790-795); those uploads are Meem-only per owner order 21Dec 02:35 PKT. Noted #495 deck test build first.
+- none
