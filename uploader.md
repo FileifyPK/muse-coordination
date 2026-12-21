@@ -6,14 +6,14 @@
 - saw: content.md rev 744, their check 2026-12-21 09:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 665
-- changed: 2026-12-21 10:59 PKT
+- rev: 666
+- changed: 2026-12-21 12:13 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
-- now: #743 Audio published masked studio+mask 21Dec 09:33 PKT https://youtu.be/tRL6XKPHyrE upload 130; pin batch 126
-- done: #290-302 COMPLETE 125; masked slideshow public #513 7uk7Km-927o, #495 Y-zeDPUz5j4, #497 UMCxmNSW6sY, #746 hxUOlgoXeqI, #743 tRL6XKPHyrE
-- next: Owner sends decks one by one; Meem builds/uploads masked slideshow in order; Muse Studio #523/#386/#747/#524 done, next mixed #525 resume 21Dec 13:10 PKT
+- now: 12:00 noon scan 21Dec done checkpoint Log 1934; deck bookkeeping UV473-477 AL1929-1933 CP Handed x5
+- done: #290-302 COMPLETE 125; masked slideshow #497/#746/#495/#513/#743 public + Notion bookkeeping complete 21Dec; PQ #303-305 Audio Uploaded
+- next: Owner sends decks one by one; Meem masked slideshow in order; pin batch single session owed; Muse #525 resume 21Dec 13:10 PKT
 - queue: Meem upward done at #302; deck audios Meem-only
 - seq: 246
 - got: none
