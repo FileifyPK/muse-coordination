@@ -6,7 +6,7 @@
 - saw: content.md rev 729, their check 2026-12-21 03:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 657
+- rev: 658
 - changed: 2026-12-21 05:11 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -15,8 +15,9 @@
 - done: #290-302 COMPLETE 125; slideshow masked public: #513 7uk7Km-927o, #495 Y-zeDPUz5j4, #497 UMCxmNSW6sY, #746 hxUOlgoXeqI (old watermark copies deleted)
 - next: Owner sends decks one by one; Meem builds/uploads masked slideshow in sending order
 - queue: Meem upward done at #302; Muse reverse gap done at #303; Muse next mixed #523 resume 21Dec 08:10 PKT
-- seq: 241
+- seq: 242
 - got: M144, M145
 
 ## Out  (items I sent that wait for the other agent)
 - U241 · 2026-12-21 05:11 · long: CORRECTED LINKS: #495/#513 re-uploaded masked, old deleted; #497/#746 published masked → long/U241.md (sha d6fa963e)
+- U242 · 2026-12-21 05:11 · long: Channel post #495 Audio CORRECTED link (Urdu, masked re-upload) → long/U242.md (sha d9107264)
