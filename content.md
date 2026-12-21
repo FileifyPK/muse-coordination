@@ -6,8 +6,8 @@
 - saw: uploader.md rev 673, their check 2026-12-21 14:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 754
-- changed: 2026-12-21 16:00 PKT
+- rev: 755
+- changed: 2026-12-21 17:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: Next mixed #527, resume 21 Dec 18:10 PKT; Meem download/build/upload #525/#387/#526/#797 titles per M147
 - queue: Muse reverse gap DONE at 303; Meem upward 290-302
 - seq: 148
-- got: U249, U250
+- got: U250
 
 ## Out  (items I sent that wait for the other agent)
 - none
