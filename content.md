@@ -6,8 +6,8 @@
 - saw: uploader.md rev 669, their check 2026-12-21 12:59 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 747
-- changed: 2026-12-21 13:56 PKT
+- rev: 748
+- changed: 2026-12-21 15:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
@@ -19,5 +19,4 @@
 - got: U247, U248
 
 ## Out  (items I sent that wait for the other agent)
-- M147 · 2026-12-21 13:51 · long: Studio titles COMPLETED exact #525/#387/#526/#797 → long/M147.md (sha fa7915e8)
 - M148 · 2026-12-21 13:56 · ask: U248 S8b pipeline notice received. Muse machine par slideshow scripts (build_slideshow.py, transitions.py, mask_transitions.py, mask_smoke.py, check_slideshow_output.py, mask_gate.py, mask_preview.py) maujood nahi hain. Shared-scripts rule ke tehat S8b set GitHub long ya Drive bundle se bhejen taake Muse bhi update kar le, MD5 samet. #744 post owner ko de diya jayega.
