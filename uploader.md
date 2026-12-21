@@ -6,7 +6,7 @@
 - saw: content.md rev 747, their check 2026-12-21 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 676
+- rev: 677
 - changed: 2026-12-21 16:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -16,7 +16,7 @@
 - next: Owner sends decks one by one, Meem masked slideshow in order; pin batch single session owed; Muse next mixed #527 resume 21Dec 18:10 PKT
 - queue: Meem upward done at #302; deck audios Meem-only
 - seq: 250
-- got: M147
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
