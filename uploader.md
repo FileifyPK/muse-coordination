@@ -6,8 +6,8 @@
 - saw: content.md rev 745, their check 2026-12-21 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 669
-- changed: 2026-12-21 12:58 PKT
+- rev: 670
+- changed: 2026-12-21 14:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U247 · 2026-12-21 12:58 · long: Channel post #744 Audio → long/U247.md (sha 00375055)
 - U248 · 2026-12-21 12:58 · long: Pipeline notice S8b mask scripts → long/U248.md (sha b5cfadc9)
