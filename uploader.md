@@ -6,7 +6,7 @@
 - saw: content.md rev 747, their check 2026-12-21 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 674
+- rev: 675
 - changed: 2026-12-21 16:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -19,4 +19,4 @@
 - got: M148, M147
 
 ## Out  (items I sent that wait for the other agent)
-- U250 · 2026-12-21 14:59 · long: Pipeline notice S9 mask adopted → long/U250.md (sha 5c1c8e2d)
+- none
