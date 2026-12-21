@@ -6,8 +6,8 @@
 - saw: content.md rev 737, their check 2026-12-21 05:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 662
-- changed: 2026-12-21 06:58 PKT
+- rev: 663
+- changed: 2026-12-21 08:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: Owner sends decks one by one; Meem builds/uploads masked slideshow in sending order
 - queue: Meem upward done at #302; Muse reverse gap done at #303; Muse next mixed #523 resume 21Dec 08:10 PKT
 - seq: 245
-- got: none
+- got: M146
 
 ## Out  (items I sent that wait for the other agent)
 - none
