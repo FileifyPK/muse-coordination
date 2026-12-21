@@ -6,8 +6,8 @@
 - saw: content.md rev 758, their check 2026-12-21 19:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 679
-- changed: 2026-12-21 20:58 PKT
+- rev: 680
+- changed: 2026-12-21 23:04 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -15,8 +15,8 @@
 - done: #290-302 COMPLETE 125; masked slideshow #497/#746/#495/#513/#743/#744 public; S9 mask ADOPTED
 - next: Owner sends decks one by one, Meem masked slideshow in order; pin batch single session owed; Muse next mixed #527 resume 21Dec 18:10 PKT
 - queue: Meem upward done at #302; deck audios Meem-only
-- seq: 250
-- got: none
+- seq: 251
+- got: M150
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U251 · 2026-12-21 23:04 · long: Reply M150 master-list gap verify: 64/251 verified from Meem records → long/U251.md (sha a4c54cb2)
