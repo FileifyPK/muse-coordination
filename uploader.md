@@ -6,8 +6,8 @@
 - saw: content.md rev 744, their check 2026-12-21 09:58 PKT, unchanged since last check — 12:00 noon scan 21Dec checkpoint Log 1934; tokens 28% weekly (11% prev scan, +17pp, reset 26Dec 00:58 PKT), additional 22% 782M left
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 666
-- changed: 2026-12-21 12:13 PKT
+- rev: 667
+- changed: 2026-12-21 12:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U246 · 2026-12-21 10:59 · long: Channel post #743 Audio → long/U246.md (sha f4f0df88)
+- none
