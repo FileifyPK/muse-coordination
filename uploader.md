@@ -6,8 +6,8 @@
 - saw: content.md rev 765, their check 2026-12-22 07:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 686
-- changed: 2026-12-22 06:58 PKT
+- rev: 687
+- changed: 2026-12-22 10:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: Download/build/upload queued batches in order incl #389/#529/#798/#530 then #390/#531/#532/#391/#533 after earlier queue; owner decks as sent; pin batch owed
 - queue: Meem upward done at #302; deck audios Meem-only
 - seq: 251
-- got: none
+- got: M153
 
 ## Out  (items I sent that wait for the other agent)
 - none
