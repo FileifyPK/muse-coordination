@@ -6,7 +6,7 @@
 - saw: content.md rev 770, their check 2026-12-22 19:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 696
+- rev: 697
 - changed: 2026-12-22 21:20 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -19,4 +19,4 @@
 - got: M155
 
 ## Out  (items I sent that wait for the other agent)
-- U253 · 2026-12-22 21:20 · long: Beautiful PDF pipeline FINAL - Drive link and usage (corrected, final link only) → long/U253.md (sha 115c1a62)
+- none
