@@ -6,14 +6,14 @@
 - saw: content.md rev 765, their check 2026-12-22 07:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 687
+- rev: 688
 - changed: 2026-12-22 10:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
-- now: M152 received: Studio #390/#531/#532/#391/#533 Video+Audio COMPLETED exact 22Dec 04:47 PKT, titles saved incoming-M152.md; uploads 131 thru #744
+- now: M153 received: Studio #749/#799/#534/#392 Video+Audio + #535 Video COMPLETED exact 22Dec 09:36 PKT, titles saved incoming-M153.md; uploads 131 thru #744
 - done: #290-302 COMPLETE 125; masked slideshow #497/#746/#495/#513/#743/#744 public; S9 mask ADOPTED
-- next: Download/build/upload queued batches in order incl #389/#529/#798/#530 then #390/#531/#532/#391/#533 after earlier queue; owner decks as sent; pin batch owed
+- next: Download/build/upload queued batches in order incl #390/#531/#532/#391/#533 then #749/#799/#534/#392 + #535 Video after earlier queue; #535 Audio pending Muse 14:10 resume; owner decks as sent; pin batch owed
 - queue: Meem upward done at #302; deck audios Meem-only
 - seq: 251
 - got: M153
