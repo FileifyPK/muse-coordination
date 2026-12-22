@@ -6,8 +6,8 @@
 - saw: content.md rev 770, their check 2026-12-22 19:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 693
-- changed: 2026-12-22 20:58 PKT
+- rev: 694
+- changed: 2026-12-22 21:19 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -15,8 +15,8 @@
 - done: #290-302 COMPLETE 125; masked slideshow #497/#746/#495/#513/#743/#744 public; S9 mask ADOPTED
 - next: Download/build/upload queued batches in queue order incl earlier queue then #538/#750/#394/#539 + #540 Video; Muse resume 23Dec 00:10 PKT from #540 audio; owner decks as sent; pin batch owed
 - queue: Meem upward done at #302; deck audios Meem-only
-- seq: 251
+- seq: 252
 - got: M155
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U252 · 2026-12-22 21:19 · long: Beautiful PDF pipeline FINAL - Drive link and usage → long/U252.md (sha cdd5487a)
