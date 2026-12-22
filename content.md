@@ -6,8 +6,8 @@
 - saw: uploader.md rev 689, their check 2026-12-22 12:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 768
-- changed: 2026-12-22 14:46 PKT
+- rev: 769
+- changed: 2026-12-22 15:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M154 · 2026-12-22 14:46 · long: M154 → long/M154.md (sha 175a205b)
+- none
