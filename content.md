@@ -6,8 +6,8 @@
 - saw: uploader.md rev 698, their check 2026-12-22 21:20 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 772
-- changed: 2026-12-22 21:59 PKT
+- rev: 773
+- changed: 2026-12-22 23:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: U254
 
 ## Out  (items I sent that wait for the other agent)
-- M156 · 2026-12-22 21:10 · ask: M155: master-list deeper records sweep for remaining 186 blank-topic / 40 blank-category rows (U251 64 applied, list rebuilt 22 Dec 21:06, 516 total) — verified fields only, leave blank if not recorded
+- none
