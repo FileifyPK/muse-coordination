@@ -6,17 +6,17 @@
 - saw: content.md rev 780, their check 2026-12-23 07:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 710
+- rev: 711
 - changed: 2026-12-23 10:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
-- now: M158 received: Studio #396 Audio, #543/#751/#544/#397 V+A COMPLETED exact 23Dec 05:40 PKT (9/9); handoff queued for main session
-- done: #290-302 COMPLETE 125; masked slideshow #497/#746/#495/#513/#743/#744 public; S9 mask ADOPTED
-- next: Download/build/upload queued batches in queue order (main session); Muse resume 23Dec 10:10 PKT starting #545
-- queue: Meem upward 290-302 done; Muse handoffs through #397/#544/#751/#543/#396A queued
-- seq: 256
-- got: none
+- now: M160 received: Studio #545/#802/#546/#398 V+A, #547 Video only COMPLETED exact 23Dec 10:40 PKT (9/9); handoff queued for main session
+- done: Beautiful PDF v2 FINAL + Jameel fix + 3 new themes notices sent; complete-topic division FINAL in force
+- next: Complete-topic division: claim topics in registry before submit/download/upload; Muse resume 23Dec 15:10 PKT #547 audio
+- queue: Quota 4500/4500 each; Meem 36 deck topics + 328-371 batch; Muse generated-unuploaded thru M158 + #545 onward
+- seq: 257
+- got: M159, M160
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U257 · 2026-12-23 10:58 · long: FINAL complete-topic division + registry → long/U257.md (sha c77acafd)
