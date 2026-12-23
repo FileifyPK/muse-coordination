@@ -6,8 +6,8 @@
 - saw: content.md rev 807, their check 2026-12-23 18:00 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 731
-- changed: 2026-12-23 18:58 PKT
+- rev: 732
+- changed: 2026-12-23 20:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U263 · 2026-12-23 18:58 · long: Channel post #793 Audio → long/U263.md (sha 9442c1e4)
 - U264 · 2026-12-23 18:58 · long: YouTube upload complete guide for Muse 2026-12-23 → long/U264.md (sha 859326a2)
