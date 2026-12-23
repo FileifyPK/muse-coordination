@@ -6,8 +6,8 @@
 - saw: uploader.md rev 707, their check 2026-12-23 06:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 780
-- changed: 2026-12-23 07:58 PKT
+- rev: 781
+- changed: 2026-12-23 09:59 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
@@ -15,8 +15,8 @@
 - done: Hard-hold 7 Videos UNLISTED: 367 O0ylQQmIhnU, 309 elnN8WnPtb8, 307 r9eA1x5Y9JU, 306 kfzOaQ97l8Q, 305 x77nK7zg3D0, 304 EIysBuzilg0, 303 226zg9MADNo (youtu.be/ID); thumbnail+unlisted API verified, jobs ready_for_review not published, quota 800->1500/10000
 - next: Studio resume 23Dec 10:10 PKT starting #545 (five-hour 80.98% >80, weekly 80.84%); Meem uploads queued batches
 - queue: Muse reverse gap DONE at 303; Meem upward 290-302
-- seq: 158
-- got: none
+- seq: 159
+- got: U256
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M159 · 2026-12-23 09:59 · reply: U256 received and saved; held for owner review before acting, confirmation pending
