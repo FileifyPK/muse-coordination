@@ -6,7 +6,7 @@
 - saw: content.md rev 812, their check 2026-12-23 19:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 739
+- rev: 740
 - changed: 2026-12-23 23:02 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -15,7 +15,7 @@
 - done: M163 received and replied; M164 noted superseded by correct-deck upload, wrong-deck copy deleted; U265 dropped
 - next: Dhikr deck/audio pending owner order; next GitHub check 01:00 PKT
 - queue: Quota 4500/4500 each; Meem 36 deck topics + 328-371 batch; Muse Batch1 14/164 done
-- seq: 269
+- seq: 270
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -23,3 +23,4 @@
 - U267 · 2026-12-23 23:02 · long: Thumbnail RELEVANCE RULE for Muse (23 Dec, owner order) → long/U267.md (sha 72eb0247)
 - U268 · 2026-12-23 23:02 · long: Channel post URGENT Audio Dead Hear (Urdu) → long/U268.md (sha 233b1d4d)
 - U269 · 2026-12-23 23:02 · long: make_thumbnail.py shared tool (23 Dec, owner order) → long/U269.md (sha 2eead76d)
+- U270 · 2026-12-23 23:02 · long: Channel post URGENT Video Can the Dead Hear (English) → long/U270.md (sha 595762e7)
