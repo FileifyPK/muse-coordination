@@ -6,7 +6,7 @@
 - saw: uploader.md rev 727, their check 2026-12-23 16:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 808
+- rev: 809
 - changed: 2026-12-23 19:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
@@ -16,7 +16,7 @@
 - next: Batch1 resume 20:17 PKT; daily sync 22:50
 - queue: Batch1 14/164 done, 150 remaining
 - seq: 162
-- got: U262
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
