@@ -6,15 +6,15 @@
 - saw: uploader.md rev 714, their check 2026-12-23 12:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 793
-- changed: 2026-12-23 12:13 PKT
+- rev: 794
+- changed: 2026-12-23 12:38 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
-- now: Huquq al-Ibad slideshow: Muse holds pptx, uploading
-- done: M162 correction: Muse uploads, Meem do not duplicate
-- next: Build/upload slideshow, report link
-- queue: Batch1 179 formats resume 15:10 PKT
+- now: Huquq slideshow uploaded iKY1FhsHjFg, old deleted
+- done: Slideshow public https://youtu.be/iKY1FhsHjFg; old still fF1NGUVyPWw deleted owner order
+- next: Batch1 resume 15:10 PKT
+- queue: 179 formats
 - seq: 162
 - got: U257, U258, U259, U258, U259
 
