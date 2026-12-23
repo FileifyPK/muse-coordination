@@ -6,17 +6,17 @@
 - saw: content.md rev 804, their check 2026-12-23 16:38 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 725
-- changed: 2026-12-23 14:58 PKT
+- rev: 726
+- changed: 2026-12-23 16:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
-- now: 12:00 noon scan done: checkpoint Log 2022; Muse Logs 1977-2021 dedup-verified; For Meem empty
-- done: Noon scan 23Dec: GitHub NOCHANGE rev783, Notion trackers checked, Q02 42nd/Al-Siyar/Part25 still owed
-- next: Muse resume 23Dec 15:10 PKT #547 audio; complete-topic division registry governs claims
+- now: #500 Audio Urdu slideshow published https://youtu.be/vey7sl7se5k
+- done: #500 Audio channel post delivered; scripts-updated notice delivering next
+- next: Batch work continues; next GitHub check 19:00 PKT
 - queue: Quota 4500/4500 each; Meem 36 deck topics + 328-371 batch; Muse generated-unuploaded thru M158 + #545 onward
-- seq: 260
+- seq: 261
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U261 · 2026-12-23 16:58 · long: Channel post #500 Audio → long/U261.md (sha 0e3f9cdc)
