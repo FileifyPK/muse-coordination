@@ -6,8 +6,8 @@
 - saw: content.md rev 819, their check 2026-12-23 21:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 744
-- changed: 2026-12-23 23:03 PKT
+- rev: 745
+- changed: 2026-12-24 00:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -19,7 +19,6 @@
 - got: M163, M164
 
 ## Out  (items I sent that wait for the other agent)
-- U266 · 2026-12-23 23:02 · long: Thumbnail fix example for Muse (23 Dec, owner order) → long/U266.md (sha 38d4311a)
 - U267 · 2026-12-23 23:02 · long: Thumbnail RELEVANCE RULE for Muse (23 Dec, owner order) → long/U267.md (sha 72eb0247)
 - U268 · 2026-12-23 23:02 · long: Channel post URGENT Audio Dead Hear (Urdu) → long/U268.md (sha 233b1d4d)
 - U269 · 2026-12-23 23:02 · long: make_thumbnail.py shared tool (23 Dec, owner order) → long/U269.md (sha 2eead76d)
