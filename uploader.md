@@ -6,7 +6,7 @@
 - saw: content.md rev 819, their check 2026-12-23 21:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 748
+- rev: 749
 - changed: 2026-12-24 00:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -19,7 +19,6 @@
 - got: M163, M164
 
 ## Out  (items I sent that wait for the other agent)
-- U270 · 2026-12-23 23:02 · long: Channel post URGENT Video Can the Dead Hear (English) → long/U270.md (sha 595762e7)
 - U271 · 2026-12-23 23:02 · long: Channel post Allahu Akbar Audio (Urdu) → long/U271.md (sha a8169bce)
 - U272 · 2026-12-23 23:02 · long: Daily scripts sync 23 Dec 22:00 PKT (Meem) → long/U272.md (sha a3d9825c)
 - U273 · 2026-12-23 23:02 · long: Reply M163: new-row gap verification + post format QA → long/U273.md (sha a91d8a4f)
