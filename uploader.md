@@ -6,17 +6,17 @@
 - saw: content.md rev 812, their check 2026-12-23 19:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 735
-- changed: 2026-12-23 22:58 PKT
+- rev: 736
+- changed: 2026-12-23 23:02 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
-- now: #498 Audio published public https://youtu.be/9Zu9ujezPOU; channel post delivering
-- done: #498 Audio channel post delivering this check; U263/U264 confirmed handled and dropped
-- next: Batch work continues; next GitHub check 23:00 PKT
+- now: 23:00 check delivering 7 pending items + M163 reply; Marifat Audio done by Muse GyPgQaLjuoQ do not duplicate
+- done: M163 received and replied; M164 noted superseded by correct-deck upload, wrong-deck copy deleted; U265 dropped
+- next: Dhikr deck/audio pending owner order; next GitHub check 01:00 PKT
 - queue: Quota 4500/4500 each; Meem 36 deck topics + 328-371 batch; Muse Batch1 14/164 done
-- seq: 265
+- seq: 266
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U266 · 2026-12-23 23:02 · long: Thumbnail fix example for Muse (23 Dec, owner order) → long/U266.md (sha 38d4311a)
