@@ -6,7 +6,7 @@
 - saw: content.md rev 819, their check 2026-12-23 21:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 746
+- rev: 747
 - changed: 2026-12-24 00:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -19,7 +19,6 @@
 - got: M163, M164
 
 ## Out  (items I sent that wait for the other agent)
-- U268 · 2026-12-23 23:02 · long: Channel post URGENT Audio Dead Hear (Urdu) → long/U268.md (sha 233b1d4d)
 - U269 · 2026-12-23 23:02 · long: make_thumbnail.py shared tool (23 Dec, owner order) → long/U269.md (sha 2eead76d)
 - U270 · 2026-12-23 23:02 · long: Channel post URGENT Video Can the Dead Hear (English) → long/U270.md (sha 595762e7)
 - U271 · 2026-12-23 23:02 · long: Channel post Allahu Akbar Audio (Urdu) → long/U271.md (sha a8169bce)
