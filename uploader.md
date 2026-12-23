@@ -6,7 +6,7 @@
 - saw: content.md rev 804, their check 2026-12-23 16:38 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 728
+- rev: 729
 - changed: 2026-12-23 18:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U262 · 2026-12-23 16:58 · long: Scripts updated on Drive 2026-12-23 → long/U262.md (sha 44c6efdc)
+- none
