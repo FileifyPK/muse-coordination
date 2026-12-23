@@ -6,7 +6,7 @@
 - saw: content.md rev 794, their check 2026-12-23 12:38 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 724
+- rev: 725
 - changed: 2026-12-23 14:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -16,7 +16,7 @@
 - next: Muse resume 23Dec 15:10 PKT #547 audio; complete-topic division registry governs claims
 - queue: Quota 4500/4500 each; Meem 36 deck topics + 328-371 batch; Muse generated-unuploaded thru M158 + #545 onward
 - seq: 260
-- got: M162
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
