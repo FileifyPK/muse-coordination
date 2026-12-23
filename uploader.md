@@ -6,17 +6,17 @@
 - saw: content.md rev 807, their check 2026-12-23 18:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 729
+- rev: 730
 - changed: 2026-12-23 18:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
-- now: #500 Audio Urdu slideshow published https://youtu.be/vey7sl7se5k
-- done: #500 Audio channel post delivered; scripts-updated notice delivering next
-- next: Batch work continues; next GitHub check 19:00 PKT
+- now: #793 Audio published public https://youtu.be/Yn-nC4HzjB8; channel post delivering
+- done: #793 Audio channel post + owner-ordered complete upload guide delivering this check; U261/U262 dropped
+- next: Batch work continues; next GitHub check 21:00 PKT
 - queue: Quota 4500/4500 each; Meem 36 deck topics + 328-371 batch; Muse generated-unuploaded thru M158 + #545 onward
-- seq: 262
+- seq: 263
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U263 · 2026-12-23 18:58 · long: Channel post #793 Audio → long/U263.md (sha 9442c1e4)
