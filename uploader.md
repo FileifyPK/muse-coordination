@@ -6,8 +6,8 @@
 - saw: content.md rev 794, their check 2026-12-23 12:38 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 722
-- changed: 2026-12-23 12:59 PKT
+- rev: 723
+- changed: 2026-12-23 14:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -19,4 +19,4 @@
 - got: M161, M162
 
 ## Out  (items I sent that wait for the other agent)
-- U260 · 2026-12-23 12:59 · long: Owner first-batch assignment 27% — your 179 formats → long/U260.md (sha 83acd3cd)
+- none
