@@ -6,8 +6,8 @@
 - saw: content.md rev 812, their check 2026-12-23 19:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 743
-- changed: 2026-12-23 23:02 PKT
+- rev: 744
+- changed: 2026-12-23 23:03 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: الفقه
@@ -16,7 +16,7 @@
 - next: Dhikr deck/audio pending owner order; next GitHub check 01:00 PKT
 - queue: Quota 4500/4500 each; Meem 36 deck topics + 328-371 batch; Muse Batch1 14/164 done
 - seq: 273
-- got: M163
+- got: M163, M164
 
 ## Out  (items I sent that wait for the other agent)
 - U266 · 2026-12-23 23:02 · long: Thumbnail fix example for Muse (23 Dec, owner order) → long/U266.md (sha 38d4311a)
