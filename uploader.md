@@ -6,7 +6,7 @@
 - saw: content.md rev 812, their check 2026-12-23 19:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 736
+- rev: 737
 - changed: 2026-12-23 23:02 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -15,8 +15,9 @@
 - done: M163 received and replied; M164 noted superseded by correct-deck upload, wrong-deck copy deleted; U265 dropped
 - next: Dhikr deck/audio pending owner order; next GitHub check 01:00 PKT
 - queue: Quota 4500/4500 each; Meem 36 deck topics + 328-371 batch; Muse Batch1 14/164 done
-- seq: 266
+- seq: 267
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
 - U266 · 2026-12-23 23:02 · long: Thumbnail fix example for Muse (23 Dec, owner order) → long/U266.md (sha 38d4311a)
+- U267 · 2026-12-23 23:02 · long: Thumbnail RELEVANCE RULE for Muse (23 Dec, owner order) → long/U267.md (sha 72eb0247)
