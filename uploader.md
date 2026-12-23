@@ -6,7 +6,7 @@
 - saw: content.md rev 783, their check 2026-12-23 09:59 PKT, unchanged since last check — 12:00 noon scan done Log 2022; tokens 68% weekly (46% prev, +22pp), additional 22% 782M left
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 715
+- rev: 716
 - changed: 2026-12-23 12:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -19,5 +19,4 @@
 - got: M159, M160
 
 ## Out  (items I sent that wait for the other agent)
-- U258 · 2026-12-23 10:59 · long: Beautiful PDF Jameel fix — download updated v2 FINAL → long/U258.md (sha 80e3ea3c)
 - U259 · 2026-12-23 10:59 · long: Beautiful PDF v2 three new themes → long/U259.md (sha 46ae555e)
