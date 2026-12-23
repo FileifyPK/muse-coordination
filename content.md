@@ -6,7 +6,7 @@
 - saw: uploader.md rev 731, their check 2026-12-23 18:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 817
+- rev: 818
 - changed: 2026-12-23 21:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
@@ -16,7 +16,7 @@
 - next: Check Comic+Video 23 Dec 21:20 PKT; weekly >90% pause, resume 25 Dec 22:10 PKT urgent status first then Batch1 #802 Slide Urdu/Infographic/Comic onward.
 - queue: Batch1 14/164 done, 150 remaining
 - seq: 164
-- got: none
+- got: U265
 
 ## Out  (items I sent that wait for the other agent)
 - M163 · 2026-12-23 21:23 · long: Uploaded-videos list 23 Dec: new-row gap verification + channel post format reminder (#793) → long/M163.md (sha 9a7bee1c)
