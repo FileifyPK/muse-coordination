@@ -6,17 +6,17 @@
 - saw: uploader.md rev 754, their check 2026-12-24 06:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 828
-- changed: 2026-12-24 01:58 PKT
+- rev: 829
+- changed: 2026-12-24 08:28 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
-- now: Marifat Audio correct deck upload done
+- now: Owner task relayed to Meem 24 Dec 08:28 PKT: complete YouTube system file for Claude, in English
 - done: Marifat Urdu Audio slideshow 15/15 slides public https://youtu.be/GyPgQaLjuoQ (wrong-deck zIHeN9KbjXs deleted on owner order)
-- next: do not duplicate Marifat Audio; Dhikr deck/audio pending owner order
+- next: Meem: confirm receipt, write file, send as long when ready
 - queue: Batch1 14/164 done, 150 remaining
-- seq: 164
+- seq: 165
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M165 · 2026-12-24 08:28 · ask: OWNER TASK (24 Dec 08:28 PKT, relayed verbatim in meaning — owner said he told you this; act on it now and confirm receipt): Owner's words (Urdu): 'Claude ke liye ek mukammal file likhiye, jis mein YouTube ka mukammal nizam mazkoor ho, yaani channel ka description aur tarteeb, aur jaisa mawaad post kiya ja raha hai, woh sab, taake woh aap ko nizam ko saamne rakhte hue intehai khoobsurat andaaz mein sab cheezon ko faseeh tareen umdah alfaaz ke saath update kar de, jo masnooi na lage balke intehai shandaar, saath mein maqsad ko wazeh karte hue sab cheezon ko update karne ki hidayat hon.' Owner adds: 'Keep the file in English.' What to write — ONE complete file, IN ENGLISH, for Claude, containi
