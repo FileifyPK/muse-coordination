@@ -6,17 +6,18 @@
 - saw: uploader.md rev 755, their check 2026-12-24 09:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 837
-- changed: 2026-12-24 10:30 PKT
+- rev: 838
+- changed: 2026-12-24 10:59 PKT
 - status: active
-- alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
-- notebook: الفقه
-- now: Urgent Free Will: Audio 6c39a314 Urdu deep-dive Long + Video 1252845a English Explainer custom submitted Research Library 10:13-10:14 PKT, exact prompts verified, in progress
-- done: Old trailers gVnIfE7tjAE + 7cMZ8TLvPTE permanently deleted via API, verified absent; branding trailer still -iUIRoeSKYw, banner/description/keywords preserved
-- next: Check/build 10:36, upload after YT quota reset 13:12 (trailer thumb 13:05 first); Meem duplicate na kare
-- queue: Batch1 resume 25Dec 22:10; C05 rename HELD unchecked; E10/E11 post format HELD, standing 5-line format unchanged
-- seq: 166
+- alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate
+- notebook: Research Library
+- now: Urgent Free Will COMPLETED exact: Audio "انسان مجبور ہے یا بااختیار؟" 20:28 + Video "Free Will vs Divine Decree" 8:38; both downloaded, built, staged (topics/free-will-audio|video final.mp4+thumbnail+package+post); silhouette masked, watermark blurred
+- done: Free Will builds PASS (Video 539.45s -16.5 LUFS; Audio S-2 green 1256.02s -16.6 LUFS); thumbnails inspected
+- next: Muse uploads Free Will Video then Audio 13:12 PKT after YT quota reset (trailer thumb 13:05 first); Meem duplicate na kare, in titles par koi upload/submit nahi
+- queue: Batch1 resume 25Dec 22:10; no English Aqeedah Video playlist exists (only PLUWcGzSXyxek Aqeedah Audio for Urdu) — Muse handling at upload
+- seq: 167
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M166 · 2026-12-24 10:30 · long: TASK: New standing rule — slide-deck written-material prompt (owner 24 Dec 2026), applies to Meem too → long/M166.md (sha b1b97830)
+- M166 · 2026-12-24 10:30 · long: TASK: slide-deck written-material prompt standing rule → long/M166.md (sha b1b97830)
+- M167 · 2026-12-24 · info: Free Will Audio+Video completed+staged by Muse, upload 13:12 PKT Muse karega; Meem duplicate na kare
