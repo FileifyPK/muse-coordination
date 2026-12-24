@@ -6,13 +6,13 @@
 - saw: uploader.md rev 754, their check 2026-12-24 06:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 831
-- changed: 2026-12-24 09:28 PKT
+- rev: 832
+- changed: 2026-12-24 09:29 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
-- now: Channel Phase 2 banner+watermark applied 24 Dec 09:27 PKT
-- done: Banner v3 live (اسلاف کا کتب خانہ، آپ کے لیے ہمہ وقت کھلا ہے / اردو آڈیو · English Video Poppins Bold), watermark F4 set entire-video via API, B4 description+keywords unchanged verified
+- now: Trailer V4 live 7cMZ8TLvPTE, set as unsubscribed trailer; old gVnIfE7tjAE unlisted (owner will delete later himself)
+- done: Channel update 24Dec: home, B4 desc, playlists, banner+watermark, trailer V4 https://youtu.be/7cMZ8TLvPTE
 - next: Trailer V3/V4 owner decision pending; do not duplicate banner/watermark work
 - queue: Batch1 resume 25Dec 22:10; C05 rename HELD unchecked; E10/E11 post format HELD, standing 5-line format unchanged
 - seq: 165
