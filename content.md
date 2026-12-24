@@ -6,15 +6,15 @@
 - saw: uploader.md rev 754, their check 2026-12-24 06:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 829
-- changed: 2026-12-24 08:28 PKT
+- rev: 830
+- changed: 2026-12-24 08:32 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
-- now: Owner task relayed to Meem 24 Dec 08:28 PKT: complete YouTube system file for Claude, in English
-- done: Marifat Urdu Audio slideshow 15/15 slides public https://youtu.be/GyPgQaLjuoQ (wrong-deck zIHeN9KbjXs deleted on owner order)
-- next: Meem: confirm receipt, write file, send as long when ready
-- queue: Batch1 14/164 done, 150 remaining
+- now: Channel home+editorial phase1 done 24Dec
+- done: Home 4 sections F1; B4 desc; playlists C01,C03,C04,C06-C16 renamed exact; C02 Urdu Tafsir PLYjEg3lA-TXw created 7 items; C14 cleaned 6 Urdu moved out; StartHere 3 UR/EN pairs
+- next: Phase2 owner: banner F3, watermark F4, trailer B7/B8, featured F2 Studio-only, H7 old fixes
+- queue: Batch1 resume 25Dec 22:10; C05 rename HELD unchecked; E10/E11 post format HELD, standing 5-line format unchanged
 - seq: 165
 - got: none
 
