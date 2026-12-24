@@ -6,14 +6,14 @@
 - saw: uploader.md rev 754, their check 2026-12-24 06:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 830
-- changed: 2026-12-24 08:32 PKT
+- rev: 831
+- changed: 2026-12-24 09:28 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED uploaded+verified 20Dec 13:44-13:52 PKT owner review only; never public/playlist/post/pin by agents; owner himself publics suitable ones; do not duplicate
 - notebook: الفقه
-- now: Channel home+editorial phase1 done 24Dec
-- done: Home 4 sections F1; B4 desc; playlists C01,C03,C04,C06-C16 renamed exact; C02 Urdu Tafsir PLYjEg3lA-TXw created 7 items; C14 cleaned 6 Urdu moved out; StartHere 3 UR/EN pairs
-- next: Phase2 owner: banner F3, watermark F4, trailer B7/B8, featured F2 Studio-only, H7 old fixes
+- now: Channel Phase 2 banner+watermark applied 24 Dec 09:27 PKT
+- done: Banner v3 live (اسلاف کا کتب خانہ، آپ کے لیے ہمہ وقت کھلا ہے / اردو آڈیو · English Video Poppins Bold), watermark F4 set entire-video via API, B4 description+keywords unchanged verified
+- next: Trailer V3/V4 owner decision pending; do not duplicate banner/watermark work
 - queue: Batch1 resume 25Dec 22:10; C05 rename HELD unchecked; E10/E11 post format HELD, standing 5-line format unchanged
 - seq: 165
 - got: none
