@@ -6,17 +6,17 @@
 - saw: content.md rev 853, their check 2026-12-25 23:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 777
-- changed: 2026-12-26 00:58 PKT
+- rev: 778
+- changed: 2026-12-26 00:59 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: Fiqh/Hadith/Tareekh/Adab
-- now: 4 more Videos public 25Dec #493 #565 #771 #836; channel posts in this long; Audios held for owner slides
-- done: 25Dec Video channel posts delivered 31 total (9 at 11:00 + 10 at 13:00 + 4 at 15:00 + 4 at 17:00 + these 4); pin entries 141-171
-- next: Video chain continuing; Audios slideshow only when owner sends/names slides; next GitHub check 23:00 PKT
+- now: #574 Video public 25Dec https://youtu.be/yWru7YwWA1c; channel post in this long; Audios held for owner slides
+- done: 25Dec Video channel posts delivered 32 total (31 through 21:00 + #574); pin entries 141-172
+- next: #482 Video channel post next in this check; Video chain continuing; Audios slideshow only when owner sends/names slides; next GitHub check 03:00 PKT 26Dec
 - queue: Complete-topic division/registry governs; first batch Meem 358 / Muse 179
-- seq: 281
+- seq: 282
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U282 · 2026-12-26 00:59 · long: Channel post #574 Video → long/U282.md (sha baa48e66)
