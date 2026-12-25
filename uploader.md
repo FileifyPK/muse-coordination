@@ -6,7 +6,7 @@
 - saw: content.md rev 857, their check 2026-12-26 01:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 784
+- rev: 785
 - changed: 2026-12-26 04:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U286 · 2026-12-26 02:59 · long: Channel post #628 Video → long/U286.md (sha 5738f9e2)
+- none
