@@ -6,17 +6,17 @@
 - saw: content.md rev 844, their check 2026-12-25 09:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 765
-- changed: 2026-12-25 00:58 PKT
+- rev: 766
+- changed: 2026-12-25 10:59 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: Fiqh/Hadith/Tareekh/Adab
-- now: 24Dec 12:00 noon scan done checkpoint Log2077; fixed UV479-484+CPx6+AL2073-2075 for 23Dec Meem publishes; Free Will upload Muse 13:12, Meem no duplicate
-- done: Bookkeeping verified; correction Waiting Log2076 for Muse (#362/Marifat UV/CP, AL2071 superseded); Q02 43rd 0 rows, Siyar/Part25 unchanged
-- next: Muse Free Will 13:12 PKT; Muse 22:00 add #362/Marifat UV/CP + correct AL2071/2072; Batch1 resume 25Dec 22:10
-- queue: Complete-topic division/registry governs; pin batch owed
-- seq: 275
+- now: 25 Dec: 9 important-new Videos published public (#420 #423 #624 #665 #727 #819 #823 #759 #740); channel posts in this long; pin entries 141-149 in pin pack
+- done: youtu.be/ #420 XNWvlorAkng, #423 vmIsv7vMiwY, #624 e5SFskL4clw, #665 qRxbrf2uj5M, #727 yzET14TGHow, #819 RBnSgqwqT_g, #823 sGqUOMssSAw, #759 uVk9V1fCaTA, #740 Y-3z5s6of-E
+- next: Urdu Audios held for owner slides (still-image uploads stopped 25 Dec); pin session awaiting owner go; Muse Batch1 resume 25 Dec 22:10 PKT
+- queue: Complete-topic division/registry governs; first batch Meem 358 / Muse 179
+- seq: 276
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U276 · 2026-12-25 10:59 · long: Channel posts 25 Dec - 9 Videos (#420 #423 #624 #665 #727 #819 #823 #759 #740) → long/U276.md (sha f4b98e32)
