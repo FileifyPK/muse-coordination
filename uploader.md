@@ -6,7 +6,7 @@
 - saw: content.md rev 886, their check 2026-12-26 15:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 805
+- rev: 806
 - changed: 2026-12-26 18:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
@@ -15,8 +15,8 @@
 - done: Channel posts delivered: 47 Video + 2 Audio slideshow posts; pin entries 141-189 staged
 - next: Pipeline per registry; Audios slideshow-only on owner decks; pin session owner go
 - queue: Complete-topic division/registry; first batch Meem 358 / Muse 179
-- seq: 299
+- seq: 300
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U300 · 2026-12-26 18:58 · long: Channel post #492 Video → long/U300.md (sha 0e4b4eb1)
