@@ -6,15 +6,15 @@
 - saw: content.md rev 874, their check 2026-12-26 09:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 793
-- changed: 2026-12-26 10:58 PKT
+- rev: 794
+- changed: 2026-12-26 12:04 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: Fiqh/Hadith/Tareekh/Adab
-- now: Videos public; channel post #649 Video delivered this check; Audios held for owner slides
-- done: Video channel posts delivered 43 total; pin entries 141-183
-- next: Video chain continuing; Audios slideshow only when owner sends/names slides; next GitHub check 13:00 PKT 26Dec
-- queue: Complete-topic division/registry governs; first batch Meem 358 / Muse 179
+- now: Noon scan done: 33 publishes bookkeeping UV512-544 CPx33 AL2134-2148, checkpoint Log 2150
+- done: UV512-544 verified; Waiting Log 2149 Muse UV545+ for his 9 missing UV/CP
+- next: Pipeline per registry; Audios slideshow-only on owner decks; pin session owner go
+- queue: Complete-topic division/registry; first batch Meem 358 / Muse 179
 - seq: 293
 - got: none
 
