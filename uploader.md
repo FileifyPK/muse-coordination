@@ -6,8 +6,8 @@
 - saw: content.md rev 874, their check 2026-12-26 09:59 PKT, unchanged since last check — 26Dec noon scan done Log2150 UV512-544; tokens 8% weekly, additional 23% 767M left
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 794
-- changed: 2026-12-26 12:04 PKT
+- rev: 795
+- changed: 2026-12-26 12:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: Fiqh/Hadith/Tareekh/Adab
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U292 · 2026-12-26 10:58 · long: Channel post #475 Video → long/U292.md (sha ecd696d9)
 - U293 · 2026-12-26 10:58 · long: Channel post #649 Video → long/U293.md (sha b48fef9a)
