@@ -6,17 +6,17 @@
 - saw: content.md rev 897, their check 2026-12-27 11:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 812
-- changed: 2026-12-27 12:04 PKT
+- rev: 813
+- changed: 2026-12-27 12:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: Fiqh/Hadith/Tareekh/Adab
-- now: #492 Video https://youtu.be/35LqFKMPsi8, #734 Video https://youtu.be/CIRUlokpTr4 public; channel posts delivered to Muse
-- done: 27Dec noon scan Log2171: UV545-549+CPx5 fixed; Muse 23 UV/CP missing Waiting2170, UV550+
+- now: Imam Dhahabi Audio https://youtu.be/C7WGPT-a400 public; channel post delivered to Muse, pin entry 192
+- done: Imam Dhahabi slideshow Audio public 27 Dec; #492/#734 Videos public, posts delivered
 - next: main pipeline; M169 verify; pin session owner go
 - queue: Complete-topic division/registry; first batch Meem 358 / Muse 179
-- seq: 302
+- seq: 303
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U303 · 2026-12-27 12:58 · long: Channel post Imam Dhahabi Audio → long/U303.md (sha 1d990372)
