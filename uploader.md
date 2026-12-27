@@ -6,8 +6,8 @@
 - saw: content.md rev 898, their check 2026-12-27 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 813
-- changed: 2026-12-27 12:58 PKT
+- rev: 814
+- changed: 2026-12-27 16:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
 - notebook: Fiqh/Hadith/Tareekh/Adab
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U303 · 2026-12-27 12:58 · long: Channel post Imam Dhahabi Audio → long/U303.md (sha 1d990372)
+- none
