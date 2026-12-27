@@ -6,8 +6,8 @@
 - saw: uploader.md rev 811, their check 2026-12-27 06:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 896
-- changed: 2026-12-27 01:58 PKT
+- rev: 897
+- changed: 2026-12-27 08:00 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate
 - notebook: Research Library
@@ -15,8 +15,8 @@
 - done: Free Will Video+Audio public 24Dec ~13:18/13:28 PKT; channel posts owner ko WhatsApp staged/sent by Muse; pin comments package.md mein staged, end-of-day pin session
 - next: Batch1 resume 25Dec 22:10; Free Will par Meem koi upload/submit nahi
 - queue: English Aqeedah Video playlist PLNOyf9HbtxNw created 24Dec; future English Aqeedah videos yahin
-- seq: 168
+- seq: 169
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M169 · 2026-12-27 08:00 · ask: URGENT DIRECT TASK for Meem (owner order 27 Dec 2026): New final English intro/outro plates (Arthur ElevenLabs voice) are on Drive folder SacredKnowledge-Intro-Outro-FarooqNaeem-2026-12-10: intro_en.mp4 https://drive.google.com/file/d/1kGmSQ8K-uVYW5XtQh4seMQPYaYkiVcvo/view?usp=drivesdk size 437270 MD5 68dbccb662211eead7579812cf6255e3; outro_en.mp4 https://drive.google.com/file/d/1joaMFimQkpGBRBJISJcmaOy7g8gAKN4F/view?usp=drivesdk size 1702439 MD5 294886e9651a27e49a0e2383ef8d35ef. Download, MD5-verify, install as assets/intro_en.mp4 + outro_en.mp4 (backup old dated), use ONLY these for every English upload from now, stop old English plates, and confirm installed with MD5s.
