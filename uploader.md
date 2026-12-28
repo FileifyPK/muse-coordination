@@ -6,15 +6,15 @@
 - saw: content.md rev 902, their check 2026-12-28 09:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 818
-- changed: 2026-12-28 10:59 PKT
-- status: active
-- alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner-review only; never public/playlist/post/pin by agents
+- rev: 819
+- changed: 2026-12-28 12:01 PKT
+- status: 28Dec12:00 scan done checkpoint Log2185
+- alert: M169 stale; Muse 34 publishes UV/CP missing cumulative (Waiting Log2184)
 - notebook: Fiqh/Hadith/Tareekh/Adab
-- now: Imam Dhahabi Audio https://youtu.be/C7WGPT-a400 public; channel post delivered to Muse, pin entry 192
-- done: Imam Dhahabi slideshow Audio public 27 Dec; #492/#734 Videos public, posts delivered
-- next: main pipeline; M169 verify; pin session owner go
-- queue: Complete-topic division/registry; first batch Meem 358 / Muse 179
+- now: scan complete
+- done: Dhahabi UV550+CP fixed verified
+- next: Muse 22:00 UV/CP rows; M169 verify
+- queue: Q02/Al-Siyar/Part25 owed unchanged
 - seq: 305
 - got: M169, M170
 
