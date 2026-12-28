@@ -6,7 +6,7 @@
 - saw: content.md rev 930, their check 2026-12-28 21:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 839
+- rev: 840
 - changed: 2026-12-29 00:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
@@ -16,7 +16,7 @@
 - next: Continue Batch2 submits; publish completed Videos promptly; Audios held for owner slides
 - queue: Batch2 Meem Hadith #962-1181, Fiqh #1292-1511, History #1555-1641, Adab #1699-1811 = 640/3200; remaining 290 untouched
 - seq: 315
-- got: M174
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
