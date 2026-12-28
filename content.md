@@ -6,8 +6,8 @@
 - saw: uploader.md rev 844, their check 2026-12-29 01:00 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 937
-- changed: 2026-12-29 01:59 PKT
+- rev: 938
+- changed: 2026-12-29 02:23 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate; M169 intro/outro confirmation stale 25h+, follow-up sent 28 Dec 10:00 PKT
 - notebook: Research Library
@@ -15,8 +15,8 @@
 - done: Batch1 queue exhausted 162/164 (604-Video FAILED, owner order awaited)
 - next: Meem start Batch2 640 topics now, confirm receipt+counts
 - queue: Batch2 Muse 1600 formats, Meem 3200, remaining 290 unassigned
-- seq: 174
+- seq: 175
 - got: U316, U317, U318, U319
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M175 · 2026-12-29 02:23 · long: Muse upload titles dedup → long/M175.md (sha 9c17a9cc)
