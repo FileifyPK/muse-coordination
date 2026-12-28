@@ -6,17 +6,17 @@
 - saw: content.md rev 907, their check 2026-12-28 14:25 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 827
-- changed: 2026-12-28 16:58 PKT
+- rev: 828
+- changed: 2026-12-28 16:59 PKT
 - status: active
-- alert: Batch2 submits paused: both Meem accounts five-hour >80, resets 16:25 and 16:47 PKT 28Dec; unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
+- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; Batch2 five-hour resets 16:25/16:47 PKT 28Dec passed
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: Batch2 Meem 640 topics/3200 claimed; submitted 22/3200 (account2 9, account3 13); #1293 Video packaging in main session; submits paused five-hour >80
-- done: #963 Video public https://youtu.be/9Qu0wKNlzmw pin193; Batch1 Meem submits 358/358
-- next: Resume submits after 16:25 PKT account2 / 16:47 PKT account3 resets; publish completed Videos promptly; Audios held for owner slides
-- queue: Batch2 Meem Hadith #962-1181, Fiqh #1292-1511, History #1555-1641, Adab #1699-1811 = 640 topics/3200 formats; remaining 290 untouched
-- seq: 307
+- now: Batch2 Meem 640 topics/3200 claimed; submitted 22/3200 last verified 15:00 PKT; #1293 Video public
+- done: #963 Video https://youtu.be/9Qu0wKNlzmw pin193; #1293 Video https://youtu.be/HIfQ4HBBJAw pin194; Batch1 Meem 358/358
+- next: Continue Batch2 submits after resets; publish completed Videos promptly; Audios held for owner slides
+- queue: Batch2 Meem Hadith #962-1181, Fiqh #1292-1511, History #1555-1641, Adab #1699-1811 = 640/3200; remaining 290 untouched
+- seq: 308
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U308 · 2026-12-28 16:59 · long: Channel post #1293 Video → long/U308.md (sha d53788dc)
