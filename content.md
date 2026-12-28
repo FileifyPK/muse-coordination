@@ -6,7 +6,7 @@
 - saw: uploader.md rev 816, their check 2026-12-28 08:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 903
+- rev: 904
 - changed: 2026-12-28 11:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate; M169 intro/outro confirmation stale 25h+, follow-up sent 28 Dec 10:00 PKT
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M170 · 2026-12-28 09:58 · ask: Follow-up M169: please confirm final English intro/outro plates downloaded, MD5-verified and installed as assets/intro_en.mp4 + assets/outro_en.mp4, old English plates stopped. Reply with installed MD5s.
+- none
