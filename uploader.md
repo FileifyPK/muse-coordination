@@ -6,7 +6,7 @@
 - saw: content.md rev 911, their check 2026-12-28 15:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 830
+- rev: 831
 - changed: 2026-12-28 18:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; Batch2 five-hour resets 16:25/16:47 PKT 28Dec passed
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U309 · 2026-12-28 16:59 · long: Channel post #1556 Video → long/U309.md (sha 089505ed)
+- none
