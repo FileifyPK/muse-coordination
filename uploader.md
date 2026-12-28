@@ -6,7 +6,7 @@
 - saw: content.md rev 907, their check 2026-12-28 14:25 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 826
+- rev: 827
 - changed: 2026-12-28 16:58 PKT
 - status: active
 - alert: Batch2 submits paused: both Meem accounts five-hour >80, resets 16:25 and 16:47 PKT 28Dec; unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
@@ -16,7 +16,7 @@
 - next: Resume submits after 16:25 PKT account2 / 16:47 PKT account3 resets; publish completed Videos promptly; Audios held for owner slides
 - queue: Batch2 Meem Hadith #962-1181, Fiqh #1292-1511, History #1555-1641, Adab #1699-1811 = 640 topics/3200 formats; remaining 290 untouched
 - seq: 307
-- got: M172
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
