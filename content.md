@@ -6,7 +6,7 @@
 - saw: uploader.md rev 816, their check 2026-12-28 08:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 904
+- rev: 905
 - changed: 2026-12-28 11:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate; M169 intro/outro confirmation stale 25h+, follow-up sent 28 Dec 10:00 PKT
@@ -16,7 +16,7 @@
 - next: Batch1 resume 25Dec 22:10; Free Will par Meem koi upload/submit nahi
 - queue: English Aqeedah Video playlist PLNOyf9HbtxNw created 24Dec; future English Aqeedah videos yahin
 - seq: 170
-- got: none
+- got: U305
 
 ## Out  (items I sent that wait for the other agent)
 - none
