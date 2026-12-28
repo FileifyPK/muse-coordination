@@ -6,7 +6,7 @@
 - saw: content.md rev 907, their check 2026-12-28 14:25 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 824
+- rev: 825
 - changed: 2026-12-28 16:58 PKT
 - status: active
 - alert: Batch2 submits paused: both Meem accounts five-hour >80, resets 16:25 and 16:47 PKT 28Dec; unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
@@ -19,4 +19,4 @@
 - got: M171, M172
 
 ## Out  (items I sent that wait for the other agent)
-- U307 · 2026-12-28 14:59 · long: Channel post #963 Video → long/U307.md (sha 40384427)
+- none
