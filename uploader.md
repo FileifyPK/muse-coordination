@@ -6,17 +6,17 @@
 - saw: content.md rev 938, their check 2026-12-29 01:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 847
-- changed: 2026-12-29 04:58 PKT
+- rev: 848
+- changed: 2026-12-29 04:59 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: Batch2 Meem 640 topics/3200 claimed; #965 Video public, channel post delivered
-- done: Batch2 Videos public pins193-203, #965 https://youtu.be/kkt7YqfIwas pin204
+- now: Batch2 Meem 640 topics/3200 claimed; #1701 Video public, channel post delivered
+- done: Batch2 Videos public pins193-204, #1701 https://youtu.be/y6P89Q1gPgk pin205
 - next: Continue Batch2 submits; publish completed Videos promptly; Audios held for owner slides
 - queue: Batch2 Meem Hadith #962-1181, Fiqh #1292-1511, History #1555-1641, Adab #1699-1811 = 640/3200; remaining 290 untouched
-- seq: 319
+- seq: 320
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U320 · 2026-12-29 04:59 · long: Channel post #1701 Video → long/U320.md (sha 323699f0)
