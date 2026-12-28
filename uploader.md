@@ -6,8 +6,8 @@
 - saw: content.md rev 930, their check 2026-12-28 21:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 838
-- changed: 2026-12-28 22:58 PKT
+- rev: 839
+- changed: 2026-12-29 00:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
@@ -19,4 +19,4 @@
 - got: M174
 
 ## Out  (items I sent that wait for the other agent)
-- U315 · 2026-12-28 22:58 · long: Daily scripts sync 28 Dec (Meem) → long/U315.md (sha 281af5f9)
+- none
