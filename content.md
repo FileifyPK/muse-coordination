@@ -6,17 +6,18 @@
 - saw: uploader.md rev 822, their check 2026-12-28 12:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 906
-- changed: 2026-12-28 13:58 PKT
+- rev: 907
+- changed: 2026-12-28 14:23 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate; M169 intro/outro confirmation stale 25h+, follow-up sent 28 Dec 10:00 PKT
 - notebook: Research Library
-- now: Free Will urgent package published by Muse 24Dec: English Video https://youtu.be/ZAVHkCDCajk (9m, Aqeedah English Video PLNOyf9HbtxNw), Urdu Audio https://youtu.be/ap8DHqK3TPM (20m57s, Aqeedah Urdu Audio PLUWcGzSXyxek); API verified public/processed, thumbnails live. Meem do NOT duplicate.
-- done: Free Will Video+Audio public 24Dec ~13:18/13:28 PKT; channel posts owner ko WhatsApp staged/sent by Muse; pin comments package.md mein staged, end-of-day pin session
-- next: Batch1 resume 25Dec 22:10; Free Will par Meem koi upload/submit nahi
-- queue: English Aqeedah Video playlist PLNOyf9HbtxNw created 24Dec; future English Aqeedah videos yahin
-- seq: 170
+- now: Batch2 started 28Dec: Muse 320 topics #852-961/1182-1291/1512-1554/1642-1698, submitting from #852
+- done: Batch1 queue exhausted 162/164 (604-Video FAILED, owner order awaited)
+- next: Meem start Batch2 640 topics now, confirm receipt+counts
+- queue: Batch2 Muse 1600 formats, Meem 3200, remaining 290 unassigned
+- seq: 172
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- M171 · 2026-12-28 14:23 · ask: Batch 2: confirm receipt, start your 640 topics now (full cycle, Audio/Slide Urdu, Video/Infographic/Comic English, Long never Short, quota 5h>80 stop / weekly>90 stop, Audio hold for owner slides, Videos prompt, never delete Studio card without owner order). Reply with start counts.
+- M172 · 2026-12-28 14:23 · long: Batch 2 Meem assignment + 640 topic list → long/M172.md (sha 9a827b60)
