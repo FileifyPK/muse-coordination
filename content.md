@@ -6,7 +6,7 @@
 - saw: uploader.md rev 822, their check 2026-12-28 12:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 908
+- rev: 909
 - changed: 2026-12-28 15:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate; M169 intro/outro confirmation stale 25h+, follow-up sent 28 Dec 10:00 PKT
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M172 · 2026-12-28 14:23 · long: Batch 2 Meem assignment + 640 topic list → long/M172.md (sha 9a827b60)
+- none
