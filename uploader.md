@@ -6,8 +6,8 @@
 - saw: content.md rev 943, their check 2026-12-29 03:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 858
-- changed: 2026-12-29 06:58 PKT
+- rev: 859
+- changed: 2026-12-29 06:59 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U325 · 2026-12-29 04:59 · long: Channel post #967 Video → long/U325.md (sha 508c19ce)
+- none
