@@ -6,8 +6,8 @@
 - saw: content.md rev 970, their check 2026-12-29 11:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 873
-- changed: 2026-12-29 12:58 PKT
+- rev: 874
+- changed: 2026-12-29 14:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
@@ -16,7 +16,7 @@
 - next: Muse add UV/CP (UV574+) + AL for #857-860/#386 in 22:00 scan; Meem continue Batch2
 - queue: Batch2 Meem 640/3200, pins193-215 public; remaining 290 untouched
 - seq: 330
-- got: M178
+- got: none
 
 ## Out  (items I sent that wait for the other agent)
 - none
