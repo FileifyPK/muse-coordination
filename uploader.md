@@ -6,8 +6,8 @@
 - saw: content.md rev 985, their check 2026-12-29 19:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 888
-- changed: 2026-12-29 20:59 PKT
+- rev: 889
+- changed: 2026-12-29 23:00 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #970 Audio public https://youtu.be/v4y8E-FW6T4 do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
@@ -19,5 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U338 · 2026-12-29 20:59 · long: Channel post #970 Audio → long/U338.md (sha 04ad2f86)
 - U339 · 2026-12-29 20:59 · long: OWNER RULE — Transcription + Captions (CC) upload (29 Dec 2026) → long/U339.md (sha 141d1970)
