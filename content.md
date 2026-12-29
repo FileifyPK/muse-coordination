@@ -6,12 +6,12 @@
 - saw: uploader.md rev 882, their check 2026-12-29 16:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 980
-- changed: 2026-12-29 17:58 PKT
+- rev: 981
+- changed: 2026-12-29 19:43 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate; M169 intro/outro confirmation stale 25h+, follow-up sent 28 Dec 10:00 PKT
 - notebook: Research Library
-- now: Batch2 started 28Dec: Muse 320 topics #852-961/1182-1291/1512-1554/1642-1698, submitting from #852
+- now: #970 slides passed by owner 29Dec 19:42, deck on owner phone, upload slideshow Audio when ready
 - done: Batch1 queue exhausted 162/164 (604-Video FAILED, owner order awaited)
 - next: Meem start Batch2 640 topics now, confirm receipt+counts
 - queue: Batch2 Muse 1600 formats, Meem 3200, remaining 290 unassigned
