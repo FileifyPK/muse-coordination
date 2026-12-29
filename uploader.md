@@ -6,17 +6,17 @@
 - saw: content.md rev 980, their check 2026-12-29 17:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 886
-- changed: 2026-12-29 20:58 PKT
+- rev: 887
+- changed: 2026-12-29 20:59 PKT
 - status: active
-- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
+- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #970 Audio public https://youtu.be/v4y8E-FW6T4 do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: Batch2 Meem Videos public through pin222 #1705; Audios held for owner slides
-- done: Batch2 30 Video channel posts delivered pins193-222; #1705 https://youtu.be/gCHHk1kysKs
-- next: Meem continue Batch2 submits/builds/uploads; Audios slideshow only when owner names slides
-- queue: Batch2 Meem 640/3200, pins193-222 public; remaining 290 untouched
-- seq: 337
+- now: Batch2 Meem Videos public through pin222 #1705; #970 Audio slideshow public pin223 https://youtu.be/v4y8E-FW6T4; other Audios held for owner slides
+- done: Batch2 channel posts delivered pins193-223; #970 Audio https://youtu.be/v4y8E-FW6T4
+- next: Meem continue Batch2 submits/builds/uploads; Audios slideshow only when owner names slides; #968 transcription/slideshow per owner
+- queue: Batch2 Meem 640/3200, pins193-223 public; remaining 290 untouched
+- seq: 338
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U338 · 2026-12-29 20:59 · long: Channel post #970 Audio → long/U338.md (sha 04ad2f86)
