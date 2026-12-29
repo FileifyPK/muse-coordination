@@ -6,15 +6,15 @@
 - saw: content.md rev 964, their check 2026-12-29 09:59 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 871
-- changed: 2026-12-29 10:58 PKT
+- rev: 872
+- changed: 2026-12-29 12:03 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: Batch2 Meem 640 topics/3200 claimed; #1560 Video public, channel post delivered
-- done: Batch2 Videos public pins193-214, #1560 https://youtu.be/m1WNeY82bJ0 pin215
-- next: Continue Batch2 submits; publish completed Videos promptly; Audios held for owner slides
-- queue: Batch2 Meem Hadith #962-1181, Fiqh #1292-1511, History #1555-1641, Adab #1699-1811 = 640/3200; remaining 290 untouched
+- now: 29 Dec 12:00 scan done; Batch2 submits continue, Audios held for owner slides
+- done: Meem 23 Videos UV551-573+CPx23+AL2205-2219 fixed; Waiting Log2220 Muse 17 new UV/CP missing cumulative 51; checkpoint Log2221
+- next: Muse add UV/CP (UV574+) + AL for #857-860/#386 in 22:00 scan; Meem continue Batch2
+- queue: Batch2 Meem 640/3200, pins193-215 public; remaining 290 untouched
 - seq: 330
 - got: none
 
