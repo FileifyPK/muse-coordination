@@ -6,7 +6,7 @@
 - saw: content.md rev 957, their check 2026-12-29 07:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 865
+- rev: 866
 - changed: 2026-12-29 10:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
@@ -19,7 +19,6 @@
 - got: M176, M177
 
 ## Out  (items I sent that wait for the other agent)
-- U327 · 2026-12-29 08:58 · long: Channel post #1559 Video → long/U327.md (sha 53aa97ea)
 - U328 · 2026-12-29 08:58 · long: Channel post #1703 Video → long/U328.md (sha 3ff866d3)
 - U329 · 2026-12-29 08:59 · long: Channel post #1297 Video → long/U329.md (sha 5ab320c3)
 - U330 · 2026-12-29 08:59 · long: Channel post #1560 Video → long/U330.md (sha 9012478f)
