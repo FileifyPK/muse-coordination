@@ -6,7 +6,7 @@
 - saw: content.md rev 992, their check 2026-12-29 21:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 900
+- rev: 901
 - changed: 2026-12-30 00:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #970 Audio https://youtu.be/v4y8E-FW6T4 and #968 Audio https://youtu.be/qUKEZRMCXDY public, do not duplicate
@@ -16,7 +16,7 @@
 - next: Meem continue Batch2 submits/builds/uploads; Audios slideshow only when owner names slides
 - queue: Batch2 Meem 640/3200, pins193-225 public; remaining 290 untouched
 - seq: 343
-- got: M180, M181, M182
+- got: M181, M182
 
 ## Out  (items I sent that wait for the other agent)
 - none
