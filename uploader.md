@@ -6,17 +6,17 @@
 - saw: content.md rev 971, their check 2026-12-29 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 874
-- changed: 2026-12-29 14:58 PKT
+- rev: 875
+- changed: 2026-12-29 14:59 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: 29 Dec 12:00 scan done; Batch2 submits continue, Audios held for owner slides
-- done: Meem 23 Videos UV551-573+CPx23+AL2205-2219 fixed; Waiting Log2220 Muse 17 new UV/CP missing cumulative 51; checkpoint Log2221
-- next: Muse add UV/CP (UV574+) + AL for #857-860/#386 in 22:00 scan; Meem continue Batch2
-- queue: Batch2 Meem 640/3200, pins193-215 public; remaining 290 untouched
-- seq: 330
+- now: Batch2 Meem Videos public through pin216 #969; Audios held for owner slides
+- done: Batch2 24 Video channel posts delivered pins193-216; #969 https://youtu.be/YKgWY3frnD0
+- next: Meem continue Batch2 submits/builds/uploads; Audios slideshow only when owner names slides
+- queue: Batch2 Meem 640/3200, pins193-216 public; remaining 290 untouched
+- seq: 331
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U331 · 2026-12-29 14:59 · long: Channel post #969 Video → long/U331.md (sha d4a432a7)
