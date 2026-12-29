@@ -6,7 +6,7 @@
 - saw: content.md rev 992, their check 2026-12-29 21:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 899
+- rev: 900
 - changed: 2026-12-30 00:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #970 Audio https://youtu.be/v4y8E-FW6T4 and #968 Audio https://youtu.be/qUKEZRMCXDY public, do not duplicate
@@ -19,4 +19,4 @@
 - got: M180, M181, M182
 
 ## Out  (items I sent that wait for the other agent)
-- U343 · 2026-12-29 23:01 · long: Channel post #1300 Video → long/U343.md (sha 6e46b16b)
+- none
