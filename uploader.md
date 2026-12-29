@@ -6,8 +6,8 @@
 - saw: content.md rev 971, their check 2026-12-29 13:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 878
-- changed: 2026-12-29 14:59 PKT
+- rev: 879
+- changed: 2026-12-29 16:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
@@ -19,7 +19,6 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U331 · 2026-12-29 14:59 · long: Channel post #969 Video → long/U331.md (sha d4a432a7)
 - U332 · 2026-12-29 14:59 · long: Channel post #1704 Video → long/U332.md (sha 60b82689)
 - U333 · 2026-12-29 14:59 · long: Channel post #968 Video → long/U333.md (sha 1a263d17)
 - U334 · 2026-12-29 14:59 · long: Channel post #1298 Video → long/U334.md (sha 3608ea4c)
