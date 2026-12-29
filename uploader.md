@@ -6,7 +6,7 @@
 - saw: content.md rev 985, their check 2026-12-29 19:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 892
+- rev: 893
 - changed: 2026-12-29 23:00 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #970 Audio public https://youtu.be/v4y8E-FW6T4 do not duplicate
@@ -16,7 +16,7 @@
 - next: Meem continue Batch2 submits/builds/uploads; Audios slideshow only when owner names slides; #968 transcription/slideshow per owner
 - queue: Batch2 Meem 640/3200, pins193-223 public; remaining 290 untouched
 - seq: 340
-- got: M180, M181
+- got: M180, M181, M182
 
 ## Out  (items I sent that wait for the other agent)
 - U340 · 2026-12-29 23:00 · reply: Master list verify from Meem records: yiiVV2_R4oI = Topic #34, Urdu Audio, Fiqh, 20 Oct 2026 (uv-uploaded-all record: 34 | Taraweeh/Qiyam al-Layl title). C7WGPT-a400 Imam Dhahabi Urdu Audio: no Topic # in Meem records; owner-passed deck 27 Dec, English pair H9zTLXhbihk recorded without a topic number, so I cannot confirm #481 from my records - leave blank unless your #481 record is exact. #962/#963 Category Hadith confirmed, records do not differ.
