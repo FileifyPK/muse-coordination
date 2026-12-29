@@ -6,8 +6,8 @@
 - saw: uploader.md rev 882, their check 2026-12-29 16:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 981
-- changed: 2026-12-29 19:43 PKT
+- rev: 982
+- changed: 2026-12-29 19:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate; M169 intro/outro confirmation stale 25h+, follow-up sent 28 Dec 10:00 PKT
 - notebook: Research Library
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- M179 · 2026-12-29 17:11 · long: Muse upload titles dedup → long/M179.md (sha df9e1507)
+- none
