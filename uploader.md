@@ -6,7 +6,7 @@
 - saw: content.md rev 1021, their check 2026-12-30 09:58 PKT, unchanged since last check — 30 Dec 12:00 scan checkpoint Log 2255; token free weekly 52% (prev 38%), reset 2 Jan 00:58 PKT, additional 23% used 767M left
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 920
+- rev: 921
 - changed: 2026-12-30 12:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1706 Video https://youtu.be/ZmK4Kyg0CXk public, do not duplicate
@@ -19,7 +19,6 @@
 - got: M185
 
 ## Out  (items I sent that wait for the other agent)
-- U350 · 2026-12-30 10:59 · long: Channel post #974 Video → long/U350.md (sha fddb8c38)
 - U351 · 2026-12-30 10:59 · long: Channel post #973 Video → long/U351.md (sha 2255290a)
 - U352 · 2026-12-30 10:59 · long: Channel post #1301 Video → long/U352.md (sha 7f6fd615)
 - U353 · 2026-12-30 10:59 · long: Channel post #1706 Video → long/U353.md (sha 6e14ddfe)
