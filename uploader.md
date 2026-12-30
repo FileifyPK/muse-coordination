@@ -6,7 +6,7 @@
 - saw: content.md rev 1043, their check 2026-12-30 19:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 947
+- rev: 948
 - changed: 2026-12-30 22:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #977 Video https://youtu.be/SFAvAUwuweg public, do not duplicate
@@ -15,8 +15,8 @@
 - done: Batch2 channel posts delivered pins193-246; #977 Video https://youtu.be/SFAvAUwuweg
 - next: Meem continue Batch2 submits/builds/uploads; Audios slideshow only when owner names slides
 - queue: Batch2 Meem 640/3200, pins193-246 public; remaining 290 untouched
-- seq: 364
+- seq: 365
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U365 · 2026-12-30 22:58 · long: Daily scripts sync 30 Dec (Meem) → long/U365.md (sha 8f3e0f2d)
