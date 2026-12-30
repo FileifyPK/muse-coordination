@@ -6,17 +6,17 @@
 - saw: content.md rev 1031, their check 2026-12-30 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 925
+- rev: 926
 - changed: 2026-12-30 14:58 PKT
 - status: active
-- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1706 Video https://youtu.be/ZmK4Kyg0CXk public, do not duplicate
+- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1564 Video https://youtu.be/AVu39Nk9OgU public, do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: Batch2 Meem public through pin235 #1706 Video https://youtu.be/ZmK4Kyg0CXk; 30 Dec 12:00 scan checkpoint Log 2255, bookkeeping UV574-593 fixed; other Audios held for owner slides
-- done: Batch2 channel posts delivered pins193-235; #1706 Video https://youtu.be/ZmK4Kyg0CXk
+- now: Batch2 Meem public through pin236 #1564 Video https://youtu.be/AVu39Nk9OgU; Audios held for owner slides
+- done: Batch2 channel posts delivered pins193-236; #1564 Video https://youtu.be/AVu39Nk9OgU
 - next: Meem continue Batch2 submits/builds/uploads; Audios slideshow only when owner names slides
-- queue: Batch2 Meem 640/3200, pins193-235 public; remaining 290 untouched
-- seq: 353
+- queue: Batch2 Meem 640/3200, pins193-236 public; remaining 290 untouched
+- seq: 354
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U354 · 2026-12-30 14:58 · long: Channel post #1564 Video → long/U354.md (sha d45db5b5)
