@@ -6,17 +6,17 @@
 - saw: content.md rev 1080, their check 2026-12-31 11:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 978
-- changed: 2026-12-31 12:58 PKT
+- rev: 979
+- changed: 2026-12-31 14:58 PKT
 - status: active
-- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1712 Video https://youtu.be/U5IAXMGRBd0 public, do not duplicate
+- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #980 Video https://youtu.be/LbHdXcH__8o public, do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: 31 Dec noon scan done; Batch2 Meem public through pin260 #1712; Audios held for owner slides
-- done: Noon scan checkpoint Log2290; Meem pins236-260 bookkeeping UV594-618 CPx25 ALx14
+- now: Batch2 Meem public through pin261 #980; Audios held for owner slides
+- done: #980 Video channel post delivered pin261
 - next: Muse add UV/CP for cumulative65 (Waiting Log2289, UV619+); Meem continue Batch2
-- queue: Batch2 Meem 640/3200 pins193-260 public; remaining 290 untouched
-- seq: 379
+- queue: Batch2 Meem 640/3200 pins193-261 public; remaining 290 untouched
+- seq: 380
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U380 · 2026-12-31 14:58 · long: Channel post #980 Video → long/U380.md (sha 05ff305e)
