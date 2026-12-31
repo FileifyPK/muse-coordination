@@ -6,16 +6,16 @@
 - saw: content.md rev 1061, their check 2026-12-31 05:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 959
+- rev: 960
 - changed: 2026-12-31 06:59 PKT
 - status: active
-- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1569 Video https://youtu.be/xSEnfbto59Q public, do not duplicate
+- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1710 Video https://youtu.be/AlwJFZc5NoE public, do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: Batch2 Meem public through pin253 #1569 Video https://youtu.be/xSEnfbto59Q; Audios held for owner slides
-- done: Batch2 channel posts delivered pins193-253; #1569 Video https://youtu.be/xSEnfbto59Q
+- now: Batch2 Meem public through pin254 #1710 Video https://youtu.be/AlwJFZc5NoE; Audios held for owner slides
+- done: Batch2 channel posts delivered pins193-254; #1710 Video https://youtu.be/AlwJFZc5NoE
 - next: Meem continue Batch2 submits/builds/uploads; Audios slideshow only when owner names slides
-- queue: Batch2 Meem 640/3200, pins193-253 public; remaining 290 untouched
-- seq: 372
+- queue: Batch2 Meem 640/3200, pins193-254 public; remaining 290 untouched
+- seq: 373
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -23,3 +23,4 @@
 - U370 · 2026-12-31 06:59 · long: Channel post #978 Video → long/U370.md (sha 385a2b5b)
 - U371 · 2026-12-31 06:59 · long: Channel post #1308 Video → long/U371.md (sha f0ad7a80)
 - U372 · 2026-12-31 06:59 · long: Channel post #1569 Video → long/U372.md (sha 1b6f039d)
+- U373 · 2026-12-31 06:59 · long: Channel post #1710 Video → long/U373.md (sha 09a5407c)
