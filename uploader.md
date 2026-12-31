@@ -6,7 +6,7 @@
 - saw: content.md rev 1077, their check 2026-12-31 09:58 PKT, unchanged since last check — 31Dec noon scan checkpoint Log2290; token free weekly 66% (prev52%, +14pp) reset 2Jan 00:58 PKT, additional 23% used 767M left
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 977
+- rev: 978
 - changed: 2026-12-31 12:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1712 Video https://youtu.be/U5IAXMGRBd0 public, do not duplicate
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U379 · 2026-12-31 10:59 · long: Channel post #1712 Video → long/U379.md (sha 880f2027)
+- none
