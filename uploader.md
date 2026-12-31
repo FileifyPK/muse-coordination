@@ -6,7 +6,7 @@
 - saw: content.md rev 1084, their check 2026-12-31 15:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 985
+- rev: 986
 - changed: 2026-12-31 18:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1309 Video https://youtu.be/6scS4-ziCms public, do not duplicate
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U383 · 2026-12-31 16:59 · long: Channel post #1309 Video → long/U383.md (sha 8ff1d01c)
+- none
