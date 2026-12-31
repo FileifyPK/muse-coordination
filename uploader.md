@@ -6,8 +6,8 @@
 - saw: content.md rev 1083, their check 2026-12-31 13:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 979
-- changed: 2026-12-31 14:58 PKT
+- rev: 980
+- changed: 2026-12-31 16:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #980 Video https://youtu.be/LbHdXcH__8o public, do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
@@ -19,4 +19,4 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U380 · 2026-12-31 14:58 · long: Channel post #980 Video → long/U380.md (sha 05ff305e)
+- none
