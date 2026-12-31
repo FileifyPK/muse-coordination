@@ -6,16 +6,16 @@
 - saw: content.md rev 1085, their check 2026-12-31 17:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 990
+- rev: 991
 - changed: 2026-12-31 20:59 PKT
 - status: active
-- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1571 Video https://youtu.be/rObgGOqKdAg public, do not duplicate
+- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1570 Video https://youtu.be/zQozkW5RZLo public, do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: Batch2 Meem public through pin268 #1571; Audios held for owner slides
-- done: #1571 Video channel post delivered pin268
+- now: Batch2 Meem public through pin269 #1570; Audios held for owner slides
+- done: #1570 Video channel post delivered pin269
 - next: Muse add UV/CP cumulative; Meem continue Batch2
-- queue: Batch2 Meem 640/3200 pins193-268 public; remaining 290 untouched
-- seq: 387
+- queue: Batch2 Meem 640/3200 pins193-269 public; remaining 290 untouched
+- seq: 388
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
@@ -23,3 +23,4 @@
 - U385 · 2026-12-31 20:59 · long: Channel post #550 Audio → long/U385.md (sha 36246c96)
 - U386 · 2026-12-31 20:59 · long: Channel post #1312 Video → long/U386.md (sha 46ee3938)
 - U387 · 2026-12-31 20:59 · long: Channel post #1571 Video → long/U387.md (sha 6048a007)
+- U388 · 2026-12-31 20:59 · long: Channel post #1570 Video → long/U388.md (sha 56daa96c)
