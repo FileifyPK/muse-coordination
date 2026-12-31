@@ -6,8 +6,8 @@
 - saw: content.md rev 1104, their check 2027-01-01 01:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 1006
-- changed: 2027-01-01 02:59 PKT
+- rev: 1007
+- changed: 2027-01-01 04:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #985 Video https://youtu.be/vwzUzkJcguI public, do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
@@ -19,7 +19,6 @@
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- U392 · 2027-01-01 02:58 · long: Channel post #984 Video → long/U392.md (sha 5dc5f1cf)
 - U393 · 2027-01-01 02:59 · long: Channel post #1573 Video → long/U393.md (sha 343c217c)
 - U394 · 2027-01-01 02:59 · long: Channel post #1715 Video → long/U394.md (sha 49a2968b)
 - U395 · 2027-01-01 02:59 · long: Channel post #985 Video → long/U395.md (sha e0a0aa38)
