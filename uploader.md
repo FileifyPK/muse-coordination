@@ -6,17 +6,17 @@
 - saw: content.md rev 1146, their check 2027-01-01 21:58 PKT, unchanged since last check
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 1034
-- changed: 2027-01-01 18:58 PKT
+- rev: 1035
+- changed: 2027-01-01 22:59 PKT
 - status: active
-- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1317 Video https://youtu.be/a4RwNIfghWU public, do not duplicate
+- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #990 Video https://youtu.be/zyKLrGPe0-0 public, do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: Batch2 Meem public through pin292 #1317; Audios held for owner slides
-- done: #1317 Video channel post delivered pin292
-- next: Muse UV/CP x65 in 22:00 scan; Meem submits resume per windows
-- queue: Batch2 pins261-292 booked
-- seq: 412
+- now: Batch2 Meem public through pin293 #990; Audios held for owner slides
+- done: #990 Video channel post delivered pin293
+- next: Muse UV/CP x65 in scan; Meem submits resume per windows
+- queue: Batch2 pins261-293 booked
+- seq: 413
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
-- none
+- U413 · 2027-01-01 22:59 · long: Channel post #990 Video → long/U413.md (sha aa003f2a)
