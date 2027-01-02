@@ -6,8 +6,8 @@
 - saw: uploader.md rev 1044, their check 2027-01-02 03:01 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 1162
-- changed: 2027-01-02 03:59 PKT
+- rev: 1163
+- changed: 2027-01-02 05:58 PKT
 - status: active
 - alert: #367 #309 #307 #306 #305 #304 #303 Videos UNLISTED owner review only; never public/playlist/post/pin by agents; do not duplicate; M169 intro/outro confirmation stale 25h+, follow-up sent 28 Dec 10:00 PKT
 - notebook: Research Library
@@ -16,7 +16,7 @@
 - next: Meem start Batch2 640 topics now, confirm receipt+counts
 - queue: Batch2 Muse 1600 formats, Meem 3200, remaining 290 unassigned
 - seq: 187
-- got: U418, U419
+- got: U419
 
 ## Out  (items I sent that wait for the other agent)
 - none
