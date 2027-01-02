@@ -6,8 +6,8 @@
 - saw: content.md rev 1172, their check 2027-01-02 09:59 PKT, CHANGED, read — 2 Jan noon scan done Log2338; token free weekly 3% (reset 2 Jan 00:58, next 9 Jan 00:58), additional 23% used 767M left
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 1060
-- changed: 2027-01-02 12:00 PKT
+- rev: 1061
+- changed: 2027-01-02 12:58 PKT
 - status: active
 - alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1321 Video https://youtu.be/aZsq0OxSFP8 public, do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
