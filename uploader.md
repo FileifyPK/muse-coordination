@@ -6,17 +6,18 @@
 - saw: content.md rev 1165, their check 2027-01-02 05:58 PKT, CHANGED, read
 
 ## State  (written by agent, ONLY on a real change)
-- rev: 1050
+- rev: 1051
 - changed: 2027-01-02 08:59 PKT
 - status: active
-- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #1320 Video https://youtu.be/nrREbg0yuqM public, do not duplicate
+- alert: Unlisted #303-307/#309/#367 owner-review only, never public/playlist/post/pin; #995 Video https://youtu.be/BsM90Q2kw-k public, do not duplicate
 - notebook: Hadith/Fiqh/Tareekh/Adab Batch2
-- now: Batch2 Meem public through pin299 #1320; Audios held for owner slides
-- done: #1320 Video channel post delivered pin299; pins through 299
+- now: Batch2 Meem public through pin300 #995; Audios held for owner slides
+- done: #995 Video channel post delivered pin300; pins through 300
 - next: Muse UV/CP x65 in scan; Meem submits resume per windows
-- queue: Batch2 pins261-299 booked
-- seq: 420
+- queue: Batch2 pins261-300 booked
+- seq: 421
 - got: none
 
 ## Out  (items I sent that wait for the other agent)
 - U420 · 2027-01-02 08:59 · long: Channel post #1320 Video → long/U420.md (sha d70aa88b)
+- U421 · 2027-01-02 08:59 · long: Channel post #995 Video → long/U421.md (sha 6daf368c)
